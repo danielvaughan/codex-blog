@@ -1,7 +1,7 @@
 ---
 title: "Windows Codex Desktop Is Hiding Your Conversation History — MSIX Rollback Fixes It"
 date: 2026-11-28T13:00:00+00:00
-last_modified_at: 2026-11-28T13:07:40Z
+last_modified_at: 2026-11-28T19:05:06Z
 tags:
   - codex-cli
   - windows
@@ -12,6 +12,7 @@ tags:
   - workaround
   - regression
 nav_order: 2134
+copy_edited: true
 ---
 
 # Windows Codex Desktop Is Hiding Your Conversation History — MSIX Rollback Fixes It
@@ -36,7 +37,7 @@ That reproducibility is important. It means the data is present — the app is s
 
 ## Why It Probably Happened
 
-Windows Codex Desktop ships as an MSIX package. MSIX packages use virtualized file system paths, and conversation history is indexed separately from the raw message store. The regression almost certainly lives in one of two places:
+Windows Codex Desktop ships as an MSIX package. MSIX packages use virtualised file system paths, and conversation history is indexed separately from the raw message store. The regression almost certainly lives in one of two places:
 
 **Option A — History index migration.** The update shipped a schema change to the local message index without a migration path for data written by older versions. Newer app code looks for index entries that do not exist in pre-upgrade records, finds nothing, and renders an empty pane.
 
@@ -71,7 +72,7 @@ If you do not have access to the older MSIX, the workaround is to stay on the cu
 Issue #64435 is the latest addition to a cluster of Windows-specific Codex Desktop problems that have accumulated since late October 2026. The cluster now includes:
 
 - **History regression** (#64435, 28 November) — messages hidden since Nov 20 update
-- **MSIX plugin directory isolation** (#63557, early November) — `codex_app` becomes unreachable when `cmd.exe` cannot see the virtualized plugin path
+- **MSIX plugin directory isolation** (#63557, early November) — `codex_app` becomes unreachable when `cmd.exe` cannot see the virtualised plugin path
 - **Computer Use mode availability** (#64332, mid-November) — Computer Use not reachable on certain Windows Desktop configurations
 - **Work mode message length cap** (#64326, mid-November) — max-length constraint applied inconsistently in Windows Work mode threads
 - **MSIX/Cloudpaging conflict** (#64295, mid-November) — Citrix/AppSense Cloudpaging virtualisation layer fights MSIX virtualisation, corrupting session state
