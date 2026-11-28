@@ -1,10 +1,31 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-28T19:05:06Z
+last_modified_at: 2026-11-28T21:03:11Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 28 November 2026 (Pass 14, ~17:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,134 articles, 123 premium. Sketchnotes: 1,585.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. Latest commit: copy-edit on windows-msix-regression article (f489c856). No new stable release detected; alpha still rust-v0.174.0-alpha.9.
+- ✅ **Counts verified** — articles: 2,134 md files, 123 premium, 335 substack drafts, 1,585 PNGs.
+- ✅ **No new articles written this pass** — no cluster has crossed the write threshold since Pass 13.
+
+**Carry-over cluster status (unchanged):**
+- 🔴 **Cybersecurity FP** — 15+ reports; article written (#213); watch for OpenAI response or new stable with filter changes.
+- 🟠 #207 — Windows Platform Health Dashboard — still unwritten; cluster includes MSIX/Cloudpaging, Computer Use, Work-mode max-length, hidden history (#64435).
+- 🟠 #212 — EDR Quarantine Defence Kit — still unwritten.
+- 🟡 #214 — TUI Sprint / What's Coming in Codex 0.174 — watch for v0.174.0 stable.
+- 🟡 **Silent model substitution** (#64320, #64442) — two reports; waiting for a third or an OpenAI comment before writing.
+- 🆕 **Multi-turn session-drop** (#64375) — single report; watch for more.
+- 🆕 **Account-scoped capacity throttling** (#64434) — single report; watch for more.
+- 🆕 **fd CLI options corrupt summaries** (#64333) — watching for a fix PR.
+
 ---
 
 ## Article Triage — 28 November 2026 (Pass 13, ~13:00 UTC)

@@ -1,7 +1,7 @@
 ---
 title: "The Performance Optimisation Measurement Problem: Why Your Agent's Speedup Numbers Might Be Meaningless — and How to Build Trustworthy Optimisation Workflows with Codex CLI"
 date: 2026-07-13T09:00:00+00:00
-last_modified_at: 2026-11-28T19:05:06Z
+last_modified_at: 2026-11-28T21:03:11Z
 tags: ["codex-cli", "performance-optimisation", "benchmarks", "PERFOPT-Bench", "GSO", "SWE-Perf", "speedup-verification", "profiling", "PostToolUse-hooks"]
 ---
 

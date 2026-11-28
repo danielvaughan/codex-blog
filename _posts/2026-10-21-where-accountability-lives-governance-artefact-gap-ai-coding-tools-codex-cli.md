@@ -1,7 +1,7 @@
 ---
 title: "Where Accountability Lives: The Governance Artefact Gap in AI Coding Tools"
 date: 2026-10-21T11:00:00+00:00
-last_modified_at: 2026-11-28T19:05:06Z
+last_modified_at: 2026-11-28T21:03:11Z
 parent: "Articles"
 nav_order: 1196
 tags:

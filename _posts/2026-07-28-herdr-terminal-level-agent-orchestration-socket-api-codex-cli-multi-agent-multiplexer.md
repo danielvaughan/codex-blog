@@ -1,7 +1,7 @@
 ---
 title: "Terminal-Level Agent Orchestration: Herdr's Socket API vs SDK-Based Multi-Agent Coordination for Codex CLI"
 date: 2026-07-28T09:00:00+00:00
-last_modified_at: 2026-11-28T19:05:06Z
+last_modified_at: 2026-11-28T21:03:11Z
 tags: ["codex-cli", "herdr", "multi-agent", "terminal-multiplexer", "socket-api", "orchestration", "agent-aware-terminal"]
 ---
 

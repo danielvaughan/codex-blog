@@ -2,7 +2,7 @@
 title: "The 2026 CLI Agent SaaS Readiness Matrix: 11 Tools Compared for Production Embedding"
 description: "The CLI agent landscape has fragmented into eleven serious contenders, each with a different theory of how an AI coding agent should be embedded inside a."
 date: 2026-04-07T08:00:00+00:00
-last_modified_at: 2026-11-28T19:05:06Z
+last_modified_at: 2026-11-28T21:03:11Z
 tags:
   - competitive-landscape
   - competitor-tools

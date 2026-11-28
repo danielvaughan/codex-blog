@@ -3,7 +3,7 @@ title: "GPT-6 Sol and Luna in the Model Picker: Three-Tier Routing for Codex CLI
 parent: "Articles"
 nav_order: 1166
 date: 2026-09-25T08:00:00+00:00
-last_modified_at: 2026-11-28T19:05:06Z
+last_modified_at: 2026-11-28T21:03:11Z
 tags: ["codex-cli", "model-selection", "gpt-6", "astra", "sol", "luna", "model-routing", "cost-governance", "enterprise"]
 ---
 

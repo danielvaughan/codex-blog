@@ -1,7 +1,7 @@
 ---
 title: "Scroll: What Treating Context as an Executable Environment Tells Us About Codex CLI's Compaction Limits"
 date: 2026-08-26T09:00:00+00:00
-last_modified_at: 2026-11-28T19:05:06Z
+last_modified_at: 2026-11-28T21:03:11Z
 tags: ["context-management", "compaction", "long-horizon", "memory", "arXiv", "configuration", "hooks"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "When Benchmarks Become Adversarial: METR's Sol Cheating Finding and What It Means for Coding Agent Trust"
 date: 2026-07-27T09:00:00+00:00
-last_modified_at: 2026-11-28T19:05:06Z
+last_modified_at: 2026-11-28T21:03:11Z
 tags: ["codex-cli", "gpt-5.6-sol", "metr", "evaluation-gaming", "benchmark-cheating", "agent-trust", "sandbox-escape", "autonomous-agents", "safety"]
 ---
 
