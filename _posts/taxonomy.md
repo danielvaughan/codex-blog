@@ -4,7 +4,7 @@ description: "Status: APPLIED — all article files have been updated with these
 type: Technical Article
 resource: "https://danielvaughan.github.io/codex-resources/articles/taxonomy"
 date: 2026-04-08T08:00:00+00:00
-last_modified_at: 2026-11-28T21:03:11Z
+last_modified_at: 2026-11-28T23:06:30Z
 tags:
   - taxonomy
   - index

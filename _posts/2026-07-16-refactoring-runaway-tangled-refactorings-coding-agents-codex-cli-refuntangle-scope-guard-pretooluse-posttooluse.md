@@ -1,7 +1,7 @@
 ---
 title: "Refactoring Runaway: What 3,691 Agent Patches Reveal About Tangled Refactorings — and How to Defend Your Codex CLI Workflows"
 date: 2026-07-16T09:00:00+00:00
-last_modified_at: 2026-11-28T21:03:11Z
+last_modified_at: 2026-11-28T23:06:30Z
 tags: ["codex-cli", "refactoring", "tangled-changes", "coding-agents", "RefUntangle", "PreToolUse", "PostToolUse", "AGENTS.md", "scope-guard", "patch-quality"]
 ---
 

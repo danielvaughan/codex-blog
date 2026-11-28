@@ -1,10 +1,44 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-28T21:03:11Z
+last_modified_at: 2026-11-28T23:06:30Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 28 November 2026 (Pass 15, ~23:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,135 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; alpha still rust-v0.174.0-alpha.9 (Nov 27).
+- ✅ **20 new issues detected** since Pass 14 (~17:00 UTC), across Windows, macOS, Linux sandbox, and Daybreak API.
+- ✅ **Article #207 written** — "Windows Codex Platform Health Dashboard — November 2026" → `articles/2026-11-28-windows-codex-platform-health-dashboard-november-2026.md`. Cluster threshold crossed: 7 distinct Windows failure threads now open simultaneously, three without workarounds.
+- ✅ **README updated** — articles count 2,135, Recent Articles list updated.
+
+**New issues this pass (notable):**
+- **#64516** — Windows desktop: missing Agent env setting, WSL guidance mismatch, MSIX PowerShell sandbox failure — **added to Windows cluster**
+- **#64515** — Daybreak `workflow_launch` returns HTTP 404 from chat; Desktop panel works — **new Daybreak API watch**
+- **#64514** — Persistent and worsening ChatGPT Dots and Work failures on Windows 11 — **added to Windows cluster**
+- **#64513** — macOS floating mascot overlay uses full-screen transparent windows, breaks Capture Selected Window — **new macOS watch**
+- **#64509** — Linux sandbox seccomp denies `setsockopt`; Node spawnSync/execSync fail with EPERM — **new Linux sandbox / WSL signal**
+- **#64502** — macOS ChatGPT Work: recent messages and entire short chats intermittently disappear — **potential join to multi-turn session-drop cluster**
+- **#64498** — `install.ps1` update fails with "untrusted mount point" on bin junction — **added to Windows MSIX cluster**
+
+**Updated cluster status:**
+- ✅ **#207 — Windows Platform Health Dashboard** — **written** (`articles/2026-11-28-windows-codex-platform-health-dashboard-november-2026.md`). 7 clusters covered.
+- 🔴 **Cybersecurity FP** — 15+ reports; article written (#213); watch for OpenAI response or new stable with filter changes.
+- 🟠 **#212 — EDR Quarantine Defence Kit** — still unwritten.
+- 🟡 **#214 — TUI Sprint / What's Coming in Codex 0.174** — watch for v0.174.0 stable.
+- 🟡 **Silent model substitution** (#64320, #64442) — two reports; waiting for a third or OpenAI comment.
+- 🟡 **Multi-turn session-drop / message loss** (#64375, #64502) — now two reports (#64375 CLI, #64502 macOS app). Watch for a third before writing.
+- 🟡 **Account-scoped capacity throttling** (#64434) — single report; watch for more.
+- 🆕 **Linux sandbox seccomp** (#64509) — single report; seccomp denies `setsockopt` with network off in WSL path. Watch for more.
+- 🆕 **Daybreak workflow_launch 404** (#64515) — single report; chat-side API route returns 404 while Desktop panel works. Watch for more.
+- 🆕 **macOS mascot overlay fullscreen windows** (#64513) — single report; breaks screen capture. Watch.
+- 🆕 **fd CLI options corrupt summaries** (#64333) — watching for a fix PR; Pass 8 partial fix incomplete.
+
 ---
 
 ## Article Triage — 28 November 2026 (Pass 14, ~17:00 UTC)

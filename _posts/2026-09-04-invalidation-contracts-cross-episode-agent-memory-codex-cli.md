@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1119
 title: "Invalidation Contracts for Cross-Episode Agent Memory: Why Row-Level Cache Eviction Recovers 32% of Your Token Budget"
 date: 2026-09-04T09:00:00+00:00
-last_modified_at: 2026-11-28T21:03:11Z
+last_modified_at: 2026-11-28T23:06:30Z
 tags: ["codex-cli", "memory", "mcp", "caching", "research", "hooks", "api-design"]
 ---
 
