@@ -5,7 +5,7 @@ timestamp: 2026-05-26T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-26-codex-cli-tauri-desktop-development-mcp-servers-ipc-rust-agent-workflows"
 tags: ["codex-cli", "tauri", "desktop-development", "mcp-server", "rust", "cross-platform", "ipc", "agent-workflows"]
 date: 2026-05-26T09:00:00+00:00
-last_modified_at: 2026-11-29T03:08:44Z
+last_modified_at: 2026-11-29T07:05:24Z
 ---
 # Codex CLI for Tauri Desktop Development: MCP Servers, IPC Debugging, and Cross-Platform Agent Workflows
 

@@ -1,10 +1,37 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-29T03:08:44Z
+last_modified_at: 2026-11-29T07:05:24Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 29 November 2026 (Pass 3, ~06:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,139 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; alpha still rust-v0.174.0-alpha.9 (Nov 27, unchanged).
+- ✅ **codex exec --json output accuracy cluster threshold crossed** — 8 bugs filed in a tight 02:00–04:00 UTC batch (#64525, #64530, #64531, #64533, #64537, #64538, #64539, #64542). Article written.
+- ✅ **Article written** — "Eight Ways codex exec --json Silently Lies to You" → `articles/2026-11-29-eight-ways-codex-exec-json-silently-lies.md`. nav_order 2137.
+- ✅ **README updated** — articles count 2,139; Recent Articles list updated.
+
+**Carry-over cluster status:**
+- 🔴 **Cybersecurity FP** — 16+ reports; article #213 written; watch for OpenAI response or new stable.
+- 🟠 **#212 — EDR Quarantine Defence Kit** — still unwritten.
+- 🟡 **#214 — TUI Sprint / What's Coming in Codex 0.174** — watch for v0.174.0 stable.
+- 🟡 **Silent model substitution** (#64320, #64442) — two reports; waiting for a third or OpenAI comment.
+- 🟡 **Multi-turn session-drop** (#64375, #64502) — two reports; watch for a third.
+- 🟡 **Linux sandbox seccomp** (#64509) — single report; watch.
+- 🟡 **Daybreak workflow_launch 404** (#64515) — single report; watch.
+- 🟡 **macOS mascot overlay fullscreen windows** (#64513) — single report; watch.
+- 🟡 **Subagent parent wake rejection** (#64519) — single report; watch.
+- 🟡 **MCP tools/list pagination timeout** (#64524) — single report; watch.
+- 🆕 **GPT-6.2 Sol Max Nov 28 regression** (#64546) — first named regression tied to Nov 28 Desktop rollout; instruction context lost mid-task on fresh conversations; single report, watch for second.
+- 🆕 **Windows DNS outage during Codex activity** (#64536) — unusual: DNS outages triggered by Codex-only sessions on Windows (no WSL); single report; watch.
+- 🆕 **Fourth hook failure: durable-host Work skips hooks.json** (#64534) — hooks.json command hooks never run in durable-host Work sessions (MCP servers work); distinct from #64518, #64284, #64288. Consider companion piece to hook-failures article.
+
 ---
 
 ## Article Triage — 29 November 2026 (Pass 1, ~00:30 UTC)
