@@ -1,7 +1,7 @@
 ---
 title: "The Seven-Day Safety Wall: How Codex's Cybersecurity Filter Is Blocking Legitimate Developer Work"
 date: 2026-11-27T10:00:00+00:00
-last_modified_at: 2026-11-29T01:06:41Z
+last_modified_at: 2026-11-29T03:08:44Z
 tags:
   - codex-cli
   - safety
@@ -101,7 +101,7 @@ A safety filter for a general-purpose coding agent faces a calibration problem t
 
 The fifteen-report cluster suggests the current filter does not solve this problem. It fires on surface-level keyword or embedding proximity, not on intent or use. It fires on the agent's own outputs. It fires inconsistently on identical prompts. And it provides no feedback loop: the user learns nothing about what triggered the block, cannot dispute it, and cannot establish context.
 
-The core-js maintainer's account makes the cost concrete. `core-js` has roughly 350 million weekly downloads.[^20] Its maintenance involves patching edge cases in browser APIs — work that is definitionally not a cyberattack and that benefits an enormous fraction of the web. If the filter cannot distinguish this work from attack tooling, it is not calibrated for the breadth of legitimate engineering that happens to touch security-adjacent terms.
+The core-js maintainer's account makes the cost concrete. `core-js` has roughly 100 million weekly downloads.[^20] Its maintenance involves patching edge cases in browser APIs — work that is definitionally not a cyberattack and that benefits an enormous fraction of the web. If the filter cannot distinguish this work from attack tooling, it is not calibrated for the breadth of legitimate engineering that happens to touch security-adjacent terms.
 
 ---
 
@@ -136,4 +136,4 @@ Three signals would change the picture materially.
 [^17]: New-chat workaround observed across multiple cluster reports; session-context accumulation hypothesis is the author's inference.
 [^18]: GitHub issue list and `notes/changelog-watch.md` Pass 11 (2026-11-27): "No maintainer response on any cluster issue."
 [^19]: Guardian V3 patch activity from `notes/changelog-watch.md` Passes 4–8: PRs #64157, #64160, #64166, #64187 all merged within the same window.
-[^20]: `core-js` weekly download count from npm registry, as of late November 2026 (consistently cited in the 300–360M range across package registry monitors).
+[^20]: `core-js` weekly download count from npm registry, as of late November 2026: approximately 95 million for the core-js package itself and approximately 22 million for core-js-pure, totalling roughly 120 million across the two main packages (npmjs.com, November 2026).
