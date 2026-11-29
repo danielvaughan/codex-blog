@@ -1,10 +1,43 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-29T11:36:52Z
+last_modified_at: 2026-11-29T13:04:47Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 29 November 2026 (Pass 4, ~12:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,139 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; alpha still rust-v0.174.0-alpha.9 (Nov 27, unchanged).
+- ✅ **Book chapter updates verified** — 7 of 8 items from `notes/book-update-plan.md` confirmed applied (commit 23c73e9): ch13 ×3 (PermissionRequest bypass caution, additionalContext separator note, silent-failure modes list), ch20 ×2 (codex exec --json unreliability caution + cross-reference), ch16 ×1 (headless stream omissions), ch17 ×1 (allowance-swing reports). Item 8 (ch21 core-js figure) correctly skipped — conditional on a safety-filter note that has not yet been written.
+- ✅ **Format fix verified** — commit 4512403 applied language tags to two bare fenced blocks in hooks article and escaped `\$100` in backlog. No further bare fences detected in new articles this pass.
+- ✅ **KB sweep issues logged** — nine new issues (#64548–#64556) from the ~09:30 UTC sweep are recorded in `notes/changelog-watch.md`. No new cluster has crossed the article-write threshold.
+
+**No articles written this pass** — no cluster threshold reached.
+
+**Carry-over cluster status:**
+- 🔴 **Cybersecurity FP** — 16+ reports; article #213 written; watch for OpenAI response or new stable.
+- 🟠 **#212 — EDR Quarantine Defence Kit** — still unwritten.
+- 🟡 **#214 — TUI Sprint / What's Coming in Codex 0.174** — watch for v0.174.0 stable.
+- 🟡 **Silent model substitution** (#64320, #64442) — two reports; waiting for a third or OpenAI comment.
+- 🟡 **Multi-turn session-drop** (#64375, #64502) — two reports; watch for a third.
+- 🟡 **Linux sandbox seccomp** (#64509) — single report; watch.
+- 🟡 **Daybreak workflow_launch 404** (#64515) — single report; watch.
+- 🟡 **macOS mascot overlay fullscreen windows** (#64513) — single report; watch.
+- 🟡 **MCP tools/list pagination timeout** (#64524) — single report; watch.
+- 🟡 **GPT-6.2 Sol Max Nov 28 regression** (#64546) — single report; watch for second.
+- 🟡 **Windows DNS outage during Codex activity** (#64536) — single report; watch.
+- 🟡 **Fourth hook failure: durable-host Work skips hooks.json** (#64534) — single report; companion piece to hook-failures article when a second report appears.
+- 🆕 **Windows SYSTEMROOT missing from MXC sandbox** (#64555) — high-impact; all local tools fail in Windows desktop chats under MXC. Single report but wide blast radius; watch for second.
+- 🆕 **TUI drops Markdown image destinations** (#64550) — CLI 0.172.0 + alpha.9; image href silently stripped over PTY. Single report; watch.
+- 🆕 **MCP schema `type + allOf` renders as `unknown`** (#64554) — single report; watch.
+- 🆕 **AGENTS.md side-chat scope regression** (#64556) — joins AGENTS.md scoping cluster; watch for second report.
+- 🆕 **Rate-limits regression** (#64549) — capacity errors despite 59% quota remaining; joins rate-limits cluster; watch for more.
+
 ---
 
 ## Article Triage — 29 November 2026 (Pass 3, ~06:00 UTC)
