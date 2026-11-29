@@ -1,10 +1,49 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-29T13:04:47Z
+last_modified_at: 2026-11-29T15:06:28Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 29 November 2026 (Pass 5, ~13:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,139 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; alpha still rust-v0.174.0-alpha.9 (Nov 27, unchanged).
+- ✅ **New issues logged** — 6 actionable issues filed since Pass 4 (~12:00–13:00 UTC): #64557, #64558, #64560, #64562, #64563, #64573. Issue #64561 withdrawn; skipped.
+
+**No articles written this pass** — no cluster threshold reached.
+
+**New signals this pass:**
+- 🆕 **Windows auto-upgrade "dubious ownership" on network drives** (#64558) — `git` refuses to access the Codex staging repo when `CODEX_HOME` is on a mapped network drive; marketplace auto-upgrade fails. Single report; joins Windows cluster.
+- 🆕 **[VS Code][Windows] safety alternative shortcuts broken** (#64560) — Shift+Escape / Ctrl+C fail to open a new chat; Feedback dialog does not appear in VS Code on Windows. Single report; joins Windows cluster.
+- 🆕 **Cybersecurity FP cluster adds 3 more reports** (#64562, #64563, #64573) — "This content can't be shown" and cybersecurity interruption FPs during active development sessions. Cluster now 19+ reports. Article #213 already published; watch for OpenAI response or new stable with filter changes.
+- 🆕 **Cross-agent auditing FR** (#64557) — feature request for read-only cross-agent audit mode (Codex, Claude Code, Gemini). No bug signal; FR only.
+
+**Carry-over cluster status (unchanged from Pass 4):**
+- 🔴 **Cybersecurity FP** — 19+ reports; article #213 written; watch for OpenAI response or new stable.
+- 🟠 **#212 — EDR Quarantine Defence Kit** — still unwritten.
+- 🟡 **#214 — TUI Sprint / What's Coming in Codex 0.174** — watch for v0.174.0 stable.
+- 🟡 **Silent model substitution** (#64320, #64442) — two reports; waiting for a third or OpenAI comment.
+- 🟡 **Multi-turn session-drop** (#64375, #64502) — two reports; watch for a third.
+- 🟡 **Linux sandbox seccomp** (#64509) — single report; watch.
+- 🟡 **Daybreak workflow_launch 404** (#64515) — single report; watch.
+- 🟡 **macOS mascot overlay fullscreen windows** (#64513) — single report; watch.
+- 🟡 **MCP tools/list pagination timeout** (#64524) — single report; watch.
+- 🟡 **GPT-6.2 Sol Max Nov 28 regression** (#64546) — single report; watch for second.
+- 🟡 **Windows DNS outage during Codex activity** (#64536) — single report; watch.
+- 🟡 **Fourth hook failure: durable-host Work skips hooks.json** (#64534) — single report; watch.
+- 🟡 **Windows SYSTEMROOT missing from MXC sandbox** (#64555) — single report; watch.
+- 🟡 **TUI drops Markdown image destinations** (#64550) — single report; watch.
+- 🟡 **MCP schema `type + allOf` renders as `unknown`** (#64554) — single report; watch.
+- 🟡 **AGENTS.md side-chat scope regression** (#64556) — single report; watch.
+- 🟡 **Rate-limits regression** (#64549) — joins rate-limits cluster; watch.
+- 🟡 **Windows auto-upgrade "dubious ownership" on network drives** (#64558) — single report; watch.
+- 🟡 **[VS Code][Windows] safety shortcuts broken** (#64560) — single report; watch.
+
 ---
 
 ## Article Triage — 29 November 2026 (Pass 4, ~12:00 UTC)
