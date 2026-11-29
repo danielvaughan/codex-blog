@@ -1,10 +1,69 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-29T17:08:17Z
+last_modified_at: 2026-11-29T21:06:38Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 29 November 2026 (Pass 6, ~21:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,140 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; alpha still rust-v0.174.0-alpha.9 (Nov 27, unchanged).
+- ✅ **Capacity errors / 300s retry cluster threshold crossed** — five reports (#64549, #64598, #64609, #64618, #64632) confirm "Selected model is at capacity" after HTTP 200, with server-directed 300–360s retry delays, persisting even with 100% quota remaining. Article written.
+- ✅ **Article written** — "HTTP 200, Then Nothing: Codex's Model-Capacity Errors and the 300-Second Retry Wall" → `articles/2026-11-29-codex-model-capacity-errors-300s-retry-delays.md`. nav_order 2140.
+- ✅ **README updated** — articles count 2,140; Recent Articles list updated.
+
+**New signals this pass (since ~13:00 UTC):**
+- 🆕 **Cybersecurity FP — 7 more reports** (#64594, #64619, #64620, #64627, #64628, #64631, #64636) — cluster now 26+ reports; article #213 published. Watch for OpenAI response or new stable.
+- 🆕 **Capacity errors / 300s retry** (#64549, #64598, #64609, #64618, #64632) — **threshold crossed; article written** (see above).
+- 🆕 **ChatGPT Work MCP env vars drops** (#64622, #64625) — Work launches local stdio MCP servers with missing env vars; two distinct failure modes (literal env value dropped vs. entire server omitted when `source = "local"`). Two reports; watch for third.
+- 🆕 **Dots regression since Nov 26** (#64621) — wrong Codex task destination, one-way handoffs, weaker proactive behaviour after Nov 26 Desktop update. Single report; watch.
+- 🆕 **Reconnecting 5/5 — macOS Desktop** (#64611) — 1h 26m run with recurring "Reconnecting 5/5" on macOS. Single report; joins reconnect cluster.
+- 🆕 **TUI /worktree delete fails from subdirectory** (#64615) — deleting a clean listed worktree fails when cwd is a subdirectory absent from that worktree. Single report; watch.
+- 🆕 **Linux desktop attachment double-submit** (#64602) — attachment fails in existing chat until same file is attached twice. Single report; watch.
+- 🆕 **Cloud Environment toggle freezes** (#64604) — toggle for Cloud Environment repeatedly freezes when switching on or off. Single report; watch.
+- 🆕 **Linux stale npm-cache path in Code Mode** (#64613) — resumed Linux sessions use stale npm-cache path for Code Mode host. Single report; watch.
+- 🆕 **Windows Computer Use omits visible main window** (#64606) — detects running .exe but omits its visible main window. Single report; watch.
+- 🆕 **macOS arm64 AF_UNIX bind EPERM** (#64605) — `AF_UNIX bind` returns `EPERM` during local MCP/IPC development. Single report; watch.
+- 🆕 **App sidebar mixes personal and business chats** (#64630) — single report; watch.
+- 🆕 **Subagent requires manual restart after usage limit resets** (#64623) — single report; watch.
+- 🆕 **ChatGPT Work macOS Durable WebSocket HTTP 4xx** (#64633) — Work fails to create local workspace. Single report; watch.
+- 🆕 **macOS Fast User Switching loses cross-chat messaging** (#64635) — second user loses cross-chat messaging after fast user switch. Single report; watch.
+- 🆕 **GPT-6.2 Sol Nov 28 regression — second report** (#64546, #64632 partly) — watch; cluster growing.
+
+**Carry-over cluster status:**
+- 🔴 **Cybersecurity FP** — 26+ reports; article #213 written; watch for OpenAI response or new stable.
+- 🟠 **#212 — EDR Quarantine Defence Kit** — still unwritten.
+- 🟡 **#214 — TUI Sprint / What's Coming in Codex 0.174** — watch for v0.174.0 stable.
+- 🟡 **ChatGPT Work MCP env vars drops** (#64622, #64625) — two reports; watch for third.
+- 🟡 **Silent model substitution** (#64320, #64442) — two reports; watch for third or OpenAI comment.
+- 🟡 **Multi-turn session-drop** (#64375, #64502) — two reports; watch for third.
+- 🟡 **Linux sandbox seccomp** (#64509) — single report; watch.
+- 🟡 **Daybreak workflow_launch 404** (#64515) — single report; watch.
+- 🟡 **macOS mascot overlay fullscreen windows** (#64513) — single report; watch.
+- 🟡 **MCP tools/list pagination timeout** (#64524) — single report; watch.
+- 🟡 **GPT-6.2 Sol Max Nov 28 regression** (#64546) — single report; watch.
+- 🟡 **Windows DNS outage during Codex activity** (#64536) — single report; watch.
+- 🟡 **Fourth hook failure: durable-host Work skips hooks.json** (#64534) — single report; watch.
+- 🟡 **Windows SYSTEMROOT missing from MXC sandbox** (#64555) — single report; watch.
+- 🟡 **TUI drops Markdown image destinations** (#64550) — single report; watch.
+- 🟡 **MCP schema `type + allOf` renders as `unknown`** (#64554) — single report; watch.
+- 🟡 **AGENTS.md side-chat scope regression** (#64556) — single report; watch.
+- 🟡 **Windows auto-upgrade "dubious ownership" on network drives** (#64558) — single report; watch.
+- 🟡 **[VS Code][Windows] safety shortcuts broken** (#64560) — single report; watch.
+- 🟡 **Dots regression since Nov 26** (#64621) — single report; watch.
+- 🟡 **TUI /worktree delete from subdirectory** (#64615) — single report; watch.
+- 🟡 **ChatGPT Work macOS Durable WebSocket HTTP 4xx** (#64633) — single report; watch.
+- 🟡 **macOS Fast User Switching loses cross-chat messaging** (#64635) — single report; watch.
+- 🟡 **Cloud Environment toggle freezes** (#64604) — single report; watch.
+- 🟡 **Linux desktop attachment double-submit** (#64602) — single report; watch.
+- 🟡 **macOS arm64 AF_UNIX bind EPERM** (#64605) — single report; watch.
+- 🟡 **Linux stale npm-cache path in Code Mode** (#64613) — single report; watch.
+
 ---
 
 ## Article Triage — 29 November 2026 (Pass 5, ~13:00 UTC)
