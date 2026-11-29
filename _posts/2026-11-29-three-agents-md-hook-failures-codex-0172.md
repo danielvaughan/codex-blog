@@ -1,7 +1,7 @@
 ---
 title: "Three Ways AGENTS.md Hooks Silently Fail in Codex 0.172.0"
 date: 2026-11-29T00:30:00+00:00
-last_modified_at: 2026-11-29T10:08:01Z
+last_modified_at: 2026-11-29T11:36:52Z
 tags:
   - agents-md
   - hooks
@@ -79,7 +79,7 @@ When a `SessionStart` hook returns `additionalContext`, the text is concatenated
 
 The model receives something like:
 
-```
+```text
 <your injected codebase map ending in ...src/main.rsPlease refactor the auth module
 ```
 
@@ -122,7 +122,7 @@ With `daemon_auto_start` enabled (the default), the first `codex` invocation sta
 
 The daemon runs every session's hooks and stdio MCP servers as its own child processes — and inherits its environment from the first CLI that started it. A second CLI opened in a different terminal sends hooks into the daemon's environment, which is the **first terminal's** environment.
 
-```
+```text
 Terminal A: env MARK=A codex        ← starts daemon with MARK=A
 Terminal B: env MARK=B codex        ← connects to existing daemon
   B's hook: echo $MARK              ← prints A, not B

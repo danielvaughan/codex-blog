@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-29T10:08:01Z
+last_modified_at: 2026-11-29T11:36:52Z
 tags:
   - backlog
   - planning
@@ -132,7 +132,7 @@ tags:
 - ✅ **Health check** — repo clean; v0.172.0 stable unchanged. Alpha now rust-v0.174.0-alpha.9 (Nov 27 — no change since last pass).
 - ✅ **Article #210 written** — "Windows Codex Desktop Is Hiding Your Conversation History — MSIX Rollback Fixes It" → `articles/2026-11-28-windows-codex-desktop-hidden-history-msix-regression.md` + Substack draft. Fresh issue #64435 opened today; clear reproduction; last working MSIX version confirmed; data not lost.
 - ✅ **New issue logged** — #64442: [Windows Codex] Model used after rollout may differ from intended GPT-6 Astra without warning → corroborates #64320 (silent model substitution cluster). Two reports now.
-- ✅ **New issue noted** — #64434: Persistent account-dependent capacity failures on $100 Pro plan across 7 model IDs. Single report with controlled cross-account reproduction. Watch for more.
+- ✅ **New issue noted** — #64434: Persistent account-dependent capacity failures on \$100 Pro plan across 7 model IDs. Single report with controlled cross-account reproduction. Watch for more.
 - ✅ **README counts updated** — articles: 2,134 (was 2,133), substack-drafts: 335.
 
 **Updated cluster status:**
