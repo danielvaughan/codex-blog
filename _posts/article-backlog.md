@@ -1,10 +1,45 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-28T23:06:30Z
+last_modified_at: 2026-11-29T01:06:41Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 29 November 2026 (Pass 1, ~00:30 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,136 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; alpha still rust-v0.174.0-alpha.9 (Nov 27, unchanged).
+- ✅ **8 new issues detected** since Pass 15 (~23:00 UTC Nov 28): #64517–#64524.
+- ✅ **Hook-contract reliability cluster threshold crossed** — #64518 is the third distinct hook failure mode (#64284 `request_permissions` bypass, #64288 `additionalContext` separator missing, #64518 daemon environment contamination). Article written.
+- ✅ **Article written** — "Three Ways AGENTS.md Hooks Silently Fail in Codex 0.172.0" → `articles/2026-11-29-three-agents-md-hook-failures-codex-0172.md`. nav_order 2136.
+- ✅ **README/counts not yet updated** — article count now 2,136.
+
+**New issues this pass (notable):**
+- **#64517** — macOS: Weekly Pro plan usage briefly shows 99% remaining, then reverts — cosmetic quota display glitch; low priority, single report.
+- **#64518** — Hooks and MCP servers under shared app-server daemon get the first CLI's environment — **CRITICAL: third hook-contract failure mode; triggers article write** (joins #64284, #64288).
+- **#64519** — Codex Desktop rejects native subagent's request to wake its idle parent — multi-agent coordination issue; single report; watch for more.
+- **#64520** — Browser Use blocks vk.ru despite Always allow setting — edge case, single report.
+- **#64521** — Repeated cybersecurity false positives during Max for Live MIDI development — **joins cybersecurity FP cluster** (now 16+ reports); article #213 already written; watch for OpenAI response.
+- **#64523** — macOS Remote: Mac mini projects disappeared from sidebar and project picker — single report; watch.
+- **#64524** — MCP tools/list pagination times out after 30 s despite healthy per-page responses — single MCP reliability report; watch.
+
+**Updated cluster status:**
+- ✅ **Hook-contract reliability** (#64284, #64288, #64518) — **article written** (`articles/2026-11-29-three-agents-md-hook-failures-codex-0172.md`). Three distinct failure modes documented with workarounds.
+- 🔴 **Cybersecurity FP** — 16+ reports; article #213 already written; watch for OpenAI response or new stable with filter changes.
+- 🟠 **#212 — EDR Quarantine Defence Kit** — still unwritten.
+- 🟡 **#214 — TUI Sprint / What's Coming in Codex 0.174** — watch for v0.174.0 stable.
+- 🟡 **Silent model substitution** (#64320, #64442) — two reports; waiting for a third or OpenAI comment.
+- 🟡 **Multi-turn session-drop** (#64375, #64502) — two reports; watch for a third.
+- 🟡 **Linux sandbox seccomp** (#64509) — single report; watch.
+- 🟡 **Daybreak workflow_launch 404** (#64515) — single report; watch.
+- 🟡 **macOS mascot overlay fullscreen windows** (#64513) — single report; watch.
+- 🆕 **Subagent parent wake rejection** (#64519) — single report; multi-agent coordination failure; watch.
+- 🆕 **MCP tools/list pagination timeout** (#64524) — single report; watch.
+
 ---
 
 ## Article Triage — 28 November 2026 (Pass 15, ~23:00 UTC)
