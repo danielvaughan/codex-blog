@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-29T15:06:28Z
+last_modified_at: 2026-11-29T17:08:17Z
 tags:
   - backlog
   - planning
@@ -308,10 +308,10 @@ tags:
 
 ### 213 · The Seven-Day Safety Wall: How Codex's Cybersecurity Filter Is Blocking Legitimate Developer Work
 
-1. 📝 **The Seven-Day Safety Wall: How Codex's Cybersecurity Filter Is Blocking Legitimate Developer Work** — Identified 2026-11-26 by Pass 5 hourly triage
+1. ✅ **The Seven-Day Safety Wall: How Codex's Cybersecurity Filter Is Blocking Legitimate Developer Work** — Written 2026-11-27; rated 4.8 in Pass 32 (articles-index.md). Published as `articles/2026-11-27-codex-cybersecurity-filter-false-positives-seven-day-safety-wall.md`.
    - Sources: #64170 (core-js maintainer; 63 failed turns, 20 chats, Nov 20–26); #64175 (this pass); #64141, #64143 (Pass 3); #64065, #64066 (earlier); #63131, #63092, #62941, #63583 (cross-referenced in #64170); `notes/changelog-watch.md` Pass 3–5 cluster summaries.
    - Gap: The cybersecurity false-positive cluster has grown over seven days from isolated reports to a career-impacting blocker for at least one prominent OSS maintainer (core-js). This article synthesises the full cluster: what triggers the filter (polyfill work, Minecraft Bedrock monitoring, SQLite concurrency fixes, 86Box debugging, academic security research, PowerShell launch text), what does not trigger it (context, phrasing), what OpenAI has said (nothing yet), what workarounds exist (rephrasing, splitting requests), and what the pattern reveals about safety-filter calibration in a general-purpose coding agent. The core-js maintainer's account — 63 blocked turns across 20 chats — is the clearest documentation of systemic impact. Editorial angle: this is a teachable case study in filter over-reach vs. developer trust; not an attack on OpenAI safety intent.
-   - Priority: 🔴 Urgent — cluster is live, growing, and now has a high-credibility anchor report from a known OSS maintainer; write before OpenAI responds so the article frames the problem rather than reacting to a fix.
+   - Priority was: 🔴 Urgent — now complete.
 
 **Existing high-priority items (unchanged):**
 - 🔴 #209 — The Transparency Ratchet (December quota merger window closing)
