@@ -1,7 +1,7 @@
 ---
 title: "Eight Ways codex exec --json Silently Lies to You"
 date: 2026-11-29T06:00:00+00:00
-last_modified_at: 2026-11-29T07:05:24Z
+last_modified_at: 2026-11-29T10:08:01Z
 tags:
   - codex-cli
   - exec
@@ -13,7 +13,7 @@ tags:
   - multi-agent
   - spawn-agent
 nav_order: 2137
-copy_edited: false
+copy_edited: true
 ---
 
 # Eight Ways `codex exec --json` Silently Lies to You
@@ -100,7 +100,7 @@ The bugs below were filed in a batch on 29 November 2026, suggesting systematic 
 
 **What happens:** The `spawn_agent` v2 API exposes a parameter named `task_name` in its JSON schema. When validation fails, the error message refers to a field called `name` — a field that does not exist in the schema. The parameter name in the spec and the parameter name in the error message are different.
 
-**Why it matters:** Developers writing orchestration code that programmatically constructs `spawn_agent` calls, and hitting validation errors, receive a message pointing them to fix a field that is not the actual field in the schema. This is a debugging dead end.
+**Why it matters:** Developers who write orchestration code that programmatically constructs `spawn_agent` calls and hit validation errors receive a message pointing them to a field that does not exist in the schema. This is a debugging dead end.
 
 **Workaround:** Ignore the `name` reference in the error message. The correct field name is `task_name`. The issue is a documentation/error-string mismatch; the runtime accepts `task_name` correctly.
 
@@ -134,4 +134,4 @@ If you are running `codex exec --json` in production today:
 4. **Log `max_threads` at session start** — do not rely on `AgentLimitReached` to tell you the limit (#64537).
 5. **Cross-reference debug logs for collaborative tool failures** — the JSON stream will not tell you why they failed (#64538).
 
-Watch the [openai/codex](https://github.com/openai/codex) issues tracker for fixes — given the systematic nature of the batch, a targeted patch release addressing these is plausible within the v0.172.x or v0.174.0 cycle.
+Watch the [openai/codex](https://github.com/openai/codex) issue tracker for fixes — given the systematic nature of the batch, a targeted patch release addressing these is plausible within the v0.172.x or v0.174.0 cycle.

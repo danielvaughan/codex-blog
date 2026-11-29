@@ -1,7 +1,7 @@
 ---
 title: "Windows Codex Platform Health Dashboard — November 2026"
 date: 2026-11-28T23:00:00+00:00
-last_modified_at: 2026-11-29T07:05:24Z
+last_modified_at: 2026-11-29T10:08:01Z
 tags:
   - codex-cli
   - windows
@@ -35,7 +35,7 @@ The second, reported in issue [#64498](https://github.com/openai/codex/issues/64
 
 **Workaround:** Roll back to MSIX 26.1111.9664.0 to restore conversation history. For the PowerShell installer failure, manually remove the bin junction (`rmdir /s /q %LOCALAPPDATA%\Programs\codex\bin` or the equivalent junction path) before re-running `install.ps1`.
 
-**Severity:** High. Two separate packaging defects in a single month indicates systemic fragility in the Windows release pipeline.
+**Severity:** High. Two separate packaging defects in a single month indicate systemic fragility in the Windows release pipeline.
 
 ---
 
@@ -43,7 +43,7 @@ The second, reported in issue [#64498](https://github.com/openai/codex/issues/64
 
 **What is broken:** Issue [#64295](https://github.com/openai/codex/issues/64295) documents a full Codex failure on machines running Numecent Cloudpaging (StreamingFSD), a virtual-application delivery layer used heavily in enterprise and financial-services environments. Cloudpaging intercepts file replacement operations at the kernel level. The Codex MSIX package relies on those operations during Local Work and when switching between Codex modes. With Cloudpaging active, file replacement silently fails, leaving Codex in an inconsistent state where both Local Work and Codex mode switches break.
 
-The root cause is an architectural conflict: MSIX virtualizes the file system at the app container boundary, and Cloudpaging virtualizes it at the driver level. The two layers disagree on who owns the replacement operation.
+The root cause is an architectural conflict: MSIX virtualises the file system at the app container boundary, and Cloudpaging virtualises it at the driver level. The two layers disagree on who owns the replacement operation.
 
 This is not a niche configuration. Cloudpaging is sold specifically for enterprise desktop environments where admins need to stream applications without full installation. Any enterprise Codex rollout on a Cloudpaging estate will hit this wall.
 
