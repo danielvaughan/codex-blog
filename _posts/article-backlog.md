@@ -1,10 +1,21 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-30T07:13:05Z
+last_modified_at: 2026-11-30T07:13:57Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 30 November 2026 (Pass 1, ~09:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,141 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; alpha still rust-v0.174.0-alpha.9 (Nov 27, unchanged).
+- ✅ **Article #212 written** — "The EDR Quarantine Defence Kit: How to Keep Codex CLI Running in Enterprise Windows Environments" → `articles/2026-11-30-codex-cli-edr-quarantine-defence-kit-enterprise-windows-powershell-encoded-command.md`. nav_order 2141. Companion to the Nov 12 explainer; covers config fix (`tui.notifications = false`), OSC 9 / BEL alternatives, custom `notify` command without `-EncodedCommand`, CrowdStrike / MDE / SentinelOne / Carbon Black exclusion patterns, Intune MDM deployment script, and EDR detection confirmation steps.
+- ✅ **README updated** — articles count 2,141; Recent Articles list updated.
+
 ---
 
 ## Article Triage — 29 November 2026 (Pass 6, ~21:00 UTC)
@@ -37,7 +48,7 @@ tags:
 
 **Carry-over cluster status:**
 - 🔴 **Cybersecurity FP** — 26+ reports; article #213 written; watch for OpenAI response or new stable.
-- 🟠 **#212 — EDR Quarantine Defence Kit** — still unwritten.
+- ✅ **#212 — EDR Quarantine Defence Kit** — article written 2026-11-30 → `articles/2026-11-30-codex-cli-edr-quarantine-defence-kit-enterprise-windows-powershell-encoded-command.md`.
 - 🟡 **#214 — TUI Sprint / What's Coming in Codex 0.174** — watch for v0.174.0 stable.
 - 🟡 **ChatGPT Work MCP env vars drops** (#64622, #64625) — two reports; watch for third.
 - 🟡 **Silent model substitution** (#64320, #64442) — two reports; watch for third or OpenAI comment.
