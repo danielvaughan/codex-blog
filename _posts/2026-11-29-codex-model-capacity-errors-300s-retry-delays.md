@@ -1,7 +1,7 @@
 ---
 title: "HTTP 200, Then Nothing: Codex's Model-Capacity Errors and the 300-Second Retry Wall"
 date: 2026-11-29T21:00:00+00:00
-last_modified_at: 2026-11-29T21:06:38Z
+last_modified_at: 2026-11-30T03:15:57Z
 tags:
   - codex-cli
   - bug
@@ -19,7 +19,7 @@ copy_edited: true
 
 Since approximately 24 November 2026, a cluster of five GitHub reports documents a consistent failure mode in Codex Desktop and CLI 0.172.0: requests receive an HTTP 200 response, then the stream closes before any completion with the message "Selected model is at capacity. Please try a different model." The client then waits a server-directed 300–360 seconds before the next automatic retry.
 
-The errors are not confined to users who have exhausted their quota. At least two reports describe the failure occurring immediately after a weekly usage reset, with `/status` confirming 100% of the allowance remaining. The pattern affects multiple subscription tiers (ChatGPT Pro, Pro 200, Plus), multiple models (gpt-6.2-sol, gpt-6-astra, gpt-6-luna), and multiple platforms (macOS, Windows, Windows VPS). This article documents what the five reports show, why the behaviour is alarming, and what you can do while waiting for a fix.
+The errors are not confined to users who have exhausted their quota. At least two reports describe the failure occurring immediately after a weekly usage reset, with `/status` confirming 100% of the allowance remaining. The pattern affects multiple subscription tiers (ChatGPT Pro, Pro 200, Plus), multiple models (gpt-6.2-sol, gpt-6.2-astra, gpt-6-luna), and multiple platforms (macOS, Windows, Windows VPS). This article documents what the five reports show, why the behaviour is alarming, and what you can do while waiting for a fix.
 
 ---
 
@@ -33,7 +33,7 @@ What is atypical in the November 2026 cluster is not the error itself but three 
 
 **Second**, the errors are persistent across a full day's work, not isolated to a brief traffic spike. Issue #64598 documents six days of data: from 24 November 2026 to 29 November, the reporter received 309 requests, of which only 143 succeeded — a 46.3% success rate. The immediately preceding period (20–22 November) on the same account, same build, same model, and same network recorded 100% success.[^2]
 
-**Third**, the errors occur even when the client's own usage quota shows no constraint. Issue #64609 describes a Pro 200 subscriber who reset their weekly usage on 29 November, confirmed 100% remaining via `/status`, sent a minimal prompt ("hi") against gpt-6.2-sol, and immediately received the capacity error.[^3]
+**Third**, the errors occur even when the client's own usage quota shows no constraint. Issue #64609 describes a Pro 200 subscriber who reset their weekly usage on 29 November, confirmed 100% remaining via `/status`, sent a minimal prompt ("hi") against gpt-6.2-sol, and immediately received a server-side error ("You've hit your usage limit") — a distinct message from the "Selected model is at capacity" errors in the other reports, but confirming the same pattern: server-side quota enforcement misfires when the client's displayed quota shows no constraint.[^3]
 
 ---
 
@@ -49,7 +49,7 @@ The most detailed report. HTTP 200 is received; the stream closes; "Selected mod
 
 ### #64609 — Rate-limited immediately after a Pro 200 reset (filed 15:57 UTC, 29 November)
 
-Demonstrates that quota availability does not prevent capacity errors. Pro 200 subscriber, usage reset confirmed at 100%, error returned on a minimal "hi" prompt. Subscription tier and quota state are therefore independent variables from the server-side capacity gate.[^5]
+Demonstrates that quota availability does not prevent server-side errors. Pro 200 subscriber, usage reset confirmed at 100%, error returned on a minimal "hi" prompt. The error message was "You've hit your usage limit" (a quota-enforcement error rather than "Selected model is at capacity"), but the underlying pattern is identical: the server rejects requests while the client's own `/status` shows no constraint. Subscription tier and displayed quota state are therefore independent variables from the server-side gate.[^5]
 
 ### #64618 — Windows Codex Desktop, 329–359s delays with server-directed retry on Plus quota (filed 16:36 UTC, 29 November)
 
@@ -81,7 +81,7 @@ The collective evidence eliminates several obvious explanations.
 
 - **User quota exhaustion** — #64609 rules this out directly (100% remaining, immediate failure).
 - **Platform-specific networking** — reports span macOS iTerm2, Windows native Desktop, and Windows VPS PowerShell.
-- **Model-specific capacity** — gpt-6.2-sol, gpt-6-astra, and gpt-6-luna are all affected.
+- **Model-specific capacity** — gpt-6.2-sol, gpt-6.2-astra, and gpt-6-luna are all affected.
 - **Subscription tier** — Pro, Pro 200, Plus, and Team are all represented.
 - **A single client build** — the CLI variant (0.172.0) and the Desktop variant (0.171.0-alpha.13.2 embedded in 26.1120.50957) are both affected.
 
