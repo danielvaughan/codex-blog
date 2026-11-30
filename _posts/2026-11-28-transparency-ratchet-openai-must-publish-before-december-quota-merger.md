@@ -1,7 +1,7 @@
 ---
 title: "The Transparency Ratchet: What OpenAI Must Publish Before the December Quota Merger"
 date: 2026-11-28T09:00:00+00:00
-last_modified_at: 2026-11-30T07:13:57Z
+last_modified_at: 2026-11-30T07:19:20Z
 parent: "Articles"
 nav_order: 2133
 tags:

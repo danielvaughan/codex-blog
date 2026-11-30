@@ -1,7 +1,8 @@
 ---
 title: "One Trigger, One Job? What Codex's Own Skill Creator and Skill Catalogue Code Actually Say"
 date: 2026-11-30T09:00:00+00:00
-last_modified_at: 2026-11-30T07:13:57Z
+last_modified_at: 2026-11-30T07:19:20Z
+nav_order: 2142
 tags:
   - codex-cli
   - skills
@@ -10,7 +11,10 @@ tags:
   - context-budget
   - agents-md
   - source-reading
+copy_edited: true
 ---
+
+# One Trigger, One Job? What Codex's Own Skill Creator and Skill Catalogue Code Actually Say
 
 "One job, one trigger per skill" is good advice, and it is repeated everywhere. It is also not quite what Codex's own bundled skills do, and it is not what the skill-writing guide shipped inside Codex says. This article reads the Codex source at commit `9ba0cea` (24 November 2026)[^1] to separate the part of the rule that the client enforces, the part it recommends, and the part that is folklore.
 
