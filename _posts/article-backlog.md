@@ -1,10 +1,28 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-30T11:08:26Z
+last_modified_at: 2026-11-30T23:06:44Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 30 November 2026 (Pass 3, ~18:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,141 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; v0.174.0-alpha.9 (Nov 27) remains latest alpha.
+- ✅ **Count correction noted** — Pass 2 header incorrectly recorded 2,143 articles; corrected to 2,141 by post-pass commit `fix(readme): correct articles count from 2,143 to 2,141`. Actual `.md` count in `articles/`: 2,141. No files added or removed.
+- ✅ **Backlog housekeeping** — marked items #207, #209, and #212 as ✅ in their backlog entries. All three articles were written in earlier passes/days but their backlog entries had not been updated.
+
+**Remaining high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#214** — TUI Sprint / What's Coming in Codex 0.174 — 🟡 Watch (hold for v0.174.0 stable)
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — still unwritten (hold until after December merger)
+
 ---
 
 ## Article Triage — 30 November 2026 (Pass 2, ~12:00 UTC)
@@ -17533,10 +17551,10 @@ The following gaps were identified during the 17 June 2026 article rating review
 
 ### 207 · The Windows Platform Health Dashboard (Premium)
 
-1. 📝 **Windows Platform Health Dashboard: Structuring the November 2026 Reliability Crisis for Enterprise Decision-Makers** — Identified 2026-11-17 by article-rater
+1. ✅ **Windows Platform Health Dashboard: Structuring the November 2026 Reliability Crisis for Enterprise Decision-Makers** — Written 2026-11-28 → `articles/2026-11-28-windows-codex-platform-health-dashboard-november-2026.md`
    - Sources: PowerShell -EncodedCommand EDR Quarantine (4.0), The Git Bash Trap (3.8), 1,300 Zombies macOS article (4.2), Three Releases Three Windows Regressions (3.8), v0.167.0/v0.168.0 Stable articles. 7+ Windows/WSL GitHub issues in 24 hours: #60793, #60723, #60874, #60801, #60600, #60549, #60204.
    - Gap: The November Windows reliability cluster (EDR quarantine, silent Git Bash fallback, MCP startup crash, macOS zombie processes) is large enough for a premium synthesis. Key sections: structural root cause analysis (shared platform test surface), enterprise adoption risk assessment by use case (VSCode extension, CI/CD, WSL-heavy teams), explicit platform quality KPIs OpenAI should publish, roadmap recommendations. The EDR quarantine issue specifically affects enterprise segments OpenAI is actively targeting with Azure integration investments.
-   - Priority: 🟠 High — time-sensitive; cluster is live; enterprise decision-makers need a consolidated reference.
+   - Priority: 🟠 High — time-sensitive; cluster is live; enterprise decision-makers need a consolidated reference. **Status: written and published.**
 
 ### 208 · The Release Discipline Manifesto
 
@@ -17547,10 +17565,10 @@ The following gaps were identified during the 17 June 2026 article rating review
 
 ### 209 · The Transparency Ratchet: What OpenAI Must Publish Before December
 
-1. 📝 **The Transparency Ratchet: What OpenAI Must Publish Before the December Quota Merger** — Identified 2026-11-17 by article-rater
+1. ✅ **The Transparency Ratchet: What OpenAI Must Publish Before the December Quota Merger** — Written 2026-11-28 → `articles/2026-11-28-transparency-ratchet-openai-must-publish-before-december-quota-merger.md`
    - Sources: OpenAI December Quota Merger (4.5), December Limits Maths (4.5), The Compaction Spiral (4.8), The Token Spiral (4.5), community.openai.com megathread (1,048+ replies). Page 12 analytical case from December Limits Maths article.
    - Gap: The community's analytical case for transparency is now coherent and rigorous — this article synthesises it into a concrete disclosure checklist: unified allowance figures by tier (minimum viable), consumption metrics dashboard with model-level breakdown, correction-cycle token burn acknowledgement, 90-day post-merger review commitment. The information-theoretic argument (withholding data about an economic exchange is itself evidence about the direction of unfairness) elevates this above a complaint into a governance argument. Time-bounded: OpenAI has approximately 2–3 weeks before December to respond credibly.
-   - Priority: 🔴 Urgent — December window is imminent; community migration plans are forming now.
+   - Priority was: 🔴 Urgent — December window is imminent; community migration plans are forming now. **Status: written and published.**
 
 ### 210 · The Remote-Work AI Agent Playbook
 
@@ -17569,7 +17587,7 @@ The following gaps were identified during the 17 June 2026 article rating review
 
 ### 212 · EDR Quarantine Defence Kit: Windows Enterprise Safe Deployment
 
-1. 📝 **EDR Quarantine Defence Kit: Auditing Codex CLI's Windows Subprocess Surface Against Enterprise Security Tools** — Identified 2026-11-23 by article-rater
+1. ✅ **EDR Quarantine Defence Kit: Auditing Codex CLI's Windows Subprocess Surface Against Enterprise Security Tools** — Written 2026-11-30 → `articles/2026-11-30-codex-cli-edr-quarantine-defence-kit-enterprise-windows-powershell-encoded-command.md`
    - Sources: PowerShell -EncodedCommand EDR Quarantine (4.0, Pass 26), Windows Binary Hijacking (4.8), The Windows Platform Health Dashboard backlog #207, Command Safety Defence in Depth (4.4), v0.169.0 Stable Windows release articles.
    - Gap: The `-EncodedCommand` fix addresses the notification dispatch path only. A wider audit is needed: what other Codex CLI Windows behaviours (sandbox subprocess spawning, MCP OAuth token cache paths, Noise Protocol relay processes, PowerShell-based install scripts) trigger common EDR heuristics? Key sections: threat-model for enterprise-class EDR detection (CrowdStrike, Defender for Endpoint, SentinelOne, Carbon Black), audit methodology (run Codex CLI in EDR-instrumented environment, capture all subprocess spawns and file system writes), per-behaviour remediation matrix, whitelist policy templates for enterprise security teams, tracking issue references. Pairs naturally with existing Windows Binary Hijacking article (5-layer defence analysis) and the broader Windows Enterprise Health Dashboard.
-   - Priority: 🟠 High — time-sensitive; EDR quarantine is an active blocker; enterprise procurement decisions are being made now.
+   - Priority was: 🟠 High — time-sensitive; EDR quarantine is an active blocker; enterprise procurement decisions are being made now. **Status: written and published.**
