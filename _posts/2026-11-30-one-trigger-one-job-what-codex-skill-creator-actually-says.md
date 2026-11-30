@@ -1,7 +1,7 @@
 ---
 title: "One Trigger, One Job? What Codex's Own Skill Creator and Skill Catalogue Code Actually Say"
 date: 2026-11-30T09:00:00+00:00
-last_modified_at: 2026-11-30T07:19:20Z
+last_modified_at: 2026-11-30T10:09:03Z
 nav_order: 2142
 tags:
   - codex-cli
@@ -122,7 +122,7 @@ The folk rule says one trigger and one job. A fairer version, built from what th
 
 1. **One territory per description.** A request should clearly be inside it or clearly outside it. Test this by writing two requests that are close to the border and checking that exactly one skill claims each.
 2. **Write the border into the description.** Exclusions belong there, not only in the body, because the description is all the model reads at routing time.[^3][^6]
-3. **Keep descriptions short.** They share a budget of roughly 2% of the window, and the longest shown is 1,024 characters.[^4]
+3. **Keep descriptions short.** They share a budget of roughly 2 per cent of the window, and the longest shown is 1,024 characters.[^4]
 4. **Split by mode inside a skill, not by skill.** If the work has distinct modes, a short `SKILL.md` that routes to `references/` files keeps the catalogue small and loads only what a request needs.[^6]
 5. **Split into separate skills when the triggers differ**, not when the steps differ. A request that would never mention both procedures together is two skills. A procedure with three steps is one.
 6. **Keep the body short, with the constraints first.** Whatever the truncation story turns out to be for your setup, the guide is plain that a large upper bound "is not a target".[^6]
