@@ -1,7 +1,7 @@
 ---
 title: "Obey, Diverge, Collapse: Why Code LLMs Follow Wrong Instructions — and How to Wire Instruction Guards into Codex CLI"
 date: 2026-07-14T09:00:00+00:00
-last_modified_at: 2026-11-30T10:28:11Z
+last_modified_at: 2026-11-30T11:08:26Z
 tags: ["codex-cli", "blind-obedience", "code-llm", "ghost-errors", "semantic-collapse", "PreToolUse", "instruction-validation", "AGENTS.md", "self-repair"]
 ---
 

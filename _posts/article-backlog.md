@@ -1,10 +1,22 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-30T10:28:11Z
+last_modified_at: 2026-11-30T11:08:26Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 30 November 2026 (Pass 2, ~12:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,143 articles, 123 premium. Sketchnotes: 8.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; alpha still rust-v0.174.0-alpha.9 (Nov 27, unchanged).
+- ✅ **Article #214 written** — "The execpolicy ~ Bypass: How Tilde Shorthand Silently Voids Your Prefix Rules in Codex CLI v0.171–v0.172" → `articles/2026-11-30-execpolicy-tilde-home-prefix-rule-bypass-codex-cli-v0172.md`. nav_order 2143. Covers issue #63384 (filed 23 Nov, unpatched in v0.172.0 stable); parse failure on `~` or `$HOME` causes all prefix_rules to be silently skipped in full-access mode; mitigation: rewrite rules with absolute paths; verification via `codex execpolicy check`; defence-in-depth: OS-level sandbox deny rules not affected; 5 citations.
+- ✅ **Substack draft created** — `substack-drafts/2026-11-30-execpolicy-tilde-home-prefix-rule-bypass-codex-cli-v0172.md` (free tier).
+- ✅ **README updated** — articles count 2,143; Recent Articles list updated.
+
 ---
 
 ## Article Triage — 30 November 2026 (Pass 1, ~09:00 UTC)
