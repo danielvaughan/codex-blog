@@ -1,7 +1,7 @@
 ---
 title: "The Model Providers Panel Sets a Default for New Chats. It Does Not Route Tasks"
 date: 2026-12-01T09:00:00+00:00
-last_modified_at: 2026-12-01T07:10:49Z
+last_modified_at: 2026-12-01T10:07:21Z
 tags:
   - codex-cli
   - model-providers
@@ -11,11 +11,13 @@ tags:
   - bedrock
   - vertex-ai
   - source-reading
+nav_order: 2144
+copy_edited: true
 ---
 
 # The Model Providers Panel Sets a Default for New Chats. It Does Not Route Tasks
 
-Since v0.168 the Codex TUI has had a **Model providers** panel, and the idea going round is that it enables "model routing": a cheap model for boilerplate, a strong one for architecture, a third for review. Read the panel's source and you find something narrower and, for teams, more useful. It edits one setting, the provider that **new** chats start with, and it does so on the app server, not in your local config. This article reads the code to say exactly what it does, what it refuses to do, and where the routing story stops.
+Since v0.168, the Codex TUI has had a **Model providers** panel, and the idea going round is that it enables "model routing": a cheap model for boilerplate, a strong one for architecture, a third for review. Read the panel's source and you find something narrower and, for teams, more useful. It edits one setting, the provider that **new** chats start with, and it does so on the app server, not in your local config. This article reads the code to say exactly what it does, what it refuses to do, and where the routing story stops.
 
 A note on sourcing. Everything below is from the Codex source at commit `936ac6d` (1 December 2026), the `codex-rs/tui/src/app/provider*` files.[^1] The v0.168 release context comes from this knowledge base's earlier article.[^2] The third-party release summary named in the backlog idea was not read, and nothing here relies on it.
 
@@ -54,9 +56,9 @@ The panel allows changing the default only when the server reports `can_change_d
 | Server configuration fixes the default | "The server configuration fixes the default provider." |
 | This client's launch settings pick a provider | "This client's launch settings select `<id>` for new chats." The label becomes "Server default". |
 
-Even when the write succeeds, a higher-priority setting can win. The server reports `OkOverridden`, and the panel shows "Saved `<name>`." followed by the server's reason, or "A higher-priority setting overrides this choice." if none is given.[^8] On success the message is "New chats now use `<name>`."
+Even when the write succeeds, a higher-priority setting can win. The server reports `OkOverridden`, and the panel shows "Saved `<name>`." followed by the server's reason, or "A higher-priority setting overrides this choice." if none is given.[^8] On success, the message is "New chats now use `<name>`."
 
-Compatibility is handled explicitly: against an older server the panel says "Update the connected app server to change the default model provider." (or "...to browse model providers"), keyed on the JSON-RPC "method not found" error.[^9] When the TUI is offline it will not try: "Reconnect to the app server to browse model providers."
+Compatibility is handled explicitly: against an older server, the panel says "Update the connected app server to change the default model provider." (or "...to browse model providers"), keyed on the JSON-RPC "method not found" error.[^9] When the TUI is offline, it will not try: "Reconnect to the app server to browse model providers."
 
 ---
 
@@ -79,7 +81,7 @@ Two details matter for security. First, the key field is a **variable name**. Th
 
 ## Adding and Editing Providers
 
-"Edit configuration" appears in the pager only when the server says the provider is editable (`can_edit`) and it is not the built-in OpenAI provider.[^12] The create form has the placeholders "Team gateway" and `https://gateway.example/v1`, which shows the intended case: a team gateway or proxy in front of one or more models. Whether a particular gateway works with a given model is outside what this code establishes.
+"Edit configuration" appears in the pager only when the server says the provider is editable (`can_edit`) and it is not the built-in OpenAI provider.[^12] The create form has the placeholders "Team gateway" and `https://gateway.example/v1`, which show the intended case: a team gateway or proxy in front of one or more models. Whether a particular gateway works with a given model is outside what this code establishes.
 
 The write path is careful about a failure that is easy to get wrong:
 
