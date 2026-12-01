@@ -1,7 +1,7 @@
 ---
 title: "GPT-6.1 Sol Knows Your Rules and Breaks Them Anyway"
 date: 2026-10-26T07:00:00+00:00
-last_modified_at: 2026-12-01T07:08:32Z
+last_modified_at: 2026-12-01T07:10:49Z
 parent: "Articles"
 nav_order: 1203
 tags:
