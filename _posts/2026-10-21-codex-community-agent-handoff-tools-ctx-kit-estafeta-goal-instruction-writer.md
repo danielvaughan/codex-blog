@@ -1,7 +1,7 @@
 ---
 title: "The Codex Community Is Building What OpenAI Hasn't Shipped Yet"
 date: 2026-10-21T08:00:00+00:00
-last_modified_at: 2026-12-01T13:04:42Z
+last_modified_at: 2026-12-01T15:05:01Z
 parent: "Articles"
 nav_order: 1192
 tags:

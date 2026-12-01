@@ -1,10 +1,37 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-01T13:04:42Z
+last_modified_at: 2026-12-01T15:05:01Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 December 2026 (Pass 6, ~15:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,124 articles, 123 premium. Sketchnotes: 962.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. Stable: v0.172.0. Latest alpha: rust-v0.174.0-alpha.14 (08:10 UTC, unchanged since Pass 5). No new alpha this pass.
+- ✅ **New PRs merged** — **#65004** (Wait for the Command Center grouping header in startup test, 14:59 UTC — test reliability fix) and **#64993** (Always track retained command sessions in world state, 13:42 UTC — session-persistence fix for retained command sessions surviving task boundaries). Both merged since Pass 5.
+- ✅ **New issues scanned** — #64996–#65006 reviewed; clusters updated below.
+
+**New signals this pass (since ~13:00 UTC):**
+- 🆕 **Quota/capacity cluster (continuing, strengthening)** — **#65003** ($500/mo Pro account reporting persistent "Selected model is at capacity" across two machines while $200 Pro works fine on the same PC/network) — new data point: capacity errors may be tier- or account-specific, not purely infrastructure load. Cluster now spans #64985, #64983, #64970, #64961, #65003. Strengthens the article angle on quota accounting reliability. Recommend: draft **#211 — The Billing Trust Reset** after December quota merger.
+- 🆕 **Windows regression cluster (continuing)** — **#65005** (Windows Desktop BSOD 0x50 in Kaspersky `klfle.sys` while ChatGPT/Codex is open — AV kernel driver conflict at shutdown) + **#65002** (Chrome connection permanently fails after interrupting a pending permission request on Windows) — cluster continues to broaden; now includes AV driver interaction and browser permission edge cases.
+- 🆕 **Realtime Voice / WSL regression** — **#65006** (Realtime Voice on Windows/WSL: Codex stays on "Working" and tool activity resumes after a follow-up message) — first Realtime Voice signal in this window; distinct from core sandbox regressions.
+- 🆕 **Coordinated feature-request batch (task governance)** — **#65001** (cross-task activity and approval centre with non-destructive status inspection) + **#65000** (persistent Emergency Stop for Codex task trees and pending external actions) + **#64999** (task-level capability preflight and effective permission provenance before execution) — three related FRs filed within the same minute (14:39 UTC); common theme: users want finer-grained visibility and control over multi-task permission flows. Potential article angle: "The Permission Layer Codex Still Needs".
+- 🆕 **Account-level AGENTS.md management UX** — **#64997** (feature request: account-level AGENTS.md manager with visible effective instruction provenance) — directly relevant to Daniel's content focus; first explicit request for a UI that surfaces the merged/effective AGENTS.md across repo, project, and account layers.
+- 🆕 **Codex Cloud iOS agent inspection** — **#64998** (spawned agent details cannot be reliably inspected from parent task on iOS) — mobile-specific agent observability gap; joins earlier parent–child task inspection issues.
+- 🆕 **Async question answer loss** — **#64996** (Codex desktop: unsent async-question answer is lost when the agent finishes its turn before the user submits) — UX data-loss bug; distinct from earlier session-disconnect issues.
+
+**Remaining high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#214** — TUI Sprint / What's Coming in Codex 0.174 — 🟡 Watch (hold for v0.174.0 stable; alpha.14 now latest)
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — still unwritten (hold until after December quota merger; quota cluster at #65003 strengthens this angle)
+
 ---
 
 ## Article Triage — 1 December 2026 (Pass 5, ~13:00 UTC)
