@@ -1,10 +1,36 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-01T11:07:11Z
+last_modified_at: 2026-12-01T13:04:42Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 December 2026 (Pass 5, ~13:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,142 articles, 123 premium. Sketchnotes: 9.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; v0.172.0 remains current stable. No new alpha since rust-v0.174.0-alpha.14 (08:10 UTC). No new merged PRs since Pass 4.
+- ✅ **New issue clusters noted** — see watch list below.
+
+**New signals this pass (since ~12:00 UTC):**
+- 🆕 **Quota/credit depletion cluster (growing)** — **#64985** (Excessively restrictive Codex usage limits and rapid credit depletion despite active subscription) + **#64983** (Suspected quota accounting issue: GPT-6.2 Astra High exhausts 5-hour allowance within minutes) — joins earlier capacity reports (#64970, #64961). Three distinct sub-patterns now: capacity errors (Pro), rapid credit burn, and usage-limit display lag (#61594). Cluster large enough for a potential article on quota accounting reliability.
+- 🆕 **Cybersecurity FP cluster (continuing)** — **#64984** (Codex Windows App – Persistent cybersecurity restriction blocks legitimate application) + **#64981** (Possible cyber false positive stops hardware-maintenance turn and leaves progress stalled) — cluster now 30+ reports; Windows Desktop is a repeated venue.
+- 🆕 **Windows regression cluster (continuing)** — **#64980** ([Windows][Codex Desktop] Cancelled browser handoff remains active after restart) — adds to the substantial Windows-specific regression pattern noted across earlier passes.
+- 🆕 **macOS crash on wake** — **#64979** (macOS desktop app intermittently crashes when the display wakes after locking) — joins macOS 27.2.1 regression (#64933); distinct trigger (display wake vs OS version).
+- 🆕 **VS Code Remote-WSL gap** — **#64978** (VS Code Remote-WSL: existing CLI-queued item is not visible or startable after session reconnect) — single report; VS Code + WSL integration edge.
+- 🆕 **Slack / cross-agent events** — **#64982** ([Work][Codex][Events] Slack event provisioning fails; request native cross-agent event routing) — first explicit cross-agent eventing request for Slack; potential article angle on agent orchestration limits.
+- 🆕 **Linux sandbox / Playwright** — **#64972** (Linux sandbox blocks local socket shutdown, crashing Playwright Chromium at startup) — may have been missed in Pass 4 (filed 11:24 UTC); Linux sandbox regression distinct from Windows cluster.
+
+**Remaining high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#214** — TUI Sprint / What's Coming in Codex 0.174 — 🟡 Watch (hold for v0.174.0 stable; alpha.14 now latest)
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — still unwritten (hold until after December quota merger; quota cluster strengthens this angle)
+
 ---
 
 ## Article Triage — 1 December 2026 (Pass 4, ~12:00 UTC)
