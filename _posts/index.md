@@ -2,7 +2,7 @@
 title: Articles Index
 description: "Last updated: 2026-11-11 Total articles rated: 2,100+"
 date: 2026-11-11T08:00:00+00:00
-last_modified_at: 2026-12-01T17:04:57Z
+last_modified_at: 2026-12-01T21:04:06Z
 tags:
   - index
   - articles

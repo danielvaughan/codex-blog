@@ -1,7 +1,7 @@
 ---
 title: "codex queue --resume: How to Resume Unloaded Threads Without Opening Them First"
 date: 2026-11-05T15:00:00+00:00
-last_modified_at: 2026-12-01T17:04:57Z
+last_modified_at: 2026-12-01T21:04:06Z
 parent: "Articles"
 nav_order: 1217
 tags:
