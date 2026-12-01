@@ -1,10 +1,36 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-01T10:27:47Z
+last_modified_at: 2026-12-01T11:07:11Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 December 2026 (Pass 4, ~12:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,141 articles, 123 premium. Sketchnotes: 9.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; v0.172.0 remains current stable. No new alpha since rust-v0.174.0-alpha.14 (08:10 UTC).
+- ✅ **New PR merged** — **#64960** (Handle Stop after multiple command approval declines, Dec 1) — UX fix: Codex now correctly terminates a run after the user declines multiple consecutive command-approval prompts rather than looping indefinitely. Not yet packaged in an alpha.
+- ✅ **New issue clusters noted** — see watch list below.
+
+**New signals this pass (since ~11:00 UTC):**
+- 🆕 **Capacity/Pro overload cluster (new)** — **#64970** (Codex completely unusable on Pro: persistent model capacity errors and reconnection loops) and **#64961** (Windows: Codex Desktop and native CLI stall ~5 min with capacity errors) — two independent reports of extended capacity errors causing stalls or complete unusability on Pro subscriptions; possible infrastructure pressure. Watch for growth.
+- 🆕 **Windows sandbox / session cluster (continuing)** — **#64969** (Windows 10 CLI: elevated sandbox fails on `.sandbox-bin` before command launch after setup reports success) + **#64968** (Windows Desktop: unarchived automation run fails with 'already has an active writer' on resume) + **#64963** (Windows: terminal calls stay pending after Code Mode host changes) — three more Windows-specific regressions this pass; cluster now substantial.
+- 🆕 **macOS Computer Use** — **#64967** (macOS CUA: background coordinate click silently does nothing in minimal Tk/Aqua app) — joins the Computer Use regression cluster.
+- 🆕 **Cybersecurity FP cluster (continuing)** — **#64965** (Codex applies disproportionate production-style safeguards to routine SIT/UAT tasks) — joins 28+ FP cluster; this instance is about over-triggering in test/staging environments rather than read-only code review.
+- 🆕 **Codex CLI path resolution bug** — **#64959** (Codex CLI resolves Google Workspace HTTPS citations as workspace-relative paths) — CLI incorrectly treats HTTPS URLs from Google Workspace as relative paths; potential article angle (workspace-path collision bug).
+- 🆕 **Plugin UX** — **#64962** ([Plugins][iCloud Mail] Clarify required mailbox address during setup) — minor setup UX gap; low priority.
+
+**Remaining high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#214** — TUI Sprint / What's Coming in Codex 0.174 — 🟡 Watch (hold for v0.174.0 stable; alpha.14 now latest)
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — still unwritten (hold until after December quota merger)
+
 ---
 
 ## Article Triage — 1 December 2026 (Pass 3, ~11:00 UTC)

@@ -1,7 +1,7 @@
 ---
 title: "Windows Codex Desktop Is Hiding Your Conversation History — MSIX Rollback Fixes It"
 date: 2026-11-28T13:00:00+00:00
-last_modified_at: 2026-12-01T10:27:47Z
+last_modified_at: 2026-12-01T11:07:11Z
 tags:
   - codex-cli
   - windows
