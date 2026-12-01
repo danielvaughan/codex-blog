@@ -1,7 +1,7 @@
 ---
 title: "Three Ways AGENTS.md Hooks Silently Fail in Codex 0.172.0"
 date: 2026-11-29T00:30:00+00:00
-last_modified_at: 2026-12-01T07:03:40Z
+last_modified_at: 2026-12-01T07:08:32Z
 tags:
   - agents-md
   - hooks
@@ -13,6 +13,11 @@ tags:
   - debugging
 nav_order: 2136
 copy_edited: true
+rating: 4.5
+depth: 4
+originality: 5
+accuracy: 5
+substack: 4
 ---
 
 # Three Ways AGENTS.md Hooks Silently Fail in Codex 0.172.0
