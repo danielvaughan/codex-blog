@@ -1,7 +1,7 @@
 ---
 title: "SWE-RPG and the Requirement Clarification Bottleneck: Why Coding Agents Fail Before They Write a Single Line — and How Codex CLI's Plan Mode Closes the Gap"
 date: 2026-08-11T09:00:00+00:00
-last_modified_at: 2026-11-30T23:06:44Z
+last_modified_at: 2026-12-01T03:04:20Z
 tags: ["codex-cli", "swe-rpg", "benchmark", "requirement-clarification", "plan-mode", "agents-md", "implicit-requirements", "coding-agents"]
 ---
 

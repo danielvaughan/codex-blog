@@ -1,7 +1,7 @@
 ---
 title: "Agent Data Injection: What Probabilistic Delimiter Poisoning Reveals About the Trust Boundary Gap — and How Codex CLI's Layered Defences Respond"
 date: 2026-07-08T09:00:00+00:00
-last_modified_at: 2026-11-30T23:06:44Z
+last_modified_at: 2026-12-01T03:04:20Z
 tags: ["codex-cli", "security", "agent-data-injection", "indirect-prompt-injection", "probabilistic-delimiter", "sandbox", "trust-boundary", "defence-in-depth"]
 ---
 

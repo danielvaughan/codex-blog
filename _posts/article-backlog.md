@@ -1,10 +1,28 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-11-30T23:06:44Z
+last_modified_at: 2026-12-01T03:04:20Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 December 2026 (Pass 1, ~09:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,141 articles, 123 premium. Sketchnotes: 9.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; v0.172.0 remains current stable.
+- ✅ **Alpha releases noted** — two new alpha drops overnight: rust-v0.174.0-alpha.10 (Nov 30 23:02 UTC) and rust-v0.174.0-alpha.11 (Dec 1 01:20 UTC). No release body in either; alpha.11 appears to be a build fix on alpha.10. changelog-watch.md updated.
+- ✅ **Sketchnotes count corrected** — previous passes recorded 8; actual PNG count in sketchnotes/ is 9. Backlog header updated.
+
+**Remaining high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#214** — TUI Sprint / What's Coming in Codex 0.174 — 🟡 Watch (hold for v0.174.0 stable; alpha.10/alpha.11 landed TUI preferences persistence sprint — article now closer to ready)
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — still unwritten (hold until after December quota merger)
+
 ---
 
 ## Article Triage — 30 November 2026 (Pass 3, ~18:00 UTC)
