@@ -1,10 +1,39 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-01T15:05:01Z
+last_modified_at: 2026-12-01T17:04:57Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 December 2026 (Pass 7, ~17:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,142 articles, 123 premium. Sketchnotes: 1,361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. Stable: v0.172.0. Latest alpha: rust-v0.174.0-alpha.14 (08:10 UTC).
+- ✅ **New alpha released** — **0.173.0-alpha.4.1** at 16:41 UTC today — a patch alpha on the **0.173 branch**, distinct from the 0.174 alpha series. Likely packages the stability batch merged 16:08–16:54 (see PRs below). First 0.173.x alpha seen; watch for a 0.173.0 stable as a backport/patch release to the current stable line.
+- ✅ **New PRs merged (10)** — heavy batch merged 16:08–16:54 UTC: **#65036** (Abort pending terminal writes when turn cancelled), **#65035** (Restore token usage after compaction on paginated thread resume), **#65034** (Rank TUI slash commands by recent usage), **#65033** (Remember TUI cloud environment choice per project), **#65030** (Honour session directory when resuming after `/cd`), **#65029** (Accept LF and CRLF checksums for SQLite migrations), **#65028** (Add message-count batching to Guardian V3 housekeeper), **#65027** (Make Guardian V3 housekeeper batch size configurable), **#65025** (Let V3 workers stop after tool calls finish), **#65022** (Reject oversized remote sidebar file previews before reading).
+- ✅ **New issues scanned** — #65019–#65037 reviewed; clusters updated below.
+
+**New signals this pass (since ~15:00 UTC):**
+- 🆕 **TUI sprint accelerating** — **#65034** (slash commands ranked by recent usage) + **#65033** (cloud env choice remembered per project) — two more TUI quality-of-life improvements in a single batch, adding to the growing TUI sprint catalogue. The #214 article hold (TUI Sprint / What's Coming in Codex 0.174) is filling up fast; worth drafting a skeleton now even before 0.174 stable.
+- 🆕 **Guardian V3 hardening** — **#65025, #65027, #65028** — three PRs tightening the Guardian V3 housekeeper (batch size configurable, message-count batching, workers stop cleanly after tool calls). First substantial Guardian V3 signal in this window; suggests a background infrastructure push for the agentic oversight layer.
+- 🆕 **Stability batch** — **#65035, #65036, #65030, #65029, #65022** — five bug-fix PRs addressing token usage loss after compaction, terminal write abortion on cancellation, session directory drift after `/cd`, SQLite CRLF checksum failures, and oversized sidebar preview reads. Collectively suggests a focused stability sprint alongside the 0.173.x backport.
+- 🆕 **Windows: Statsig localStorage quota** — **#65026** (Windows Desktop: Statsig `/v1/initialize` payload exceeds Chromium 10 MiB localStorage quota) — new Windows-specific regression; first localStorage overflow report; joins the Windows regression cluster (#64969, #64968, #64963, #65005, #65002).
+- 🆕 **Desktop crash cluster growing** — **#65024** (Recurring "ChatGPT hit a snag": Missing scope instance in AppRoutes) + **#65023** (Desktop worktree cleanup repeatedly fails owner metadata lookups) — two new desktop stability issues; AppRoutes crash is distinct from earlier snag patterns.
+- 🆕 **macOS Work: silent DOCX replacement** — **#65031** (macOS Work: current DOCX attachment silently replaced by an unrelated document) — file-attachment data-loss bug on macOS Work; first DOCX-specific signal.
+- 🆕 **Conversation lock after cost question** — **#65032** (Codex conversation locked after follow-up about compute costs in federated learning research) — joins earlier conversation-lock reports; this instance triggered by a cost/billing query, potentially intersecting with the quota cluster.
+- 🆕 **FRs: Queue/Steer + Ultra on Plus** — **#65020** (Add Queue alongside Steer for follow-up messages in Work Cloud) + **#65019** (Make Ultra reasoning effort available on Plus) — two feature requests filed close together; Ultra-on-Plus aligns with the tier-fairness theme in the billing cluster.
+
+**Remaining high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#214** — TUI Sprint / What's Coming in Codex 0.174 — 🟡 Watch (hold for 0.174.0 stable; consider drafting skeleton now given volume of TUI PRs)
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — still unwritten (hold until December quota merger; tier-fairness signal strengthening)
+
 ---
 
 ## Article Triage — 1 December 2026 (Pass 6, ~15:00 UTC)

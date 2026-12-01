@@ -1,7 +1,7 @@
 ---
 title: "Eight Ways codex exec --json Silently Lies to You"
 date: 2026-11-29T06:00:00+00:00
-last_modified_at: 2026-12-01T15:05:01Z
+last_modified_at: 2026-12-01T17:04:57Z
 tags:
   - codex-cli
   - exec
