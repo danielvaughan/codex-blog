@@ -1,7 +1,7 @@
 ---
 title: "The Compaction Spiral: How Codex CLI Can Burn Your Entire Pro Quota Before Lunch"
 date: 2026-11-14T08:00:00+00:00
-last_modified_at: 2026-12-01T21:04:06Z
+last_modified_at: 2026-12-01T23:04:44Z
 parent: "Articles"
 nav_order: 1234
 tags:

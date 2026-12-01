@@ -1,7 +1,7 @@
 ---
 title: "Built-In Google Cloud Vertex AI: Codex CLI Adds a Native GCP Provider"
 date: 2026-10-23T09:00:00+00:00
-last_modified_at: 2026-12-01T21:04:06Z
+last_modified_at: 2026-12-01T23:04:44Z
 parent: "Articles"
 nav_order: 1201
 tags:

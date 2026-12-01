@@ -1,10 +1,43 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-01T21:04:06Z
+last_modified_at: 2026-12-01T23:04:44Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 December 2026 (Pass 8, ~23:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,142 articles, 123 premium. Sketchnotes: 1,361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. Stable: v0.172.0. Latest alpha: **rust-v0.174.0-alpha.17** (21:58 UTC, +3 alphas since Pass 7).
+- ✅ **New alphas released** — **0.174.0-alpha.15** (17:24 UTC), **0.174.0-alpha.16** (19:28 UTC), **0.174.0-alpha.17** (21:58 UTC) — three rapid-fire alphas in the evening session, sustaining the 0.174 cadence at ~3–4 alphas per 24-hour window.
+- ✅ **New PRs merged (25)** — heavy evening batch #65052–#65101: TUI sprint (#65052, #65079, #65083, #65084, #65086, #65087, #65091, #65092, #65094), multi-agent V3 (#65061, #65071, #65076), cloud CLI (#65063, #65057, #65099, #65101), MCP observability (#65060, #65062, #65067), sandbox/security (#65066, #65069, #65070, #65077).
+- ✅ **New issues scanned** — #65037–#65102 reviewed; clusters updated below.
+
+**New signals this pass (since ~17:00 UTC):**
+- 🆕 **TUI sprint intensifying** — nine TUI PRs merged this window: **#65052** (web URLs in file citations as hyperlinks), **#65079** (image previews background-loaded + large JPEGs downscaled), **#65083** (TUI responsive during WSL image paste), **#65084** (thread's selected workspace preserved when TUI starts turn), **#65086** (fix granular approval defaults at projectless TUI startup), **#65087** (preserve `--add-dir` when starting local TUI threads), **#65091** (show custom provider rate limits in `/status`), **#65092** (model-specific speeds in `/model --speed`), **#65094** (`/diff` now worktree-wide from subdirectories). Article #214 (TUI Sprint) skeleton is now overdue — this volume is enough for a full piece.
+- 🆕 **Multi-agent V3 architecture landing** — **#65061** (`stop_agent` for multi-agent V3), **#65076** (require V3 workers to report results via `send_message`), **#65071** (allow larger text entries in Guardian context budgets) — V3 agent lifecycle is crystallising: start/stop primitives, structured result reporting, and expanded context windows. Strong article angle building around how Guardian V3 and multi-agent V3 interlock.
+- 🆕 **`--cloud` CLI flag** — **#65063** (add `--cloud` to launch interactive Codex sessions on Cloud) — first CLI flag that explicitly bridges local Codex CLI to Cloud sessions. Potentially significant UX pivot: local CLI as a launcher for cloud-hosted interactive sessions.
+- 🆕 **MCP observability push** — **#65060** (trace each MCP tool-list page and its retries), **#65062** (trace per-server MCP startup waits during binding capture), **#65067** (trace per-step preparation for each tool contributor) — three tracing PRs in one batch; with **#65070** (OTLP HTTP exports to approved destinations), the observability story is deepening across MCP startup and tool execution paths.
+- 🆕 **Autonomous task reliability issue** — **#65102** (Codex repeatedly terminates autonomous tasks prematurely and provides misleading execution status) — first explicit "premature termination + misleading status" compound bug report; relevant to the emerging agentic reliability narrative.
+- 🆕 **macOS regression cluster** — **#65089** (nonstop degenerate text output with massive repetition on macOS Desktop) + **#65090** (sidebar drag and @ picker both fail to insert Codex chat references on macOS) — two fresh macOS stability regressions; degenerate text output is a severe UX defect.
+- 🆕 **Windows regression cluster (broadening)** — **#65081** ([Windows] Codex exits when hovering over a local PNG link without clicking) + **#65097** ([Windows] HTTP 200 data export yields truncated multi-GB ZIP) + **#65080** (Windows Desktop skill catalog omits skill descriptions) — three new Windows-specific issues; hover-to-exit is a novel crash vector.
+- 🆕 **Linux audio regression** — **#65100** (Ubuntu Desktop voice creates active Jabra playback stream but produces no audible audio) — first Linux voice/audio-specific regression; joins the Realtime Voice/WSL cluster.
+- 🆕 **"Full access" regression** — **#65075** ("Full access" no longer visible or available in Work chats) — permission-tier UX regression; may intersect with the billing/quota cluster (#211).
+- 🆕 **Article angle: Engineering vs Coding** — **#65088** ("Codex Is Good at Coding, but Struggles with Engineering") — a user-filed issue titled as an editorial statement; rare framing of the fundamental capability gap. Strong seed for a new article on software engineering depth vs code generation breadth.
+
+**Remaining high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🔴 **#214** — TUI Sprint / What's Coming in Codex 0.174 — **skeleton now overdue**; 9 TUI PRs this window alone; enough material to draft without waiting for 0.174.0 stable
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — still unwritten (hold until December quota merger; "Full access" regression #65075 strengthening signal)
+- 🆕 **#215** — The `--cloud` CLI Bridge — new watch item; track how `--cloud` flag evolves and what it means for local/cloud workflow convergence
+- 🆕 **#216** — Multi-Agent V3 Architecture Deep Dive — new watch item; `stop_agent`, `send_message` result reporting, Guardian V3 interlock forming a coherent story
+
 ---
 
 ## Article Triage — 1 December 2026 (Pass 7, ~17:00 UTC)
