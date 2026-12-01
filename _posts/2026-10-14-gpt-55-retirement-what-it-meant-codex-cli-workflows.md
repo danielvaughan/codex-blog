@@ -1,7 +1,7 @@
 ---
 title: "GPT-5.5 Is Gone: What It Actually Meant for Codex CLI Workflows"
 date: 2026-10-14T08:00:00+00:00
-last_modified_at: 2026-12-01T10:07:21Z
+last_modified_at: 2026-12-01T10:27:47Z
 parent: "Articles"
 nav_order: 1181
 tags:
