@@ -1,10 +1,36 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-01T05:20:29Z
+last_modified_at: 2026-12-01T07:03:40Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 December 2026 (Pass 3, ~11:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,141 articles, 123 premium. Sketchnotes: 9.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. No new stable release; v0.172.0 remains current stable. No new alpha since rust-v0.174.0-alpha.13 (05:42 UTC). Fourteen alphas since Nov 15.
+- ✅ **New PR noted** — **#64939** (Expose TypeScript signatures in Code Mode's `ALL_TOOLS`, merged 06:54 UTC) — Code Mode tooling improvement; TypeScript type signatures now exposed in `ALL_TOOLS` for better IDE and agent integration.
+- ✅ **New issue clusters noted** — see watch list below.
+- ⏸️ **#202, #208, #210, #211, #214** — all held as before; no new signals to trigger action.
+
+**New signals this pass (since ~10:00 UTC):**
+- 🆕 **macOS 27.2.1 regression** (#64933) — Codex Desktop command runner (`exec-server`) and computer-use helper fail to start on macOS 27.2.1 (build 26B131, Apple M5). Single report; first macOS 27.2 regression filed. Watch for cluster.
+- 🆕 **GPT Spaces regression** (#64941) — ChatGPT Web normal Chat lost access to existing GPT Spaces on Dec 1; Work mode still accesses the same Spaces. Web product regression, not a Desktop app issue.
+- 🆕 **Windows MessagePort error** (#64934) — recurring "Peer closed MessagePort connection" JS dialog in a specific conversation; single report.
+- 🆕 **Repeated approval prompts** (#64931) — desktop Windows browser tasks re-prompting for already-granted authorisation and failing scheduled publishing workflow; single report.
+- 🆕 **RFC: Host-Attested Resolved-Hook Manifest** (#64938) — governance RFC for pre-execution hook attestation; design-stage, no action needed.
+
+**Remaining high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#214** — TUI Sprint / What's Coming in Codex 0.174 — 🟡 Watch (hold for v0.174.0 stable; alpha.13 now latest)
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — still unwritten (hold until after December quota merger)
+
 ---
 
 ## Article Triage — 1 December 2026 (Pass 2, ~10:00 UTC)
