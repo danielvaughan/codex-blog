@@ -1,7 +1,7 @@
 ---
 title: "The execpolicy ~ Bypass: How Tilde Shorthand Silently Voids Your Prefix Rules in Codex CLI v0.171–v0.172"
 date: 2026-11-30T12:00:00+00:00
-last_modified_at: 2026-12-01T03:04:20Z
+last_modified_at: 2026-12-01T03:13:39Z
 parent: "Articles"
 nav_order: 2143
 tags:
@@ -135,9 +135,11 @@ The report on issue #63384 notes that the workaround is to write absolute paths 
 |---------|--------|
 | v0.171.0 | Affected — first confirmed version |
 | v0.172.0 | Affected — current stable as of 30 November 2026 |
-| v0.174.0-alpha.9 | No maintainer-confirmed fix as of KB update |
+| v0.174.0-alpha.9 | No maintainer-confirmed fix |
+| v0.174.0-alpha.10 | No maintainer-confirmed fix (TUI preferences persistence sprint; no execpolicy changes) |
+| v0.174.0-alpha.11 | No maintainer-confirmed fix (build/CI fix on alpha.10; no execpolicy changes) |
 
-Watch the [v0.174.0 release](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9) and issue #63384 for a resolution. When a fix lands, reverify your rules with both tilde and absolute forms to confirm the parser is handling both correctly.
+Watch the [v0.174.0 releases](https://github.com/openai/codex/releases) and issue #63384 for a resolution. When a fix lands, reverify your rules with both tilde and absolute forms to confirm the parser is handling both correctly.
 
 ---
 

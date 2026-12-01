@@ -1,7 +1,7 @@
 ---
 title: "The EDR Quarantine Defence Kit: How to Keep Codex CLI Running in Enterprise Windows Environments"
 date: 2026-11-30T09:00:00+00:00
-last_modified_at: 2026-12-01T03:04:20Z
+last_modified_at: 2026-12-01T03:13:39Z
 parent: "Articles"
 nav_order: 2141
 tags:
@@ -235,7 +235,7 @@ To confirm EDR quarantine is the issue:
 
 OpenAI has three viable paths, described in the [original article](/2026/11/12/powershell-encoded-command-codex-cli-enterprise-edr-quarantine/). The fastest is removing the `-EncodedCommand` flag and refactoring the notification dispatch to use a plain command string. The most durable is switching the Windows notification path away from PowerShell entirely — either via N-API bindings to the Windows Runtime notification API, or by shipping a small, OpenAI-signed notification binary.
 
-As of the v0.172.0 stable release (25 November 2026), no fix has shipped. The issue remains open. Watch the Codex CLI changelog for a Windows notification refactor — it will likely arrive in a point release rather than a sprint, given its self-contained scope.
+As of the v0.172.0 stable release (24 November 2026), no fix has shipped. The issue remains open. Watch the Codex CLI changelog for a Windows notification refactor — it will likely arrive in a point release rather than a sprint, given its self-contained scope.
 
 Until then, `tui.notifications = false` with `notification_method = "osc9"` is the recommended default for any Windows developer in an enterprise environment with active EDR enforcement.
 
