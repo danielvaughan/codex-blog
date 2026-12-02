@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.163.0 Stable: /config Command, Follow-Up While Processing, and Parallel Read-Only Tools"
 date: 2026-10-16T08:00:00+00:00
-last_modified_at: 2026-12-02T17:05:03Z
+last_modified_at: 2026-12-02T23:04:20Z
 parent: "Articles"
 nav_order: 1185
 tags:

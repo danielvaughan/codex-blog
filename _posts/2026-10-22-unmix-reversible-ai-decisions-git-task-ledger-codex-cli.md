@@ -1,7 +1,7 @@
 ---
 title: "Unmix: Reversible AI Decisions and the Git Task Ledger Pattern"
 date: 2026-10-22T08:00:00+00:00
-last_modified_at: 2026-12-02T17:05:03Z
+last_modified_at: 2026-12-02T23:04:20Z
 parent: "Articles"
 nav_order: 1195
 tags:

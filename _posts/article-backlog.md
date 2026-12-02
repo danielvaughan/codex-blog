@@ -1,10 +1,42 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-02T17:05:03Z
+last_modified_at: 2026-12-02T23:04:20Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 2 December 2026 (Pass 4, ~23:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,144 articles, 123 premium. Sketchnotes: 1,361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. README counts verified (2,144 articles, 123 premium, 9 sketchnotes). Latest stable: **rust-v0.173.0**. Latest alpha: **rust-v0.175.0-alpha.12** (2026-12-02T23:02Z — 4 more alphas since Pass 3: alpha.9–alpha.12).
+- ✅ **New PRs merged (~7 since ~17:00 UTC)** — #65335–#65352: Return Guardian channel summaries on first subscription (#65335), consolidate retained TUI conversation state in `BackendThreads` (#65340), omit turn-aborted marker when a turn goes to sleep (#65341), overlap MCP refresh with executor capability discovery (#65343), support conversation-scoped MCP tool approvals (#65348), deliver oversized Guardian inbox posts as truncated evidence (#65351), trim Guardian evidence by serialized JSON size (#65352).
+- ✅ **New issues scanned** — #65345–#65350 reviewed; clusters updated below.
+
+**New signals this pass:**
+- 🆕 **v0.175.0-alpha.9 through alpha.12** — four more alphas shipped 17:xx–23:02 UTC; v0.175 alpha cadence now 12 alphas in a single day, highest ever observed.
+- 🆕 **Guardian evidence capacity management** — two PRs in rapid succession: oversized inbox posts delivered as truncated evidence (#65351) and evidence trimmed by serialised JSON size (#65352). Guardian now has explicit size budgets. Feeds article #202 (Scope Creep Safety Pattern).
+- 🆕 **Conversation-scoped MCP tool approvals** (#65348) — users can now approve MCP tools for the duration of a conversation rather than per-turn; major trust-model UX improvement. New dedicated article candidate.
+- 🆕 **TUI BackendThreads consolidation** (#65340) — retained TUI state consolidated into a single struct; architectural cleanup enabling further TUI reliability work. Feeds article #214 (TUI Sprint).
+- 🆕 **Sleep vs abort distinction in turn lifecycle** (#65341) — "turn-aborted" marker now suppressed when a turn sleeps rather than aborts; cleaner turn state machine. Minor TUI polish signal.
+- 🆕 **MCP refresh/capability discovery parallelised** (#65343) — MCP refresh overlapped with executor capability discovery at session start; latency reduction for MCP-heavy sessions.
+- 🆕 **Windows cluster: three new reports** — auto-update crash (chrome.dll 0xC0000005, #65350), sign-in fail `persist_failed` credential store error (#65349), Wasm SIMD unsupported on CPUs lacking SSE4.1/SSSE3 (#65347). Windows resilience cluster now at 8+ open issues.
+- 🆕 **macOS Computer Use: helper binary missing** (#65345) — `failed to start helper: No such file or directory (os error 2)`; joins macOS regression cluster alongside #65280.
+- 🆕 **TUI idle-quit UX bug** (#65346) — TUI prints "Stop the current turn" when quitting an idle session; minor but user-visible UX noise.
+
+**Updated high-priority open items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — **overdue**: Guardian now has evidence size budgets + approval system; cluster is P0 #65180 + #65178 + 7 Guardian PRs
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.175 — **overdue**: 17+ TUI PRs accumulated (BackendThreads, sleep/abort, theming, width, shortcuts)
+- 🟡 **NEW** — Conversation-scoped MCP Trust — #65348 is a standalone user-facing feature worth a short explainer article
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#215** — The `--cloud` CLI Bridge — breaking change (#65173) must be reflected
+- 🟡 **#216** — Multi-Agent V3 Architecture Deep Dive — steady accumulation; no new V3 PRs this pass
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold pending December quota merger
+
 ---
 
 ## Article Triage — 2 December 2026 (Pass 3, ~17:00 UTC)
