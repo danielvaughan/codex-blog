@@ -1,10 +1,41 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-01T23:04:44Z
+last_modified_at: 2026-12-02T01:04:40Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 2 December 2026 (Pass 1, ~01:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,142 articles, 123 premium. Sketchnotes: 1,361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. Stable: v0.172.0. Latest alpha: **rust-v0.174.0-alpha.17** (2026-12-01T21:58 UTC, unchanged from Pass 8). No new alpha or stable since last sweep.
+- ✅ **New PRs merged (9, since ~00:00 UTC)** — overnight batch #65112–#65123: **#65112** (Show modifier layers and action labels in TUI shortcut guide), **#65113** (Wait for reader cancellation in RPC delay test), **#65114** (Treat Noise relay handshake failures as retryable disconnects), **#65115** (Add a multiplexed stdio transport to the exec server), **#65117** (Preserve primary authentication for OAuth gateways), **#65118** (Include the host subagent roster in initial environment context), **#65119** (Require a local runtime for MCP HTTP headers helpers), **#65120** (Record why MCP runtimes refresh), **#65123** (Measure model catalog lookups and HTTP GET attempts).
+- ✅ **New issues scanned** — #65104–#65125 reviewed; clusters updated below.
+
+**New signals this pass:**
+- 🆕 **TUI shortcut guide** (#65112) — modifier layers and action labels now surfaced in the TUI shortcut guide; another TUI sprint merge. Article #214 (TUI Sprint) skeleton remains overdue.
+- 🆕 **Host subagent roster in environment context** (#65118) — multi-agent V3: the host now includes the full subagent roster in the initial environment context, enabling better task delegation at session start. Feeds article #216 (Multi-Agent V3 Architecture Deep Dive).
+- 🆕 **Multiplexed stdio transport** (#65115) — new exec server transport; relevant for performance in multi-agent and MCP scenarios.
+- 🆕 **MCP observability continues** (#65119, #65120, #65123) — three more MCP tracing/observability PRs overnight: local runtime requirement for HTTP header helpers, reason-recording for MCP runtime refreshes, model catalog lookup metrics. MCP observability is now a sustained sprint.
+- 🆕 **Noise relay hardening** (#65114) — handshake failures now treated as retryable disconnects; cloud connectivity resilience improvement.
+- 🔴 **Model capacity cluster persisting into Dec 2** — #65124 (Codex Desktop stuck in Thinking with 300–370s retry delays on macOS) + #65121 (Responses WebSocket HTTP 400 recurred on December 2, follow-up to #64394) — the capacity pressure from Dec 1 has not resolved; two new reports in the first hour of Dec 2. Watch closely; may warrant a Telegram alert if cluster grows.
+- 🆕 **[iOS] TypeScript files rendered as video players** (#65122) — iOS-specific rendering bug; .ts extension misidentified as video; joins iOS regression cluster.
+- 🆕 **Windows: unreadable config after crash** (#65116) — Codex should recover gracefully from a corrupted config file after crash; hardening FR; joins Windows resilience cluster.
+- 🆕 **VS Code worker stopped by cyber_policy in offline test** (#65104) — `cyber_policy` triggered during an offline recovery test; joins the cybersecurity FP cluster (now 30+ reports).
+
+**Remaining high-priority open items (unchanged from Pass 8):**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🔴 **#214** — TUI Sprint / What's Coming in Codex 0.174 — skeleton overdue; now 10+ TUI PRs accumulated
+- 🟡 **#215** — The `--cloud` CLI Bridge — watch item; track `--cloud` flag evolution
+- 🟡 **#216** — Multi-Agent V3 Architecture Deep Dive — host subagent roster (#65118) adds another signal
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold until December quota merger fully lands
+
 ---
 
 ## Article Triage — 1 December 2026 (Pass 8, ~23:00 UTC)

@@ -1,7 +1,7 @@
 ---
 title: "The Hallucination Snowball: What Multi-Agent Error Propagation Means for Your Codex CLI Subagent Pipelines"
 date: 2026-08-19T09:00:00+00:00
-last_modified_at: 2026-12-01T23:04:44Z
+last_modified_at: 2026-12-02T01:04:40Z
 tags: ["codex-cli", "multi-agent", "hallucination", "error-propagation", "subagent", "PostToolUse", "Guardian", "verification", "ICML-2026"]
 ---
 

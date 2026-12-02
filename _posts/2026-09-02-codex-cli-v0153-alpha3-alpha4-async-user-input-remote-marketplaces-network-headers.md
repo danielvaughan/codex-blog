@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1097
 title: "Codex CLI v0.153.0-alpha.3 & alpha.4: Structured Async User Input, Remote Plugin Marketplaces, and Network Header Injection"
 date: 2026-09-02T12:00:00+00:00
-last_modified_at: 2026-12-01T23:04:44Z
+last_modified_at: 2026-12-02T01:04:40Z
 tags: ["codex-cli", "v0.153", "release", "async-user-input", "plugin-marketplace", "network", "configuration", "agent-ux"]
 ---
 
