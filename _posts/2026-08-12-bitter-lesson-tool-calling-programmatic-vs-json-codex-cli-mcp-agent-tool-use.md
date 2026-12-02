@@ -1,7 +1,7 @@
 ---
 title: "The Bitter Lesson of Tool Calling: Why Programmatic Tool Use Outperforms JSON — and What It Means for Codex CLI"
 date: 2026-08-12T09:00:00+00:00
-last_modified_at: 2026-12-02T03:10:23Z
+last_modified_at: 2026-12-02T07:04:02Z
 tags: ["codex-cli", "tool-calling", "MCP", "function-calling", "programmatic-tool-use", "agent-architecture", "BFCL"]
 ---
 

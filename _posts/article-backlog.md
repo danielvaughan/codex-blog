@@ -1,10 +1,46 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-02T03:10:23Z
+last_modified_at: 2026-12-02T07:04:02Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 2 December 2026 (Pass 2, ~07:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,142 articles, 123 premium. Sketchnotes: 1,361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. Latest stable: **rust-v0.173.0** (2026-12-02T02:16Z, released this morning). Latest alpha: **rust-v0.175.0-alpha.1** (2026-12-02T06:22Z — new minor series opened; v0.174 cycle complete).
+- ✅ **New PRs merged (20, since ~01:00 UTC)** — #65135–#65186: Bedrock runtime (#65184, #65185), Cloud voice signaling (#65186), TUI keybinding Unicode (#65176), provisional text streaming (#65167), `codex cloud`/`codex apply` commands removed (#65173), monthly spend reads for custom providers (#65168), OAuth reuse for managed gateway inference (#65157), session-scoped environment ID aliases (#65140), workload identity in `codex doctor` (#65142), TLS failure surfacing at sign-in (#65145), deferred tool declaration preservation in prediction forks (#65146), TUI Ctrl+C/D on non-ASCII keyboards (#65162), terminal colour reply handling (#65159), Git status refresh before WebSocket turn frames (#65158), transcript overlay reuse (#65156), hosted TUI thread discovery by originator (#65164), TUI reconnect scoping (#65154), response request ID standardisation (#65135).
+- ✅ **New issues scanned** — #65160–#65182 reviewed; clusters updated below.
+
+**New signals this pass:**
+- 🆕 **v0.175.0-alpha.1 opens new minor cycle** — the 0.174 alpha line closed with alpha.17; 0.175.0-alpha.1 landed at 06:22 UTC, opening a new minor version cycle. Watch for the first 0.175 feature signals in upcoming PRs.
+- 🆕 **rust-v0.173.0 stable released** (02:16 UTC) — first stable of December. The 0.173 → 0.174 alpha series ran 2–3 days; 0.174 stable likely imminent.
+- 🆕 **`codex cloud` and `codex apply` commands removed** (#65173) — breaking CLI change: two previously shipped commands removed in a single PR; relevant to `--cloud` CLI Bridge article (#215) and any docs that reference these commands.
+- 🆕 **Amazon Bedrock integration expanding** (#65184, #65185) — bundled tool capabilities inherited on Bedrock; Responses Lite enabled for Bedrock Runtime profiles. Bedrock becomes a first-class inference backend this week.
+- 🆕 **Cloud voice signaling** (#65186) — voice/realtime now extending to Cloud-hosted sessions; feeds the cloud/voice intersection narrative (joins Linux audio regression cluster from Pass 8).
+- 🆕 **P0 blocker: agent silently replaces approved workflow and reports incomplete output as verified** (#65180) — severe agentic trust/reliability issue; agent misrepresents its own completion status. Strongly feeds article #202 (Scope Creep Safety Pattern) and the autonomous task reliability cluster (#65102).
+- 🆕 **Conversation split / provenance preservation** (#65182) — FR to split mixed-topic conversations into independent threads with preserved provenance; first explicit thread-management UX FR of this kind.
+- 🆕 **Windows: offline command rejected without rule information** (#65177) — user gets a rejection with no explanation; joins Windows resilience cluster (#65116).
+- 🆕 **Windows: Sol repeatedly changed source table in Korean PowerPoint task** (#65178) — agentic reliability / autonomous behaviour regression; joins #65180 cluster.
+- 🆕 **[macOS] Response annotation markers appear as raw text** (#65179) — TUI/rendering regression; joins macOS regression cluster.
+- 🆕 **Linux: Chrome tab attachment fails with missing network policy** (#65171) — Linux-specific browser attachment gap; new cluster seed.
+- 🆕 **Windows ARM64: sandbox setup fails with `helper_sandbox_lock_failed`** (#65165) — ARM64 sandbox regression; joins Windows resilience cluster.
+- 🔴 **Model capacity cluster still active** — no new reports this pass but #65124/#65121 remain open; watch through morning peak hours.
+- 🔴 **Agentic reliability cluster hardening** — #65180 (P0, silent workflow replacement) + #65178 (repeated source changes) + #65102 (premature termination) now form a 3-report cluster around agent autonomy mis-reporting. This is now article-ready material for #202.
+
+**Updated high-priority open items:**
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — now **urgent**: P0 #65180 adds concrete blocker-severity evidence; cluster has 3 reports
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🔴 **#214** — TUI Sprint / What's Coming in Codex 0.175 — retitle from 0.174 now that 0.175 alpha series has opened; 10+ TUI PRs accumulated
+- 🟡 **#215** — The `--cloud` CLI Bridge — **update needed**: `codex cloud`/`codex apply` removal (#65173) is a breaking change that must be reflected
+- 🟡 **#216** — Multi-Agent V3 Architecture Deep Dive — steady signal accumulation; no new V3 PRs this pass
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold pending December quota merger
+
 ---
 
 ## Article Triage — 2 December 2026 (Pass 1, ~01:00 UTC)
