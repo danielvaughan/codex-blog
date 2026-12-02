@@ -2,7 +2,7 @@
 title: "Toxic Flow: The Addictive, Exhausting Reality of Multi-Agent Coding"
 description: "You know the feeling. Four agents are running. One is refactoring the API layer, another is writing tests, a third is updating documentation, and a fourth."
 date: 2026-04-09T14:50:00+00:00
-last_modified_at: 2026-12-02T01:04:40Z
+last_modified_at: 2026-12-02T03:10:23Z
 featured: true
 classes: wide
 categories: articles
@@ -75,7 +75,7 @@ Armin Ronacher, creator of Flask and one of Python's most respected engineers, d
 
 Garry Tan, CEO of Y Combinator: "So addicted to Claude Code, I stayed up 19 hours yesterday and didn't sleep till 5 AM." In a later interview: "I sleep, like, four hours a night right now... I have cyber psychosis."[^6]
 
-Steve Yegge, the engineer behind "Vibe Coding," described running "a practiced escape plan every night to get my computer closed by 2am," involving physically leaving the room and covering his ears while sprinting away.[^7]
+Steve Yegge, a prominent proponent of vibe coding (a term coined by Andrej Karpathy in February 2025), described running "a practiced escape plan every night to get my computer closed by 2am," involving physically leaving the room and covering his ears while sprinting away.[^7]
 
 Kent Beck, the creator of Extreme Programming and Test-Driven Development, described the mechanism with the precision of a behavioural scientist: "It's like there's just a run button and I have to click it every time. And I click it and it is a dopamine rush because this is exactly like a slot machine... You've got intermittent reinforcement, you've got negative outcomes and positive outcomes. The distribution is fairly random, seemingly. So it's literally an addictive loop."[^31]
 

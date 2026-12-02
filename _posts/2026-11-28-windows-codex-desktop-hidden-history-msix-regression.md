@@ -1,7 +1,7 @@
 ---
 title: "Windows Codex Desktop Is Hiding Your Conversation History — MSIX Rollback Fixes It"
 date: 2026-11-28T13:00:00+00:00
-last_modified_at: 2026-12-02T01:04:40Z
+last_modified_at: 2026-12-02T03:10:23Z
 tags:
   - codex-cli
   - windows
@@ -80,7 +80,7 @@ Issue #64435 is the latest addition to a cluster of Windows-specific Codex Deskt
 - **MSIX plugin directory isolation** (#63557, early November) — `codex_app` becomes unreachable when `cmd.exe` cannot see the virtualised plugin path
 - **Computer Use mode availability** (#64332, mid-November) — Computer Use not reachable on certain Windows Desktop configurations
 - **Work mode message length cap** (#64326, mid-November) — max-length constraint applied inconsistently in Windows Work mode threads
-- **MSIX/Cloudpaging conflict** (#64295, mid-November) — Citrix/AppSense Cloudpaging virtualisation layer fights MSIX virtualisation, corrupting session state
+- **MSIX/Cloudpaging conflict** (#64295, mid-November) — Numecent Cloudpaging virtualisation layer fights MSIX virtualisation, corrupting session state
 
 The pattern across these issues is consistent: the MSIX packaging layer interacts badly with Windows path virtualisation at multiple points in the session lifecycle — startup, plugin discovery, message routing, and history loading. Each issue manifests differently but the root cause domain is the same.
 

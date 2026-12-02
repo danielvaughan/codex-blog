@@ -3,7 +3,7 @@ title: "Workday's Agent-Ready Tools Turn Enterprise HR and Finance Data into MCP
 parent: "Articles"
 nav_order: 1183
 date: 2026-10-15T00:00:00+00:00
-last_modified_at: 2026-12-02T01:04:40Z
+last_modified_at: 2026-12-02T03:10:23Z
 tags:
   - workday
   - mcp
