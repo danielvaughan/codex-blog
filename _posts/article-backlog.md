@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-02T10:29:00Z
+last_modified_at: 2026-12-02T11:37:44Z
 tags:
   - backlog
   - planning
@@ -146,7 +146,7 @@ tags:
 - ✅ **New issues scanned** — #64996–#65006 reviewed; clusters updated below.
 
 **New signals this pass (since ~13:00 UTC):**
-- 🆕 **Quota/capacity cluster (continuing, strengthening)** — **#65003** ($500/mo Pro account reporting persistent "Selected model is at capacity" across two machines while $200 Pro works fine on the same PC/network) — new data point: capacity errors may be tier- or account-specific, not purely infrastructure load. Cluster now spans #64985, #64983, #64970, #64961, #65003. Strengthens the article angle on quota accounting reliability. Recommend: draft **#211 — The Billing Trust Reset** after December quota merger.
+- 🆕 **Quota/capacity cluster (continuing, strengthening)** — **#65003** (\$500/mo Pro account reporting persistent "Selected model is at capacity" across two machines while \$200 Pro works fine on the same PC/network) — new data point: capacity errors may be tier- or account-specific, not purely infrastructure load. Cluster now spans #64985, #64983, #64970, #64961, #65003. Strengthens the article angle on quota accounting reliability. Recommend: draft **#211 — The Billing Trust Reset** after December quota merger.
 - 🆕 **Windows regression cluster (continuing)** — **#65005** (Windows Desktop BSOD 0x50 in Kaspersky `klfle.sys` while ChatGPT/Codex is open — AV kernel driver conflict at shutdown) + **#65002** (Chrome connection permanently fails after interrupting a pending permission request on Windows) — cluster continues to broaden; now includes AV driver interaction and browser permission edge cases.
 - 🆕 **Realtime Voice / WSL regression** — **#65006** (Realtime Voice on Windows/WSL: Codex stays on "Working" and tool activity resumes after a follow-up message) — first Realtime Voice signal in this window; distinct from core sandbox regressions.
 - 🆕 **Coordinated feature-request batch (task governance)** — **#65001** (cross-task activity and approval centre with non-destructive status inspection) + **#65000** (persistent Emergency Stop for Codex task trees and pending external actions) + **#64999** (task-level capability preflight and effective permission provenance before execution) — three related FRs filed within the same minute (14:39 UTC); common theme: users want finer-grained visibility and control over multi-task permission flows. Potential article angle: "The Permission Layer Codex Still Needs".
