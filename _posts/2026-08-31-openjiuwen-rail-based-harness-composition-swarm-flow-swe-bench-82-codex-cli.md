@@ -1,7 +1,7 @@
 ---
 title: "openJiuwen: Rail-Based Harness Composition, Swarm Flow Operators, and What 82.6% SWE-bench Means for Codex CLI Operators"
 date: 2026-08-31T23:00:00+00:00
-last_modified_at: 2026-12-02T10:06:59Z
+last_modified_at: 2026-12-02T10:29:00Z
 tags: ["codex-cli", "harness-engineering", "multi-agent", "swe-bench", "hooks", "architecture", "benchmarks", "long-horizon"]
 ---
 

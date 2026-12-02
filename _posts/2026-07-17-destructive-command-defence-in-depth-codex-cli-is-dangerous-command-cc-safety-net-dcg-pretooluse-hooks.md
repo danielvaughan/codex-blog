@@ -1,7 +1,7 @@
 ---
 title: "Destructive Command Defence in Depth: Codex CLI's Built-In Guards, cc-safety-net, and the PreToolUse Hook Ecosystem"
 date: 2026-07-17T09:00:00+00:00
-last_modified_at: 2026-12-02T10:06:59Z
+last_modified_at: 2026-12-02T10:29:00Z
 tags: ["codex-cli", "safety", "destructive-commands", "PreToolUse", "hooks", "cc-safety-net", "dcg", "defence-in-depth", "sandbox"]
 ---
 

@@ -2,7 +2,7 @@
 title: "Codex CLI Subagents: TOML Format, Parallelism and spawn_agents_on_csv"
 description: "Codex CLI's multi-agent system lets a single session delegate specialised work to parallel child agents. Once you understand the TOML agent definition."
 date: 2026-03-26T09:00:00+00:00
-last_modified_at: 2026-12-02T10:06:59Z
+last_modified_at: 2026-12-02T10:29:00Z
 tags:
   - subagents
   - toml-schema
