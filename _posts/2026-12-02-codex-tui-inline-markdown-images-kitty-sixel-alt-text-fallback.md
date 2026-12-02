@@ -1,7 +1,7 @@
 ---
 title: "Inline Images in Codex Replies: Which Terminals Draw Them, and Why the Rest See Only Alt Text"
 date: 2026-12-02T09:00:00+00:00
-last_modified_at: 2026-12-02T07:10:42Z
+last_modified_at: 2026-12-02T10:06:59Z
 tags:
   - codex-cli
   - tui
@@ -10,6 +10,8 @@ tags:
   - kitty-graphics
   - sixel
   - source-reading
+nav_order: 2145
+copy_edited: true
 ---
 
 # Inline Images in Codex Replies: Which Terminals Draw Them, and Why the Rest See Only Alt Text
@@ -78,7 +80,7 @@ Detection can be overridden by a probe. If the TUI has probed the terminal for K
 
 Issue #64550 reported that when a terminal cannot draw an image, the TUI prints only the alt text, with no path. The reporter asked for a local-file link or the path as readable text.[^15] A maintainer closed it as "expected behavior", "not planned": the alt text comes straight from the Markdown in the reply, #64254 kept it as the fallback on purpose, and "making the alt text clickable would be a useful enhancement". The workarounds offered were running `/raw` to see the path in an existing reply, and, for future replies, asking Codex to add a regular link alongside the image.[^11]
 
-That makes the practical advice concrete. If you work in a terminal that may not draw images, put this in your instructions or prompt, not hope for a fix:
+That makes the practical advice concrete. If you work in a terminal that may not draw images, put this in your instructions or prompt rather than hoping for a fix:
 
 ```markdown
 When you reference a generated image, also give a plain link:
