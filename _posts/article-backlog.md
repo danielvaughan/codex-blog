@@ -1,10 +1,44 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-02T13:04:40Z
+last_modified_at: 2026-12-02T17:05:03Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 2 December 2026 (Pass 3, ~17:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,144 articles, 123 premium. Sketchnotes: 1,361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. README count (2,144) matches actual article file count. Substack drafts in sync. Latest stable: **rust-v0.173.0**. Latest alpha: **rust-v0.175.0-alpha.8** (2026-12-02T15:15 UTC — 6 more alphas released since Pass 2).
+- ✅ **New PRs merged (~20, since ~08:00 UTC)** — #65193–#65299: Guardian failure correlation with review/response IDs (#65276), MCP callback traces into Guardian reviews (#65254), Guardian v2 soft-reset token usage (#65244), rebuild Guardian classifier history on transcript-profile change (#65299), default OpenAI sessions to automatic approval review (#65236), resolve approval reviewers from destination thread settings (#65237), enforce session ownership in V1 multi-agent tools (#65287), enqueue thread messages request type (#65297), expose gateway spend in app-server account rate limits (#65193), require client ID for config-server OAuth discovery (#65200), WebSocket fallback for OAuth SSH tunnels (#65212), show staged changes in `/diff` (#65211), configurable maximum TUI conversation width (#65216), TUI color refresh on terminal theme changes and focus regain (#65238), TUI color refresh after returning from external editor (#65221), support model-facing IDs in environment context (#65218), describe exec-only tools in mixed Code Mode (#65223), decouple local provider setup from `codex-core` (#65234), prefetch Git attribution policy when a thread starts (#65241), freeze clock in permission/skill history tests (#65262).
+- ✅ **New issues scanned** — #65272–#65289 reviewed; clusters updated below.
+
+**New signals this pass:**
+- 🆕 **v0.175.0-alpha.3 through alpha.8** — six alphas shipped 09:06–15:15 UTC; v0.175 development line is very active (fastest alpha cadence observed this month).
+- 🆕 **Guardian/approval system sprint hardening** — the afternoon's dominant theme: failure correlation, MCP trace continuity, soft-reset usage, classifier history rebuild, automatic approval review by default. Guardian is maturing into a full enterprise governance layer. Feeds article #202 (Scope Creep Safety Pattern).
+- 🆕 **Multi-agent V3: session ownership enforced in V1 tools** (#65287) — session-scoped ownership check added to V1 multi-agent tool calls; security tightening for multi-tenant agent deployments. Feeds article #216.
+- 🆕 **TUI theming sprint continues** — two TUI colour-refresh PRs (#65221, #65238) plus configurable max conversation width (#65216); article #214 (TUI Sprint) has now accumulated 15+ TUI PRs.
+- 🆕 **`/diff` now shows staged changes** (#65211) — user-visible improvement; `/diff` was previously unstaged-only.
+- 🆕 **Windows: app-server memory explosion** (#65283) — Codex app-server grows to **150 GiB private commit** and freezes Windows; severe regression. Joins Windows resilience cluster.
+- 🆕 **Model capacity cluster persisting** — #65282 (Windows 373-second retry delay), #65285 (slow/disconnect), #65288 ("too slow Codex"). Now 5+ capacity reports across the day. Watch for Telegram alert threshold.
+- 🆕 **New project/chat sorting bug** (#65286) — new App Server chats appear under wrong desktop project when projects share a name; workspace isolation regression.
+- 🆕 **MCP safety false positive: synthetic Python unit tests rejected** (#65284) — safety-check blocks synthetic unit-test generation; cybersecurity FP cluster still growing.
+- 🆕 **app-server SIGHUP drain exits 0 prematurely** (#65279) — exits 0 before delivering `turn/completed` over Unix WebSocket; potential data-loss risk.
+- 🆕 **macOS Dots/Computer Use regression** (#65280) — Computer Use unavailable again on connected Mac; reselecting fails to recover. Joins macOS regression cluster.
+- 🆕 **Windows: bundled Python provenance request** (#65273) — supply-chain transparency FR for Python build provenance and PDB symbols. Signals enterprise compliance focus.
+
+**Updated high-priority open items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — **now article-ready**: Guardian sprint adds infrastructure evidence; cluster has P0 #65180 + #65178 + Guardian PRs
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.175 — **now overdue**: 15+ TUI PRs accumulated; configurable width, theming, shortcut guide, exec-only tools in Code Mode
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#215** — The `--cloud` CLI Bridge — breaking change (#65173) must be reflected
+- 🟡 **#216** — Multi-Agent V3 Architecture Deep Dive — session ownership enforcement adds another concrete signal
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold pending December quota merger
+
 ---
 
 ## Article Triage — 2 December 2026 (Pass 2, ~07:00 UTC)
