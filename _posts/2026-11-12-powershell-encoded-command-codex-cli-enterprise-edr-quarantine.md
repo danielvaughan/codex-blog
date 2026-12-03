@@ -1,7 +1,7 @@
 ---
 title: "PowerShell -EncodedCommand: Why Codex CLI Is Getting Quarantined by Enterprise Security Tools"
 date: 2026-11-12T10:00:00+00:00
-last_modified_at: 2026-12-03T03:14:17Z
+last_modified_at: 2026-12-03T05:14:53Z
 parent: "Articles"
 nav_order: 1231
 tags:

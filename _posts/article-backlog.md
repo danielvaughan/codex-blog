@@ -1,10 +1,69 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-03T03:14:17Z
+last_modified_at: 2026-12-03T05:14:53Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 3 December 2026 (Pass 6, ~03:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,144 articles, 123 premium. Sketchnotes: 1,361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. README counts verified (2,144 articles, 123 premium, 9 sketchnotes). Latest stable: **rust-v0.173.0**. Latest alpha: **rust-v0.175.0-alpha.14** (2026-12-03T02:43 UTC — 4 new alphas since Pass 5: alpha.10, alpha.12, alpha.13, alpha.14; alpha.11 appears to have been skipped or yanked).
+- ✅ **New PRs merged (~3 since ~01:02 UTC)** — #65371, #65374, #65376: pets feature flags, rate-limit test fix, assistant text milestones.
+- ✅ **New issues scanned** — no new clusters identified.
+
+**New signals this pass:**
+- 🆕 **Pets virtual companion** (#65371) — `pets` and `pets_creation` stable boolean feature flags enabled by default; dual-flag design gates custom-pet creation separately. First explicit signal of a "pets" feature in active development.
+- 🆕 **Assistant text milestone telemetry** (#65376) — evaluates registered assistant-text milestone watches against *published* (not streamed) text from sampled assistant items; fires on first match per turn, ensuring milestone events survive stream-parsing and item-contributor reordering.
+- 🆕 **Housekeeping** — #65374 is a one-line test fix for `x-request-id`; no user impact.
+
+**Updated high-priority open items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — **overdue**: Guardian evidence size budgets + conversation-scoped approvals fully shipped
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.175 — **overdue**: 20+ TUI PRs accumulated (Vim filters, Windows bracketed paste, WSL clipboard, BackendThreads, sleep/abort, theming, width, shortcuts)
+- 🟡 **NEW** — Codex Gets Pets: "What the Feature Flags Tell Us" — #65371 is a curiosity-driver with broad appeal; dual-flag rollout pattern worth unpacking
+- 🟡 **NEW** — Conversation-Scoped MCP Approvals — #65348 user-facing UX win; pairs with Guardian evidence sizing for "trust and control in Codex CLI" angle
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation — #65357 deprecates `--config`, pointing to `requirements.toml`
+- 🟡 **#216** — Multi-Agent V3 Architecture Deep Dive — parent-aware thread IDs (#65359) + preserved client turn IDs (#65369) add new depth
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold pending December quota merger
+
+---
+
+## Article Triage — 3 December 2026 (Pass 5, ~00:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,144 articles, 123 premium. Sketchnotes: 1,361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. Latest stable: **rust-v0.173.0**. Latest alpha: **rust-v0.175.0-alpha.9** (2026-12-02T16:46 UTC — v0.175.0 sprint continues).
+- ✅ **New PRs merged (~16 since Pass 4, ~2026-12-02T16:00 UTC)** — #65316, #65317, #65319, #65325, #65335, #65348, #65351, #65352, #65357, #65359, #65362, #65364, #65367, #65368, #65369, #65370.
+- ✅ **New issues scanned** — Windows resilience and macOS regression clusters updated (see Pass 4 details; no new clusters this pass).
+
+**New signals this pass:**
+- 🆕 **Conversation-scoped MCP tool approvals** (#65348) — users can approve an MCP tool for the entire conversation rather than per-call; reduces approval fatigue in long sessions. Major trust-model UX improvement.
+- 🆕 **Guardian evidence capacity** (#65351, #65352) — oversized inbox posts delivered as truncated evidence; evidence payload capped by serialised JSON size; Guardian now has explicit size budgets.
+- 🆕 **Agent Plugin explicit hooks** (#65316) — plugin manifests declare hook entry points directly, removing inference requirement. Governance-relevant.
+- 🆕 **TUI polish cluster** — Vim keybindings in list filters (#65368), Windows bracketed paste (#65367), WSL clipboard image paste fix (#65362), concurrent Cloud history load (#65364).
+- 🆕 **Multi-agent V3 logistics** — parent-aware thread IDs (#65359), preserve client turn IDs across queueing/recovery (#65369), realtime input origin in MCP hooks (#65370).
+- 🆕 **`--config` deprecation** (#65357) — `--config` flag deprecated; only legacy keys accepted; users directed to `requirements.toml`. Breaking-change signal.
+- 🆕 **Guardian channel summaries on first subscription** (#65335) — eliminates blank-slate on initial connect.
+- 🆕 **Workload identity in `codex auth status`** (#65317) — surfaces service-account metadata; CI/CD debugging aid.
+- 🆕 **Pagination cursors in history/notes tools** (#65319) — agents can now reliably page through long histories.
+
+**Updated high-priority open items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — **overdue**: Guardian evidence size budgets + conversation-scoped approvals now merged; strongest evidence cluster yet
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.175 — **overdue**: 17+ TUI PRs accumulated
+- 🟡 **NEW** — Conversation-Scoped MCP Approvals — standalone explainer; pairs with Guardian evidence sizing for "trust and control" angle
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation — #65357 deprecates `--config`, pointing users to `requirements.toml`
+- 🟡 **#216** — Multi-Agent V3 Architecture Deep Dive — steady accumulation; new V3 logistics PRs this pass
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold pending December quota merger
+
 ---
 
 ## Article Triage — 2 December 2026 (Pass 4, ~23:00 UTC)
