@@ -1,7 +1,7 @@
 ---
 title: "A Crashed Codex Hook Lets the Tool Run Unless You Opted In: What onFailure Actually Defaults To"
 date: 2026-12-03T09:00:00+00:00
-last_modified_at: 2026-12-03T07:08:25Z
+last_modified_at: 2026-12-03T10:08:00Z
 tags:
   - codex-cli
   - hooks
@@ -30,7 +30,7 @@ The configuration schema agrees. `HookFailurePolicy` has two values, `continue` 
 
 ## What Counts as a Failure
 
-The engine gives each hook run a status: completed, failed or blocked. A run becomes failed in several ways. In `PreToolUse` handling the code marks it failed when:[^5]
+The engine gives each hook run a status: completed, failed or blocked. A run becomes failed in several ways. In `PreToolUse` handling, the code marks it failed when:[^5]
 
 - the hook process errors before it produces a status (for example it cannot start);
 - it exits with a code other than 0 or 2 ("hook exited with code N");
