@@ -1,7 +1,7 @@
 ---
 title: "PRO-LONG and the Lossless Memory Thesis: What Programmatic Session Logs Mean for Codex CLI's Compaction Tradeoff"
 date: 2026-08-01T09:00:00+00:00
-last_modified_at: 2026-12-03T05:14:53Z
+last_modified_at: 2026-12-03T07:05:00Z
 tags: ["codex-cli", "PRO-LONG", "context-management", "compaction", "session-persistence", "long-horizon", "programmatic-memory", "ARC-AGI-3"]
 ---
 

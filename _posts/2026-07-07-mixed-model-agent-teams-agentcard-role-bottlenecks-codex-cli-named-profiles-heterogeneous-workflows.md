@@ -6,7 +6,7 @@ timestamp: 2026-07-07T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-07-07-mixed-model-agent-teams-agentcard-role-bottlenecks-codex-cli-named-profiles-heterogeneous-workflows"
 tags: ["codex-cli", "mixed-model", "multi-agent", "cost-optimisation", "named-profiles", "subagents", "agentcard"]
 date: 2026-07-07T09:00:00+00:00
-last_modified_at: 2026-12-03T05:14:53Z
+last_modified_at: 2026-12-03T07:05:00Z
 ---
 
 # Mixed-Model Agent Teams: What AgentCARD Reveals About Role Bottlenecks — and How to Wire Heterogeneous Workflows in Codex CLI

@@ -1,10 +1,39 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-03T05:14:53Z
+last_modified_at: 2026-12-03T07:05:00Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 3 December 2026 (Pass 7, ~08:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,146 articles, 134 premium. Sketchnotes: 23.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. README counts verified (2,146 articles, 134 premium, 23 sketchnotes). Latest stable: **rust-v0.173.0**. Latest alpha: **rust-v0.175.0-alpha.16** (2026-12-03T05:51 UTC — no new alpha since morning briefing).
+- ✅ **New PRs merged (5 since morning briefing, 04:33–05:58 UTC)** — #65401, #65403, #65406, #65410, #65420: model catalog overrides for async messages, world-state contributor latency tracking, `--oss` + background server parity, TUI runtime override scoping, rollout trace metadata preservation.
+- ✅ **New issues scanned** — no new clusters identified.
+
+**New signals this pass:**
+- 🆕 **TUI backend isolation** (#65410) — runtime overrides (model, temperature) now scoped per backend; prevents stale config bleed when switching threads or sessions. Feeds #214 (TUI Sprint article).
+- 🆕 **`--oss` + background server** (#65406) — open-source model backend now compatible with the shared persistent server; previously a mutually exclusive pair.
+- 🆕 **World-state contributor latency** (#65403) — per-contributor latency recorded up to first sampling; exposes hidden bottlenecks in context assembly. Observability theme continues.
+- 🆕 **Rollout trace metadata** (#65420) — accepted assistant output items now carry original metadata through rollout traces; full observability for evaluation pipelines.
+- 🆕 **Async model routing** (#65401) — background (async) user messages can now trigger model catalog overrides without disrupting the foreground session.
+
+**Updated high-priority open items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — **overdue**: Guardian evidence size budgets + conversation-scoped approvals fully shipped
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.175 — **overdue**: now 25+ TUI PRs accumulated (Vim filters, Windows bracketed paste, WSL clipboard, BackendThreads, sleep/abort, theming, width, shortcuts, **runtime isolation**)
+- 🟡 **NEW** — Codex Gets Pets: "What the Feature Flags Tell Us" — curiosity-driver; dual-flag rollout pattern worth unpacking
+- 🟡 **NEW** — Conversation-Scoped MCP Approvals — user-facing UX win; pairs with Guardian evidence sizing
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation — #65357 deprecates `--config`, pointing to `requirements.toml`
+- 🟡 **#216** — Multi-Agent V3 Architecture Deep Dive — async model routing (#65401) + parent-aware thread IDs (#65359) + preserved client turn IDs (#65369) add new depth
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold pending December quota merger
+
 ---
 
 ## Article Triage — 3 December 2026 (Pass 6, ~03:00 UTC)
