@@ -3,7 +3,7 @@ title: "Runtime-Independent Persistent Agents: What the Enoch Architecture Means
 parent: "Articles"
 nav_order: 1142
 date: 2026-09-07T08:00:00+00:00
-last_modified_at: 2026-12-03T10:08:00Z
+last_modified_at: 2026-12-04T03:06:39Z
 tags: ["codex-cli", "agent-architecture", "persistence", "model-upgrade", "memory", "identity", "continuity"]
 ---
 
