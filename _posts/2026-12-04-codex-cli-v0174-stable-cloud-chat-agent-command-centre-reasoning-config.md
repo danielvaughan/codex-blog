@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.174.0 Stable: Cloud Chat Launch, Agent Command Centre Unified View, and Reasoning Configuration"
 date: 2026-12-04T10:00:00+00:00
-last_modified_at: 2026-12-04T07:08:19Z
+last_modified_at: 2026-12-04T10:07:13Z
 tags:
   - codex-cli
   - v0.174.0
@@ -40,7 +40,7 @@ This brings the CLI and the web/desktop interfaces to feature parity for cloud s
 
 With `features.tui_workspace` enabled, the Agent Command Centre now displays local and cloud tasks in a single unified list. On wide terminals, the task list docks alongside the full-screen chat view and can be resized interactively.
 
-This was the most requested TUI improvement in the v0.174 cycle. Previously, the Command Centre showed only local tasks; cloud tasks were visible only in the ChatGPT app. The unified view means you can monitor a cloud task running against a large codebase while running a local task in parallel, without switching contexts.
+This was the most requested TUI improvement in the v0.174.0 cycle. Previously, the Command Centre showed only local tasks; cloud tasks were visible only in the ChatGPT app. The unified view means you can monitor a cloud task running against a large codebase while running a local task in parallel, without switching contexts.
 
 ## In-Chat Diff Review
 

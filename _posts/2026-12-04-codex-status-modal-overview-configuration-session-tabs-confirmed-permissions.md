@@ -1,7 +1,7 @@
 ---
 title: "What Codex /status Actually Reports: Three Tabs, Confirmed Permissions, and the Fields It Hides"
 date: 2026-12-04T12:00:00+00:00
-last_modified_at: 2026-12-04T07:08:19Z
+last_modified_at: 2026-12-04T10:07:13Z
 tags:
   - codex-cli
   - v0.174.0
@@ -11,6 +11,7 @@ tags:
   - rate-limits
   - transparency
   - source-reading
+copy_edited: true
 ---
 
 Codex CLI v0.174.0 changed `/status` from a card written into your scrollback into a tabbed modal. The release note says it "opens a tabbed report with live usage, rate limits, and the active chat's confirmed permissions."[^1] This article reads the code behind that sentence to say what the three tabs hold, why "confirmed" matters, and where `/status` stops. Nothing here was run; every claim comes from the pull requests and the source at `openai/codex` commit `a83c6dd`.[^2]
@@ -31,7 +32,7 @@ The source defines the tab titles as `Overview`, `Configuration` and `Session`.[
 
 Several of these rows are conditional. `Token usage` is hidden when the account is a ChatGPT subscriber, so an API-key user sees a token count that a ChatGPT user does not.[^4] The model row carries its details in brackets: for the Responses wire API they include `reasoning effort` and `reasoning summaries` (defaulting to `auto` when unset), but the summaries entry is skipped when you are connected to a remote server.[^4] That is the only place the new reasoning-summary setting shows up in `/status`.
 
-Rate-limit rows are labelled from the limit window, for example `5h limit` or `Monthly limit`, plus `Credits`; a non-default limit bucket gets a prefix of its model display name.[^5] When the provider does not use the first-party auth path, the ChatGPT usage link is not shown, because providers such as Bedrock manage limits and billing elsewhere.[^4]
+Rate-limit rows are labelled from the limit window, for example, `5h limit` or `Monthly limit`, plus `Credits`; a non-default limit bucket gets a prefix of its model display name.[^5] When the provider does not use the first-party auth path, the ChatGPT usage link is not shown, because providers such as Bedrock manage limits and billing elsewhere.[^4]
 
 ## "Confirmed" permissions
 
@@ -40,7 +41,7 @@ PR #64396 is the quiet change that matters most. Before it, the TUI reported per
 In the card code that surfaces as a label built from the confirmed profile:[^4]
 
 - Built-in read-only profile: `Read Only (approval)`, or `Read Only with network access`.
-- Built-in workspace profile: `Workspace (approval)`, with `with network access` and a workspace-roots suffix when extra roots exist.
+- Built-in workspace profile: `Workspace (approval)`, optionally extended with `with network access` and a workspace-roots suffix when extra roots exist.
 - Danger-full-access with the sandbox disabled: `Full Access` if approvals are `never`, otherwise `No Sandbox (approval)`.
 - A named custom profile: `Profile <id> (approval)`, adding the workspace roots where applicable.
 - No confirmed settings at all: `Unknown`.
