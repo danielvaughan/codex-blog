@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.173.0 Stable: MCP Connection Sharing, Hook onFailure Blocking, and Enterprise Policy Controls"
 date: 2026-12-02T10:00:00+00:00
-last_modified_at: 2026-12-04T03:06:39Z
+last_modified_at: 2026-12-04T03:13:47Z
 tags:
   - codex-cli
   - v0.173.0
@@ -65,9 +65,11 @@ These are niche improvements, but if you use Mermaid diagrams or LaTeX-style equ
 - **Task mention picker** now fuzzy-matches displayed titles and keeps recent threads in results (#62691).
 - **Guardian policies** are picked up by running threads on config reload, sign-in, or sign-out without requiring a session restart (#62585, #62614).
 
-## What to Watch: v0.175.0 Alpha Series
+## What to Watch: v0.176.0 Alpha Series
 
-v0.174.0 as a stable release has been skipped. The team branched directly to v0.175.0-alpha.1 (published 2 December, 06:22 UTC) after tagging v0.173.0 stable, with v0.174.0 development alphas serving as the staging ground for v0.173.0's features. The first two v0.175.0 alphas include early Amazon Bedrock Runtime integration work (#65184, #65185): Codex CLI inheriting bundled tool capabilities on Bedrock profiles and Responses Lite mode for Bedrock. Watch the v0.175.0 series for official AWS-hosted deployment support.
+**Update (4 December 2026):** v0.174.0 did ship as a stable release on 4 December 2026 — the original prediction below was incorrect. The v0.175.0 alpha series (alpha.1–alpha.28, 2–4 December) served as the staging ground for v0.174.0 stable, following the same N+1 alpha → N stable versioning pattern. The v0.176.0 alpha cycle opened on 4 December 2026 (alpha.1 published 2026-12-04T01:51 UTC).
+
+The team branched to v0.175.0-alpha.1 (published 2 December, 06:22 UTC) immediately after tagging v0.173.0 stable, with v0.174.0 development alphas serving as the staging ground for v0.173.0's features. The first two v0.175.0 alphas included early Amazon Bedrock Runtime integration work (#65184, #65185): Codex CLI inheriting bundled tool capabilities on Bedrock profiles and Responses Lite mode for Bedrock. Watch the v0.176.0 series for official AWS-hosted deployment support.
 
 ## Upgrade Checklist
 
