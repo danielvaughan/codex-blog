@@ -5,7 +5,7 @@ timestamp: 2026-06-01T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-01-codex-cli-context-scoping-codexignore-file-references-permission-profiles-workspace-control"
 tags: ["codex-cli", "context-management", "codexignore", "permission-profiles", "workspace-scoping", "file-references", "security"]
 date: 2026-06-01T09:00:00+00:00
-last_modified_at: 2026-12-04T10:07:13Z
+last_modified_at: 2026-12-05T03:08:48Z
 ---
 # Codex CLI Context Scoping: .codexignore, File References, Permission Profiles, and Workspace Control
 

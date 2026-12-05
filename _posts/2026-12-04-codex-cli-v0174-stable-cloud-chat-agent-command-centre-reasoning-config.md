@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.174.0 Stable: Cloud Chat Launch, Agent Command Centre Unified View, and Reasoning Configuration"
 date: 2026-12-04T10:00:00+00:00
-last_modified_at: 2026-12-04T10:07:13Z
+last_modified_at: 2026-12-05T03:08:48Z
 tags:
   - codex-cli
   - v0.174.0
@@ -22,7 +22,7 @@ copy_edited: true
 
 v0.174.0 is the largest stable release since v0.173.0 landed two days ago, pulling in over 500 merged pull requests accumulated during the v0.175.0 alpha cycle. The headline features are a first-class `codex --cloud` command for starting Cloud chats from the terminal, a unified Agent Command Centre that shows local and cloud tasks together, in-chat diff review, a new reasoning summary configuration under `/config`, and an expanded `/status` command. This release also delivers a comprehensive set of cloud reconnection reliability fixes, a significant authentication setup overhaul for Vertex AI and custom gateways, and bidirectional text support for Arabic and Hebrew.[^1]
 
-## Cloud Chat: `codex --cloud` (#64930 and related)
+## Cloud Chat: `codex --cloud` (#65063, #65033)
 
 The terminal now supports Cloud chats as a first-class launch target:
 
@@ -69,9 +69,9 @@ Compatible gateway servers can populate the model selection dropdown automatical
 
 The `/status` command opens a new interactive tabbed report with three panels:
 
-- **Usage** — live token and request consumption against your current limits
-- **Rate Limits** — per-model and per-tier rate limit headroom
-- **Permissions** — confirmed chat permissions for the current session
+- **Overview** — token usage, context-window progress bar, rate-limit rows, and thread usage
+- **Configuration** — server, model, model provider, directory, confirmed permissions, and Agents.md
+- **Session** — account, ChatGPT workspace, thread name, collaboration mode, session ID, and fork source
 
 Individual fields or the full report can be copied to the clipboard from within the panel.
 
@@ -117,4 +117,4 @@ Chapter 16 (Subagents) can now document `codex --cloud` and the unified Agent Co
 
 ---
 
-[^1]: Features and fixes summarised from the official v0.174.0 release notes at [github.com/openai/codex/releases/tag/rust-v0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0). The full diff covers 500+ pull requests; only user-facing changes are listed here.
+[^1]: Features and fixes summarised from the official v0.174.0 release notes at [github.com/openai/codex/releases/tag/rust-v0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0). The full diff covers 500+ pull requests; only user-facing changes are listed here. `/status` tab names corrected to Overview, Configuration, Session per source-code reading at commit `a83c6dd` — see the [/status deep-dive article](2026-12-04-codex-status-modal-overview-configuration-session-tabs-confirmed-permissions.md).

@@ -1,7 +1,7 @@
 ---
 title: "The Librarian Pattern: Why Persistent Search History Cuts Multi-Agent Token Waste — and How to Wire It into Codex CLI"
 date: 2026-07-12T09:00:00+00:00
-last_modified_at: 2026-12-04T10:07:13Z
+last_modified_at: 2026-12-05T03:08:48Z
 tags: ["codex-cli", "multi-agent", "token-optimisation", "subagents", "context-management", "energy-efficiency", "repository-exploration"]
 ---
 
