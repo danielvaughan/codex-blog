@@ -1,7 +1,7 @@
 ---
 title: "Zero-Trust Agent Runtime: Ephemeral Registration and Signed Assertions in Codex CLI v0.164.0"
 date: 2026-10-21T09:00:00+00:00
-last_modified_at: 2026-12-05T03:08:48Z
+last_modified_at: 2026-12-05T07:08:34Z
 parent: "Articles"
 nav_order: 1193
 tags:

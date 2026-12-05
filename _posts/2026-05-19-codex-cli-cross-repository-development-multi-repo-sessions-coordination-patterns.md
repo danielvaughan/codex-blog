@@ -6,7 +6,7 @@ timestamp: 2026-05-19T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-19-codex-cli-cross-repository-development-multi-repo-sessions-coordination-patterns"
 tags: ["codex-cli", "cross-repository", "multi-repo", "microservices", "AGENTS.md", "MCP", "worktrees", "coordination", "subagents"]
 date: 2026-05-19T09:00:00+00:00
-last_modified_at: 2026-12-05T03:08:48Z
+last_modified_at: 2026-12-05T07:08:34Z
 ---
 # Codex CLI for Cross-Repository Development: Multi-Repo Sessions, Coordination Patterns, and MCP-Bridged Workflows
 

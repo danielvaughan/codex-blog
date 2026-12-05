@@ -1,7 +1,7 @@
 ---
 title: "What Codex /status Actually Reports: Three Tabs, Confirmed Permissions, and the Fields It Hides"
 date: 2026-12-04T12:00:00+00:00
-last_modified_at: 2026-12-05T03:08:48Z
+last_modified_at: 2026-12-05T07:08:34Z
 tags:
   - codex-cli
   - v0.174.0
@@ -22,7 +22,7 @@ Rate limits and thread usage can arrive after `/status` has been drawn. The old 
 
 ## The three tabs
 
-The source defines the tab titles as `Overview`, `Configuration` and `Session`.[^4] The existing v0.174.0 release summary in this repository lists the panels as Usage, Rate Limits and Permissions; the source does not support that naming, so treat the tab names here as the correct ones.
+The source defines the tab titles as `Overview`, `Configuration` and `Session`.[^4] The v0.174.0 release note describes the panels as "usage, rate limits, and the active chat's confirmed permissions" — that is a description of content, not the tab titles; the source does not use those as names.
 
 | Tab | Rows the source builds |
 |-----|------------------------|
