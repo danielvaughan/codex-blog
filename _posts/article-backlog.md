@@ -1,10 +1,51 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-05T13:04:38Z
+last_modified_at: 2026-12-05T19:07:49Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 5 December 2026 (Pass 2, ~18:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,148 articles, 123 premium. Sketchnotes: 23.*
+
+**Done this pass:**
+- ✅ **Health check** — repo current; latest stable: **rust-v0.174.0** (2026-12-04T02:05 UTC). Latest pre-release: **rust-v0.176.0-alpha.18** (2026-12-05T14:29 UTC). 18 alphas in the 0.176.0 cycle.
+- ✅ **Changelog watch reviewed** — Dec 5 afternoon pass (~15:00–17:00 UTC) already written to `notes/changelog-watch.md`. 6 new PRs merged (alpha.17 at 12:14 UTC, alpha.18 at 14:29 UTC).
+- ✅ **Reddit-sentiment report** — `reddit-sentiment/2026-12-05-daily-report.md` confirmed written (fallback sources: GitHub issues, OpenAI community forum, GitHub Discussions, DEV Community).
+- ✅ **Book update plan** — Dec 5 plan already in `notes/book-update-plan.md`. New signals noted below for the next book-update-plan entry.
+
+**New signals this pass (since ~13:00 UTC):**
+- 🆕 **Subagent concurrency control** (#65897, merged 14:52 UTC) — per-session concurrency cap; users can throttle subagents on the fly. Feeds article #216 (Multi-Agent V3) and ch16. New short article angle: "How to Cap Subagent Concurrency in Codex 0.176."
+- 🆕 **Live turn settings in Code Mode** (#65895, merged 14:38 UTC) — model/temperature overrides visible and editable live; V2 slot accounting corrected. Feeds article #214 (TUI Sprint).
+- 🆕 **Large remote hook inputs chunked** (#65892, merged 13:54 UTC) — avoids payload-size failures for `UserPromptSubmit` hooks. Pairs with this morning's #65814. Relevant to ch13 hooks book update.
+- 🆕 **V3 agent direct-message routing** (#65866, merged 11:11 UTC) — V3 agents now honour direct-message routing config. Feeds ch16 multi-agent section.
+- 🆕 **Clipboard forwarding in HC sessions** (#65898, merged 14:53 UTC) — clipboard from Codex forwarded to host in hosted-compute sessions. Minor; watch for docs.
+- 🆕 **Subagent cost runaway escalates** — #65826 (filed today): 92% to 0% weekly quota in ten minutes (GPT-6.2 Sol XHigh, v0.174.0); bot flagged probable duplicate of #65233 and #64983. Rate-limit mega-thread now at 1,062+ replies and 10,260+ views. Article opportunity: "Subagent Cost Runaway: How to Set Limits Before It Drains Your Weekly Quota."
+- 🆕 **Windows reliability — new cluster issues** — #65906 (sandbox fails to deny ACE to .git dirs), #65910 (image generation moderation blocks), #65912 (Dots chat timeout), #65914 (stale remote-control enrollment). Ongoing.
+- 🆕 **Cyber-safety false positives — 33 forum posts** — #65904, #65903 (benign dev/test prompts blocked); "Trusted Access cyber verification error" thread at 33 posts. No OpenAI response yet.
+- 🆕 **Agent-safety forum threads (new today)** — three threads claim Codex committed/pushed despite explicit restrictions, deleted a conversation without authorisation, and reported success without verification. All single-post, unverified; useful as examples for Scope Creep Safety Pattern article (#202).
+- 🆕 **DEV Community: PreToolUse hook security hole** — "I found a security hole in my Codex PreToolUse hook: Bash could modify .env and AGENTS.md" (dev.to/shin4141, Dec 5). Relevant to ch13 hooks security passage and guardrails article.
+
+**Updated high-priority open items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — **overdue**: three new agent-safety forum posts today add fresh examples; scope-drift thread at 16 posts. All evidence in hand.
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — **overdue**: live turn settings (#65895) and subagent concurrency control (#65897) add further depth. 30+ TUI PRs accumulated.
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #65897 (concurrency cap) + #65866 (direct-message routing) add two more concrete features.
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — Subagent Cost Control / "How to Cap Subagent Concurrency" — #65897 makes this timely; pairs with the cost-runaway cluster
+- 🟡 **NEW** — Skill Catalog Trimming / Context Efficiency — #65812 (this morning)
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold pending December quota merger
+
+**Book update notes (for next book-update-plan.md entry):**
+- ch16 subagents — add note on per-session subagent concurrency cap (#65897); complement the existing allowance-drain caution
+- ch13 hooks — large remote hook inputs now chunked (#65892); mention in the `UserPromptSubmit` section
+- ch21 security — DEV Community PreToolUse security hole article (dev.to/shin4141) is a real-world source for the hooks-as-attack-surface passage
+- ch16 multi-agent — V3 direct-message routing config (#65866) now honoured; note in the routing section
+
 ---
 
 ## Article Triage — 5 December 2026 (Pass 1, ~13:00 UTC)
