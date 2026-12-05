@@ -1,7 +1,7 @@
 ---
 title: "Codex Reasoning Summaries: What the /config Picker Sets, What None Actually Does, and the Default You Did Not Choose"
 date: 2026-12-05T09:00:00+00:00
-last_modified_at: 2026-12-05T07:10:32Z
+last_modified_at: 2026-12-05T10:06:16Z
 tags:
   - codex-cli
   - v0.174.0
@@ -10,6 +10,7 @@ tags:
   - tui
   - model-reasoning-summary
   - source-reading
+copy_edited: true
 ---
 
 Codex CLI v0.174.0 lets you choose Auto, Concise, Detailed or None for reasoning summaries under **Sessions** in `/config`, and says OpenAI models default to Auto in the terminal.[^1] The picker is small, but the behaviour behind it is more specific than the four labels suggest. This article reads four pull requests and the request-building code to say what each choice changes on the wire, what applies to new chats only, and where the default came from. Nothing here was run; claims come from the release notes, the pull requests and the source at `openai/codex` commit `443bf28`.[^2]
@@ -21,7 +22,7 @@ The picker saves one config key, `model_reasoning_summary`, through the connecte
 Three consequences follow from the PR:
 
 - **The active chat keeps its setting.** The PR's tests verify that a chat already running does not change when you pick a new value.[^3]
-- **Auto is saved explicitly.** If the key was unset and you choose Auto, the picker writes `auto` into config rather than leaving it blank.[^3]
+- **Auto is saved explicitly.** If the key is unset and you choose Auto, the picker writes `auto` into config rather than leaving it blank.[^3]
 - **Overrides win.** A profile or a launch setting overrides the saved choice; the PR tests that the panel reflects a profile override.[^3]
 
 ## What None does: it removes the parameter
@@ -34,13 +35,13 @@ The same condition has a second effect: if the provider does not support summari
 
 ## Where the Auto default came from
 
-PR #62904 explains why the default exists. Before it, the TUI left the summary unset when submitting a turn, so OpenAI requests "could use `concise` even when the user had chosen no summary setting."[^7] The fix sends the configured value with every TUI turn and falls back to `auto` when the provider is an OpenAI one.[^7] In the code the fallback is conditional on `is_openai()`; a custom provider with no setting gets no default from this change.[^7]
+PR #62904 explains why the default exists. Before it, the TUI left the summary unset when submitting a turn, so OpenAI requests "could use `concise` even when the user had chosen no summary setting."[^7] The fix sends the configured value with every TUI turn and falls back to `auto` when the provider is an OpenAI one.[^7] In the code, the fallback is conditional on `is_openai()`; a custom provider with no setting gets no default from this change.[^7]
 
 The PR also fixed a performance detail. With embedded WebSocket prewarming, the warmup request and the first turn must use the same summary setting for the first turn to reuse the warmup response; the PR's test asserts that the warmup request carries `auto` and that the first turn reuses it.[^7] The practical point: changing the summary setting is not free of side effects on latency, because a mismatch between warmup and first turn would forfeit the prewarm. That is my reading of the PR's stated reason, not something I measured.
 
 ## Streaming: `sequential_cutoff`
 
-The same release made `concurrent_reasoning_summaries` stable and on by default. When summaries are requested from OpenAI, Codex sets `stream_options.reasoning_summary_delivery` to `sequential_cutoff`.[^8] In the source the stream option is attached only when the feature is enabled, the provider is OpenAI, and a summary was actually requested, so None also drops the stream option.[^5] You can switch the behaviour off with `[features] concurrent_reasoning_summaries = false`; the tests show the request then carries no stream options while still sending `auto`.[^6] What `sequential_cutoff` does on the server side is not described in the PRs, and I have not consulted the API documentation, so I do not describe it.
+The same release made `concurrent_reasoning_summaries` stable and on by default. When summaries are requested from OpenAI, Codex sets `stream_options.reasoning_summary_delivery` to `sequential_cutoff`.[^8] In the source, the stream option is attached only when the feature is enabled, the provider is OpenAI, and a summary was actually requested, so None also drops the stream option.[^5] You can switch the behaviour off with `[features] concurrent_reasoning_summaries = false`; the tests show the request then carries no stream options while still sending `auto`.[^6] What `sequential_cutoff` does on the server side is not described in the PRs, and I have not consulted the API documentation, so I do not describe it.
 
 ## Summary versus raw reasoning
 
