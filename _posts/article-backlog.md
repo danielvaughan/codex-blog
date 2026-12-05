@@ -1,10 +1,49 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-05T10:24:46Z
+last_modified_at: 2026-12-05T13:04:38Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 5 December 2026 (Pass 1, ~13:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,148 articles, 123 premium. Sketchnotes: 23.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; on branch main, up to date with origin/main. README counts verified (2,148 articles, 123 premium, 23 sketchnotes). Latest stable: **rust-v0.174.0** (released 2026-12-04T02:05 UTC). Latest alpha: **rust-v0.176.0-alpha.16** (2026-12-05T06:07 UTC). 16 alphas in the 0.176.0 cycle.
+- ✅ **New articles since Dec 3 Pass 7 (3 written):**
+  - `2026-12-04-codex-cli-v0174-stable-cloud-chat-agent-command-centre-reasoning-config.md` — v0.174.0 stable release deep-dive
+  - `2026-12-04-codex-status-modal-overview-configuration-session-tabs-confirmed-permissions.md` — `/status` modal overview (corrected on Dec 5)
+  - `2026-12-05-codex-reasoning-summary-picker-none-omits-parameter-auto-default-openai-only.md` — reasoning summary picker mechanics
+- ✅ **Changelog watch updated** — Dec 4 and Dec 5 passes through alpha.16; goals namespace and skill catalog trimming (#65812) logged.
+- ✅ **Book update plans written** — Dec 4 and Dec 5 plans in `notes/book-update-plan.md`.
+
+**New signals this pass:**
+- 🆕 **Skill catalog trimming** (#65812) — `omit_descriptions` flag hides skill descriptions from model-facing catalogs by default; reduces token overhead in skill-heavy setups. Article angle: "Codex 0.176: Leaner Skill Catalogs and What It Means for Agent Context Budgets."
+- 🆕 **Goals namespace** — new `goals` config namespace seen in Dec 5 KB sweep; details TBC when release notes ship.
+- 🆕 **`UserPromptSubmit` hook messages** (#65814) — allow-path now surfaces hook messages to user; useful for pre-flight checks and guardrails.
+- 🆕 **Managed gateway enrollment** (#65810) — approved inference providers now eligible for managed gateway routing.
+
+**Updated high-priority open items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — **overdue**: Guardian evidence size budgets + conversation-scoped approvals fully shipped; all evidence in hand
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — **overdue**: 30+ TUI PRs accumulated across the 0.175/0.176 alpha cycles
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — Codex Gets Pets: "What the Feature Flags Tell Us" — dual-flag rollout curiosity piece
+- 🟡 **NEW** — Skill Catalog Trimming / Context Efficiency — #65812 is a user-facing performance improvement worth a short article
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation — `--config` deprecated in favour of `requirements.toml`
+- 🟡 **#216** — Multi-Agent V3 Architecture Deep Dive — async routing + parent-aware thread IDs + preserved client turn IDs provide new depth
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+- 🟡 **#211** — The Billing Trust Reset — hold pending December quota merger
+
+**Carry-forward book update plan items (from Dec 5 plan):**
+- ch11 reasoning summary section — verify `None` omission semantics and add `auto` default note
+- ch07 reasoning summaries — add one-sentence cross-reference to ch11
+- ch16 subagents — add caution note on unattended subagent allowance drain (#65766)
+- ch21 security — update safety-check false-positive count to 33+ and refresh date
+- ch10/ch15 — `/status` tabs: check field names against corrected article
+
 ---
 
 ## Article Triage — 3 December 2026 (Pass 7, ~08:00 UTC)
