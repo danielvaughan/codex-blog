@@ -1,10 +1,32 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-06T10:26:24Z
+last_modified_at: 2026-12-06T13:04:31Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 6 December 2026 (Pass 2, ~08:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,121 articles, 123 premium. Sketchnotes: 962 article sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; latest stable: **rust-v0.174.0** (2026-12-04T02:05 UTC). Latest pre-release: **rust-v0.176.0-alpha.25** (2026-12-06T07:32 UTC). 25 alphas in the 0.176.0 cycle; stable cut likely Dec 7–8.
+- ✅ **Changelog watch updated** — alpha.25 added to `notes/changelog-watch.md`. No new PRs since #65982 (05:46 UTC).
+- ✅ **No new stable release** — no article trigger; watch for v0.176.0 stable tomorrow.
+
+**Carried-forward open items (unchanged from Pass 1):**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — overdue; Dec 5 agent-safety forum posts (+3) add fresh examples
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — overdue; 25 alphas accumulated; alpha.25 today
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #65897 (concurrency cap) + #65972 (concurrency in role instructions) add depth
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — Subagent Cost Control / "How to Cap Subagent Concurrency" — timely with #65897 and cost-runaway cluster
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+
+**Next hourly trigger:** v0.176.0 stable cut expected Dec 7–8; write stable release article on detection.
+
 ---
 
 ## Article Triage — 6 December 2026 (Pass 1, ~hourly routine)
