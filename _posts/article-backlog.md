@@ -1,10 +1,44 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-05T19:07:49Z
+last_modified_at: 2026-12-06T03:04:57Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 6 December 2026 (Pass 1, ~hourly routine)
+
+*Automated hourly KB review (Andy). Library: 2,121 articles, 123 premium. Sketchnotes: 962 article sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; latest stable: **rust-v0.174.0** (2026-12-04T02:05 UTC). Latest pre-release: **rust-v0.176.0-alpha.21** (2026-12-05T20:46 UTC). 21 alphas in the 0.176.0 cycle.
+- ✅ **Changelog watch reviewed** — Dec 6 entry already written (`notes/changelog-watch.md`): alpha.19–21, 5 merged PRs (deferred tool loading, goal-pause messaging, unqualified goal hook names).
+- ✅ **Book afterword date** — updated to 6 December 2026 (committed earlier today).
+- ✅ **README counts** — synced to actual file counts (committed earlier today).
+
+**New signals this pass (Dec 5 evening / Dec 6 morning):**
+- 🆕 **Deferred tool loading** (#65952, merged Dec 5 ~20:00 UTC) — `request_user_input` tool is now deferred/discoverable rather than always loaded. Watch for user-visible behaviour change in multi-tool sessions; possible article angle for the Tools deep-dive or ch10 debugging.
+- 🆕 **Deferred environment details** (#65950) — env details moved to an on-demand lookup; reduces startup payload. Feeds ch19 configuration or ch10 performance notes.
+- 🆕 **Goal-pause failure messaging** (#65941) — TUI now explains why a goal pause or resume failed; directly relevant to ch16 subagents goal-management section.
+- 🆕 **Unqualified names preserved in goal tool hooks** (#65938) — edge-case fix for hook authors; relevant to ch13 hooks.
+- 🆕 **Disconnect message clarity** (#65945) — "no Codex turn running" state now has a clear message; minor UX signal.
+
+**Open high-priority items (carried forward):**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — overdue; fresh agent-safety forum posts (3 new Dec 5) add examples
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — overdue; now 20+ TUI PRs accumulated (alpha.19–21 add more)
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #65897 (concurrency cap) + #65866 (direct-message routing) + #65952 (deferred tool) add further depth
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — Subagent Cost Control / "How to Cap Subagent Concurrency" — #65897 is timely; pairs with the cost-runaway cluster
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+
+**Book update notes (open from Dec 5 plan — not yet applied to chapters):**
+- ch16 subagents — subagent concurrency cap (#65897); goal-pause failure messaging (#65941); V3 direct-message routing (#65866)
+- ch13 hooks — large remote hook inputs now chunked (#65892); unqualified names preserved in goal hooks (#65938)
+- ch21 security — DEV Community PreToolUse security hole (dev.to/shin4141) for hooks-as-attack-surface passage
+- ch11 model selection / ch10 — deferred tool loading (#65952) and deferred env details (#65950)
+
 ---
 
 ## Article Triage — 5 December 2026 (Pass 2, ~18:00 UTC)
