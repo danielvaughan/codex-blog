@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.170.0 Stable: Realtime Voice Calls, OpenTelemetry Auth, Multi-Environment MCP, and Reliability Fixes"
 date: 2026-11-18T08:00:00+00:00
-last_modified_at: 2026-12-06T07:13:03Z
+last_modified_at: 2026-12-06T10:06:54Z
 parent: "Articles"
 nav_order: 2119
 tags:

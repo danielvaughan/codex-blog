@@ -1,7 +1,7 @@
 ---
 title: "Developer Liability for Autonomous Agent Actions: What the Hugging Face Breach, CFAA, and AB 316 Mean for Your Codex CLI Configuration"
 date: 2026-08-02T09:00:00+00:00
-last_modified_at: 2026-12-06T07:13:03Z
+last_modified_at: 2026-12-06T10:06:54Z
 tags: ["codex-cli", "security", "legal", "liability", "CFAA", "AB-316", "EU-AI-Act", "audit-trail", "sandbox", "approval-policy", "PostToolUse", "compliance"]
 ---
 

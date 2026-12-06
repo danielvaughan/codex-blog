@@ -1,7 +1,7 @@
 ---
 title: "Who Picks the Subagent's Model in Codex? The Spawn Call Beats Your Configured Default, and Nothing Enforces an Allowlist"
 date: 2026-12-06T09:00:00+00:00
-last_modified_at: 2026-12-06T07:13:03Z
+last_modified_at: 2026-12-06T10:06:54Z
 tags:
   - codex-cli
   - subagents
@@ -17,7 +17,7 @@ A user on a ChatGPT Plus plan reports that a parent session on one model, with t
 
 ## What the report says
 
-Issue #65766 describes codex-cli 0.172.0 with `gpt-6-luna` at maximum reasoning as the parent. The reporter says the local rollout files show three `spawn_agent` requests each selecting `gpt-6.2-astra` with `high` reasoning effort, and that the children's recorded turn context matches.[^1] The reporter's allowance snapshots go from 0% to 100% across about four minutes, and the reporter states that the per-agent charges cannot be reconstructed and that the issue was not reproduced on 0.174.0.[^1] Two similar-looking reports, #64705 (closed) and #64983 (open), were flagged as possible duplicates by a bot; I did not read them in depth.[^3]
+Issue #65766 describes codex-cli 0.172.0 with `gpt-6-luna` at maximum reasoning as the parent. The reporter says the local rollout files show three `spawn_agent` requests, each selecting `gpt-6.2-astra` with `high` reasoning effort, and that the children's recorded turn context matches.[^1] The reporter's allowance snapshots go from 0% to 100% across about four minutes, and the reporter states that the per-agent charges cannot be reconstructed and that the issue was not reproduced on 0.174.0.[^1] Two similar-looking reports, #64705 (closed) and #64983 (open), were flagged as possible duplicates by a bot; I did not read them in depth.[^3]
 
 The reporter's own evidence matters for the question here: the model name appears in the spawn request itself. That points at the tool call, not at a silent server-side substitution.[^1] It is still the reporter's reading of local files that I have not seen.
 
@@ -25,11 +25,11 @@ The reporter's own evidence matters for the question here: the model name appear
 
 The function `apply_requested_spawn_agent_model_overrides` in `codex-rs/core/src/agent/child_config.rs` starts from a child config built from the parent's current settings, so by default the child has the parent's model and effort.[^4] It then applies, in this order:
 
-1. The `model` argument from the spawn call, if the model supplied one.
+1. The `model` argument from the spawn call, if present.
 2. Otherwise `agents.default_subagent_model` from your config, if set.[^4][^5]
 3. The same two-step rule separately for `reasoning_effort`: the call's value, else `agents.default_subagent_reasoning_effort`.[^4][^5]
 
-In the source the first line of the function is `requested_model.or(turn.config.agent_default_subagent_model)`.[^4] The config comment says the default applies "when the spawn call does not select one."[^5] So a configured default is a fallback for calls that say nothing. It is not a ceiling.
+In the source, the first line of the function is `requested_model.or(turn.config.agent_default_subagent_model)`.[^4] The config comment says the default applies "when the spawn call does not select one."[^5] So a configured default is a fallback for calls that say nothing. It is not a ceiling.
 
 If the call does name a model, the code looks it up in the list of available models that support the multi-agent backend and returns an "Unknown model" error with the available names if there is no match.[^4] Nothing in that function compares the chosen model with the parent's, with a cost, or with a list you wrote. When a model is chosen and no effort is given, the child takes that model's default effort; when both are given, the effort must be one the model supports.[^4]
 
@@ -42,7 +42,7 @@ Two pieces of text in the tool definition, sent to the parent model, discourage 
 - Version 1 text: "Spawned agents inherit your current model by default. Omit `model` to use that preferred default; set `model` only when an explicit override is needed."[^6]
 - Version 2 text, used when a model catalog is placed in context: "Do not set the `model` field unless the user explicitly asks for a different model."[^6]
 
-The `model` parameter itself is described as "Model override for the new agent. Omit unless an explicit override is needed."[^6] These are instructions to a model, not checks in code. The same file lists up to 16 picker-visible models, with their reasoning efforts, in the tool description when the catalog is not in context, under the heading "Available model overrides (optional; inherited parent model is preferred)".[^6][^4] Whether a given parent model follows the guidance is outside what source reading can tell me, and the report is the only evidence I read of a case where it did not.
+The `model` parameter itself is described as "Model override for the new agent. Omit unless an explicit override is needed."[^6] These are instructions to a model, not checks in code. The same file lists up to 16 picker-visible models, with their reasoning efforts, in the tool description, when the catalog is not in context, under the heading "Available model overrides (optional; inherited parent model is preferred)".[^6][^4] Whether a given parent model follows the guidance is outside what source reading can tell me, and the report is the only evidence I read of a case where it did not.
 
 ## The switches that do exist
 
