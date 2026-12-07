@@ -1,7 +1,7 @@
 ---
 title: "SWE-Review and the Closed-Loop Imperative: Why Generate-Review-Revise Outperforms One-Shot PR Generation — and How Codex CLI's Guardian Auto-Review Already Closes the Gap"
 date: 2026-07-14T09:00:00+00:00
-last_modified_at: 2026-12-06T13:04:31Z
+last_modified_at: 2026-12-07T07:10:23Z
 tags: ["codex-cli", "code-review", "SWE-Review", "auto-review", "guardian", "generate-review-revise", "agentic-code-review", "SWE-bench", "closed-loop"]
 ---
 

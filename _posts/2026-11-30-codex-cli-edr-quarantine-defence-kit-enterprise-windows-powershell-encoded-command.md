@@ -1,7 +1,7 @@
 ---
 title: "The EDR Quarantine Defence Kit: How to Keep Codex CLI Running in Enterprise Windows Environments"
 date: 2026-11-30T09:00:00+00:00
-last_modified_at: 2026-12-06T13:04:31Z
+last_modified_at: 2026-12-07T07:10:23Z
 parent: "Articles"
 nav_order: 2141
 tags:

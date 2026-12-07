@@ -1,7 +1,7 @@
 ---
 title: "HANDBOOK.md and the Instruction-Following Gap: What 824 Rubric Criteria Reveal About Whether Agents Actually Obey Your Policy Documents — and What It Means for AGENTS.md"
 date: 2026-08-21T09:00:00+00:00
-last_modified_at: 2026-12-06T13:04:31Z
+last_modified_at: 2026-12-07T07:10:23Z
 tags: ["codex-cli", "AGENTS.md", "instruction-following", "benchmark", "HANDBOOK.md", "long-context", "policy-compliance", "MCP", "agent-governance"]
 ---
 

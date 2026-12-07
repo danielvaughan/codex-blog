@@ -6,7 +6,7 @@ timestamp: 2026-04-21T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-21-codex-cli-docker-mcp-toolkit-containerised-tool-servers"
 tags: ["mcp", "docker", "security", "configuration", "codex-cli", "tooling", "enterprise"]
 date: 2026-04-21T09:00:00+00:00
-last_modified_at: 2026-12-06T13:04:31Z
+last_modified_at: 2026-12-07T07:10:23Z
 ---
 # Codex CLI and Docker MCP Toolkit: Secure Containerised Tool Servers at Scale
 

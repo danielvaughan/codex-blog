@@ -6,7 +6,7 @@ timestamp: 2026-05-04T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-04-codex-cli-smart-approvals-adaptive-command-policies-prefix-rules"
 tags: ["smart-approvals", "approval-policy", "prefix-rules", "execpolicy", "starlark", "guardian", "auto-review", "security", "configuration", "enterprise"]
 date: 2026-05-04T09:00:00+00:00
-last_modified_at: 2026-12-06T13:04:31Z
+last_modified_at: 2026-12-07T07:10:23Z
 ---
 # Codex CLI Smart Approvals: How Adaptive Command Policies and Prefix Rules Eliminate Approval Fatigue
 

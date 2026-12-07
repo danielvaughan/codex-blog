@@ -6,7 +6,7 @@ timestamp: 2026-04-25T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-25-codex-native-sdk-rust-napi-bindings-embed-agents-node-applications"
 tags: ["codex-cli", "native-sdk", "napi-rs", "rust", "typescript", "node.js", "agent-orchestration", "custom-tools"]
 date: 2026-04-25T09:00:00+00:00
-last_modified_at: 2026-12-06T13:04:31Z
+last_modified_at: 2026-12-07T07:10:23Z
 ---
 # The Codex Native SDK: Embedding Rust-Powered Coding Agents Directly in Node.js Applications
 
