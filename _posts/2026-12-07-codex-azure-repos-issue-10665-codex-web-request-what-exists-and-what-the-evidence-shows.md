@@ -1,7 +1,7 @@
 ---
 title: "Azure Repos in Codex: What Issue #10665 Asks For, What 38 Comments Show, and Where the Gap Actually Sits"
 date: 2026-12-07T09:00:00+00:00
-last_modified_at: 2026-12-07T07:15:57Z
+last_modified_at: 2026-12-07T10:07:15Z
 tags:
   - codex-cli
   - codex-web
@@ -14,7 +14,7 @@ tags:
 copy_edited: true
 ---
 
-The most-reacted Azure request in the Codex tracker is not about the CLI. Issue #10665, "Native Azure DevOps (Azure Repos) Integration for Codex", names its variant as "Web", carries the labels `enhancement`, `codex-web` and `azure`, and has 94 thumbs-up reactions and 38 comments as of 7 December 2026.[^1] That matters for anyone planning around it: the integration being asked for is a hosted-product feature, and the open-source repository can tell you only what is absent from it. This article sets out what the issue requests, what its comments add, and what I could and could not establish. I did not run Codex, and I did not read OpenAI's documentation.[^2]
+The Azure request with the most reactions in the Codex tracker is not about the CLI. Issue #10665, "Native Azure DevOps (Azure Repos) Integration for Codex", names its variant as "Web", carries the labels `enhancement`, `codex-web` and `azure`, and has 94 "+1" reactions and 38 comments as of 7 December 2026.[^1] That matters for anyone planning around it: the integration being asked for is a hosted-product feature, and the open-source repository can tell you only what is absent from it. This article sets out what the issue requests, what its comments add, and what I could and could not establish. I did not run Codex, and I did not read OpenAI's documentation.[^2]
 
 ## What the issue asks for
 
@@ -58,7 +58,7 @@ There is a wrinkle that makes the `azure` label misleading as a measure of this 
 
 ## It is not only Azure
 
-The same gap exists for other hosts, and the tracker shows it. Issue #61457, opened on 14 November 2026, asks for first-class self-hosted GitLab integration and "a clear roadmap". It carries the `codex-web` label, shows no reactions and no comments as of 7 December, and itself says the request does not imply that cloning a GitLab repository locally is unavailable.[^6] The author lists related issues on configurable Git providers and on self-hosted GitLab merge-request links.[^6] A search for GitLab in issue titles and bodies returned 57 results, of which I read only the first few titles; at least some concern webhooks and cloud environment setup rather than repository connection.[^7] I did not establish how many are duplicates of each other.
+The same gap exists for other hosts, and the tracker shows it. Issue #61457, opened on 14 November 2026, asks for first-class self-hosted GitLab integration and "a clear roadmap". It carries the `codex-web` label, shows no reactions and no comments as of 7 December, and the issue itself says the request does not imply that cloning a GitLab repository locally is unavailable.[^6] The author lists related issues on configurable Git providers and on self-hosted GitLab merge-request links.[^6] A search for GitLab in issue titles and bodies returned 57 results, of which I read only the first few titles; at least some concern webhooks and cloud environment setup rather than repository connection.[^7] I did not establish how many are duplicates of each other.
 
 The pattern from what I read: the hosted Codex product connects to GitHub natively, and requests for other code hosts sit open under `codex-web`. The comparison between 94 reactions on #10665 and 0 on #61457 says Azure Repos has more visible demand in this tracker. It does not say how that compares with demand outside GitHub.
 
