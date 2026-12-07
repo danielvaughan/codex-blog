@@ -1,10 +1,40 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-07T19:07:25Z
+last_modified_at: 2026-12-07T23:05:37Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 7 December 2026 (~21:30 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,150 articles, 123 premium. Sketchnotes: 23 sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; latest stable: **rust-v0.174.0** (2026-12-04T02:05 UTC). Latest pre-release: **rust-v0.176.0-alpha.37** (2026-12-07T22:36 UTC). **37 total alphas** in the 0.176.0 cycle — 9 beyond the v0.175.0 record. No stable cut tonight; Dec 8 is the primary window.
+- ✅ **Changelog watch updated** — 6 new PRs (#66247–#66257) added to `notes/changelog-watch.md`; hourly sweep entry written for ~21:30 UTC.
+
+**New signals this pass (Dec 7, 21:37–22:45 UTC):**
+- 🆕 **#66247 — Platform trust roots loaded once per managed proxy launch** (merged 21:37 UTC) — per-request trust loading eliminated; proxy security hardening.
+- 🆕 **#66248 — Guardian shadow worker failure reasons in metrics** (merged 21:38 UTC) — Guardian observability improves; policy failure causes now structured in metrics.
+- 🆕 **#66249 — Access program selections tracked on prediction source turns** (merged 21:39 UTC) — telemetry improvement; model access traceability.
+- 🆕 **#66252 — Localized voice previews in account voice settings** (merged 21:56 UTC) — voice/multimodal feature; relevant to ch10.
+- 🆕 **#66256 — Skip host skill discovery during startup prewarm** (merged 22:44 UTC) — cold-start latency improvement; extends deferred tool loading pattern.
+- 🆕 **#66257 — Parent agents can limit child execution environments** (merged 22:45 UTC) — ⭐ **architecturally significant**: orchestrators can now constrain child agent sandboxing (filesystem, tool access). Key signal for #202, #216, and ch15/ch17.
+
+**Open high-priority items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — overdue; #66134 (permissions namespace) + #66257 (parent execution limits) now give this a strong architectural spine; write this week
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — extremely well-evidenced (20+ TUI PRs); **write on stable cut** (Dec 8)
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #66091 (unified task view) + #66223 (subagent spawn events) + #66257 (parent execution limits) all add depth
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — Composable Sandboxing in Codex Multi-Agent Hierarchies — #66257 is standalone-article-worthy; could also feed #202/#216
+- 🟡 **NEW** — `codex exec` JSON hardening deep-dive — #66216 + #66219 + #66223 form a coherent exec reliability sprint
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+
+**Next hourly trigger:** v0.176.0 stable cut expected Dec 8 morning (US Pacific); write stable release article + #214 TUI Sprint on detection.
+
 ---
 
 ## Article Triage — 7 December 2026 (~18:30 UTC)
