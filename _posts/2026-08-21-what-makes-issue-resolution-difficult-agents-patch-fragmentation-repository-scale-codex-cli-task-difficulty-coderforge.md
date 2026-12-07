@@ -1,7 +1,7 @@
 ---
 title: "What Makes Issue Resolution Difficult for Agents? Patch Fragmentation, Repository Scale, and What It Means for Your Codex CLI Workflow"
 date: 2026-08-21T09:00:00+00:00
-last_modified_at: 2026-12-07T10:29:10Z
+last_modified_at: 2026-12-07T19:07:25Z
 tags: ["codex-cli", "task-difficulty", "patch-fragmentation", "repository-scale", "CoderForge-Preview", "issue-resolution", "benchmark", "SHAP", "difficulty-prediction", "ESEM-2026"]
 ---
 

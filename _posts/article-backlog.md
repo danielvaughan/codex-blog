@@ -1,10 +1,40 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-07T10:29:10Z
+last_modified_at: 2026-12-07T19:07:25Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 7 December 2026 (~18:30 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,121 articles, 123 premium. Sketchnotes: 962 article sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; latest stable: **rust-v0.174.0** (2026-12-04T02:05 UTC). Latest pre-release: **rust-v0.176.0-alpha.35** (2026-12-07T14:10 UTC). **35 total alphas** in the 0.176.0 cycle — 7 beyond the v0.175.0 record. No new stable since ~14:10 UTC (4+ hr gap, longest in cycle).
+- ✅ **Changelog watch updated** — 5 new PRs (#66210, #66215, #66216, #66219, #66223) added to `notes/changelog-watch.md`; hourly sweep entry written for ~18:30 UTC.
+- ✅ **No new stable release** — alpha.35 holds; Dec 8 now the most likely stable window if nothing ships tonight.
+
+**New signals this pass (Dec 7, 17:11–18:27 UTC):**
+- 🆕 **#66210 — TUI scrollback replay fix** (merged 17:11 UTC) — streamed Markdown tables no longer rebuild scrollback unnecessarily. TUI polish.
+- 🆕 **#66215 — Rollout compression retry** (merged 17:41 UTC) — stale run markers can no longer block compression retries for 6 hours. Relevant to ch22.
+- 🆕 **#66216 — Fix duplicate IDs in exec web search events** (merged 17:56 UTC) — `codex exec --json` JSONL now correctly separates exec item ID (`id`) from search call ID (`call_id`). Relevant to ch12 and exec tooling.
+- 🆕 **#66219 — Handle Unix output backpressure in `codex exec`** (merged 18:10 UTC) — prevents silent failure on full output pipes and Ctrl+C stalls. Relevant to ch12, remote execution.
+- 🆕 **#66223 — Emit subagent spawn events in `codex exec --json`** (merged 18:27 UTC) — subagent spawns now visible in exec JSONL even when cancelled before completion. Relevant to ch15, ch22, exec tooling.
+
+**Open high-priority items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — overdue; #66134 (permissions namespace) adds a fresh architectural hook
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — extremely well-evidenced (20+ TUI PRs + exec hardening); **write now or on stable cut**
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #66091 (unified task view) + #66223 (subagent spawn events) both add depth
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — `codex exec` JSON hardening deep-dive — #66216 + #66219 + #66223 form a coherent exec reliability sprint; KB note or ch12 update
+- 🟡 **NEW** — Subagent Cost Control / "How to Cap Subagent Concurrency" — still timely with #65897 and ongoing capacity cluster
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+
+**Next hourly trigger:** v0.176.0 stable cut expected tonight (US evening PT) or Dec 8 morning; write stable release article on detection. #214 TUI Sprint ready to write immediately.
+
 ---
 
 ## Article Triage — 7 December 2026 (~08:00 UTC)

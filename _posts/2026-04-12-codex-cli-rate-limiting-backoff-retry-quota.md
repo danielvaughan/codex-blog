@@ -6,7 +6,7 @@ timestamp: 2026-04-12T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-12-codex-cli-rate-limiting-backoff-retry-quota"
 tags: ["rate-limiting", "retry", "backoff", "quota", "operations", "troubleshooting"]
 date: 2026-04-12T09:00:00+00:00
-last_modified_at: 2026-12-07T10:29:10Z
+last_modified_at: 2026-12-07T19:07:25Z
 ---
 # Codex CLI Rate Limiting Behaviour: Backoff, Retry, and Quota Exhaustion Patterns
 
