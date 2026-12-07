@@ -2,7 +2,7 @@
 title: "Agentic Primitives Compared: Codex CLI vs Claude Code vs Gemini CLI"
 description: "All three tools — OpenAI Codex CLI, Anthropic Claude Code, and Google Gemini CLI — converge on the same set of agentic primitives. They read instructions."
 date: 2026-03-26T09:00:00+00:00
-last_modified_at: 2026-12-07T07:10:23Z
+last_modified_at: 2026-12-07T07:15:57Z
 tags:
   - competitive-landscape
   - claude-code

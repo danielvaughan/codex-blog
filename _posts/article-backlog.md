@@ -1,10 +1,40 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-07T07:10:23Z
+last_modified_at: 2026-12-07T07:15:57Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 7 December 2026 (~08:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,121 articles, 123 premium. Sketchnotes: 962 article sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; latest stable: **rust-v0.174.0** (2026-12-04T02:05 UTC). Latest pre-release: **rust-v0.176.0-alpha.31** (2026-12-07T07:06 UTC). **31 total alphas** in the 0.176.0 cycle — has already exceeded the v0.175.0 cycle count (alpha.28). Stable cut now imminent: Dec 7–8.
+- ✅ **Changelog watch updated** — alpha.30 and alpha.31 added to `notes/changelog-watch.md`; 10 merged PRs from Dec 7 documented with article signals.
+- ✅ **No new stable release** — no article trigger yet; monitoring for v0.176.0 stable drop.
+
+**New signals this pass (Dec 7, up to ~07:30 UTC):**
+- 🆕 **#66134 — Permissions tool namespace** (merged 07:07 UTC) — permission requests now routed via a dedicated `permissions` tool. Architecturally significant; relevant to agent-safety, ch11, ch17.
+- 🆕 **#66127 — Editable settings diff before apply** (merged 05:49 UTC) — TUI shows editable diff of proposed settings changes. Strong UX addition for the TUI sprint article.
+- 🆕 **#66122 — Multi-image paste in TUI** (merged 04:56 UTC) — paste multiple image files at once. Adds to TUI sprint article and multimodal chapter.
+- 🆕 **#66115 — Cloud TUI reconnect recovery** (merged 04:12 UTC) — replies and queued input survive reconnect. Relevant to Cloud/remote sessions (ch22).
+- 🆕 **#66091 — Local + Cloud tasks in TUI experimental menu** (merged 01:34 UTC) — unified task view. Feeds #216 Multi-Agent V3 article.
+- 🆕 **#66111 — Tab completion for shutdown commands** (merged 03:57 UTC) — TUI polish.
+
+**Open high-priority items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — overdue; #66134 (permissions namespace) now adds a fresh architectural hook
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — now very well-evidenced (10+ TUI PRs today alone); **write today**
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #66091 (unified task view) adds another data point
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — Subagent Cost Control / "How to Cap Subagent Concurrency" — still timely with #65897
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+
+**Next hourly trigger:** v0.176.0 stable cut expected imminently (Dec 7–8); write stable release article on detection. #214 TUI Sprint ready to write now.
+
 ---
 
 ## Article Triage — 6 December 2026 (Pass 2, ~08:00 UTC)

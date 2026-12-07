@@ -1,7 +1,7 @@
 ---
 title: "LoopsBench and Loop Engineering: What Long-Horizon Benchmarks Reveal About Your Codex CLI Goal Mode Workflows"
 date: 2026-08-19T09:00:00+00:00
-last_modified_at: 2026-12-07T07:10:23Z
+last_modified_at: 2026-12-07T07:15:57Z
 tags: ["codex-cli", "loop-engineering", "loopsbench", "long-horizon", "goal-mode", "benchmarks", "regression", "context-renewal", "dag", "harness-engineering"]
 ---
 
