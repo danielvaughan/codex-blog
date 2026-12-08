@@ -2,7 +2,7 @@
 title: "Codex CLI Plugin Marketplace: Remote Installation, Workspace Sharing, and Bundled Hooks"
 description: "Codex CLI v0.129 shipped comprehensive plugin management, turning the /plugins command into a full marketplace browser. This article covers how plugin."
 date: 2026-05-08T00:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 category: plugins
 tags: [codex-cli, plugins, marketplace, hooks, mcp, skills, enterprise]
 source:

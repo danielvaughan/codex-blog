@@ -2,7 +2,7 @@
 title: "Codex CLI Network Security: requirements.toml Enforcement, Landlock, and Air-Gapped Deployments"
 description: "Enterprise teams deploying Codex CLI face two distinct network security challenges. The first is operator enforcement: ensuring that individual developers."
 date: 2026-03-31T08:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 tags:
   - security
   - network-security

@@ -6,7 +6,7 @@ timestamp: 2026-04-17T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-17-cross-tool-agent-memory-mempalace-portability"
 tags: ["memory", "portability", "mempalace", "mcp", "cross-tool", "governance", "enterprise", "knowledge-management"]
 date: 2026-04-17T09:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 ---
 # Cross-Tool Agent Memory: MemPalace, Built-In Memory, and the Portability Problem
 

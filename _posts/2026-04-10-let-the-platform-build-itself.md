@@ -2,7 +2,7 @@
 title: "Let the Platform Build Itself: AI-Constructed Developer Platforms and Codex CLI"
 description: "Platform engineering has spent the last three years answering a single question: how do you give developers self-service access to infrastructure without."
 date: 2026-04-10T07:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 tags:
   - platform-engineering
   - self-assembly

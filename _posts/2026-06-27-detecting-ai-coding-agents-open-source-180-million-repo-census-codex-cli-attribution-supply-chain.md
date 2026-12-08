@@ -5,7 +5,7 @@ timestamp: 2026-06-27T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-27-detecting-ai-coding-agents-open-source-180-million-repo-census-codex-cli-attribution-supply-chain"
 tags: ["codex-cli", "open-source", "attribution", "supply-chain", "agents-md", "research", "census", "git", "governance", "transparency"]
 date: 2026-06-27T09:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 ---
 # The Invisible Agent Problem: What a 180-Million-Repository Census Reveals About Codex CLI's Footprint in Open Source
 

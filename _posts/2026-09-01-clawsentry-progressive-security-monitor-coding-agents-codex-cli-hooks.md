@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1086
 title: "ClawSentry: A Progressive Multi-Tier Security Monitor for Coding Agents — and What It Means for Your Codex CLI Hooks"
 date: 2026-09-01T16:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 tags: ["codex-cli", "security", "hooks", "agent-plugins", "prompt-injection", "PreToolUse", "PostToolUse", "research"]
 ---
 

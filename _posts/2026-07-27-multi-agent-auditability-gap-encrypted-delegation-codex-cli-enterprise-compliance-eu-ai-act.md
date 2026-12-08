@@ -1,7 +1,7 @@
 ---
 title: "The Multi-Agent Auditability Gap: Why Encrypted Delegation Blinds Your Debugging — and What It Means for Enterprise Compliance"
 date: 2026-07-27T09:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 tags: ["codex-cli", "multi-agent", "auditability", "encrypted-delegation", "enterprise", "compliance", "EU-AI-Act", "debugging", "transparency"]
 ---
 

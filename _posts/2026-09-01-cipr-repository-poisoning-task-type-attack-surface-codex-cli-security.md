@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1085
 title: "The Silent Attack Surface: How CIPR Reveals That Task Type — Not Just Payload — Determines Repository Poisoning Risk in Codex CLI"
 date: 2026-09-01T11:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 tags: ["codex-cli", "security", "repository-poisoning", "sandbox", "approval_policy", "PreToolUse", "AGENTS.md", "prompt-injection"]
 ---
 

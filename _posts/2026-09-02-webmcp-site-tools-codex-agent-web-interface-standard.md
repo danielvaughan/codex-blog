@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1105
 title: "WebMCP Site Tools: How Codex Now Calls Your Web App Like an API"
 date: 2026-09-02T08:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 tags: ["codex-cli", "webmcp", "site-tools", "mcp", "browser", "web-standard", "agent-integration"]
 ---
 

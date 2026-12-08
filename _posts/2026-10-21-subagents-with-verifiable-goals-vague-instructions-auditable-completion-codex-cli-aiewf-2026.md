@@ -1,7 +1,7 @@
 ---
 title: "Subagents with Verifiable Goals: Moving from Vague Instructions to Auditable Completion"
 date: 2026-10-21T15:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 parent: "Articles"
 nav_order: 1199
 tags:

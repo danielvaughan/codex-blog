@@ -1,7 +1,7 @@
 ---
 title: "The `codex agents` Dashboard: Managing Parallel Sessions Without the Terminal-Tab Overhead"
 date: 2026-08-31T13:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 tags: ["codex-cli", "multi-agent", "v0.149", "session-management", "codex-queue", "tui", "workflow"]
 ---
 

@@ -2,7 +2,7 @@
 title: "The Agentic Pod in Practice: Running Multiple Agent Roles in Your Team"
 description: "There is a tempting shortcut when you first discover Codex subagents: drop one very large prompt into the orchestrator and hope it handles planning."
 date: 2026-03-28T09:00:00+00:00
-last_modified_at: 2026-12-08T03:14:07Z
+last_modified_at: 2026-12-08T07:13:23Z
 tags:
   - orchestration
   - subagents
