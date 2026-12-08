@@ -1,10 +1,47 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-08T13:05:02Z
+last_modified_at: 2026-12-08T21:05:27Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 8 December 2026 (~18:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,153 articles, 134 premium. Sketchnotes: 23 sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts accurate. No new articles since the 13:00 UTC triage.
+- ✅ **Article-rater Pass 42 complete** — `2026-12-08-codex-agents-md-loading-root-to-cwd-override-file-32-kib-budget-no-keys-parsed.md` rated 4.6 (Depth 5 | Originality 4 | Accuracy 5 | Substack 3). Ninth article in the source-code reading series. Four new article ideas added to backlog.
+- ✅ **Evening KB sweep complete** (17:01 UTC) — changelog updated with community signals, new alpha, and 4 PRs from the afternoon.
+- ✅ **Latest pre-release: rust-v0.176.0-alpha.43** (2026-12-08T16:45 UTC) — 43 total alphas. No stable cut; now **~113 hrs** since rust-v0.174.0.
+
+**New signals since 13:00 UTC triage:**
+- 🆕 **#66383** — Let compatible terminals restore saved Codex chats (12:42 UTC) — session persistence in compatible terminals; relevant to ch19.
+- 🆕 **#66404** — Allow paginated reads before live thread metadata is indexed (14:42 UTC) — reduces latency for large conversation loads; relevant to ch22 (Cloud Codex / conversation management).
+- 🆕 **#66438** — Hosted MCP connector hides discovery HTTP 429 as -32603 Internal error — MCP error transparency bug.
+- 🆕 **#66431** — Windows Codex CLI and Desktop extremely slow; repeated reconnections — Windows regression; joins connectivity friction cluster.
+- 🆕 **#66433** — Ultra reasoning effort intermittently disappears for local gpt-6.2-sol (macOS Desktop) — UI regression for power users.
+
+**Stable watch status:**
+- **113+ hrs** since rust-v0.174.0 — longest gap on record for this repo.
+- 43 alphas in the v0.176.0 cycle — unprecedented.
+- Key features queued: Enterprise consumption plans (#66340), Guardian encrypted MCP (#66308), Guardian v3 concurrent forking (#66285), NAT64 sandbox hardening (#66295), sidebar auto-preview (#66293), OAuth scope discovery (#66294).
+- Stable cut could come any time; Dec 8 US Pacific window (~18:00–24:00 UTC) is still open.
+
+**Open high-priority items (unchanged):**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — overdue; #66134 + #66257 + #66332 all support this; write immediately on stable cut
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — write on stable cut; 20+ TUI PRs ready
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #66091 + #66223 + #66257 + #66285 add depth
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — Enterprise Codex: Consumption Plans, Guardian Compliance, and Dedicated Capacity — #66340 + #66308 + #66285
+- 🟡 **NEW** — Composable Sandboxing in Codex Multi-Agent Hierarchies — #66257 + #66295 + #66286
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+
+**Next trigger:** Stable cut detection (rust-v0.175.0 or v0.176.0); write release article + #202 + #214 immediately on detection.
+
 ---
 
 ## Article Triage — 8 December 2026 (~13:00 UTC)

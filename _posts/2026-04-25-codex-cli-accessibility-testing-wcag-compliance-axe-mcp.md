@@ -6,7 +6,7 @@ timestamp: 2026-04-25T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-25-codex-cli-accessibility-testing-wcag-compliance-axe-mcp"
 tags: ["codex-cli", "accessibility", "WCAG", "axe-core", "MCP", "a11y", "skills", "AGENTS.md", "CI/CD"]
 date: 2026-04-25T09:00:00+00:00
-last_modified_at: 2026-12-08T13:05:02Z
+last_modified_at: 2026-12-08T21:05:27Z
 ---
 # Automated Accessibility Testing with Codex CLI: WCAG Compliance from Code Generation to CI Gate
 
