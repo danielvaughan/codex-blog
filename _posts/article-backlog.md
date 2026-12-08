@@ -1,10 +1,37 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-08T10:25:51Z
+last_modified_at: 2026-12-08T13:05:02Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 8 December 2026 (~13:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,153 articles, 134 premium. Sketchnotes: 23 sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts accurate. Latest stable: **rust-v0.174.0** (2026-12-04T02:05 UTC) — now 107+ hrs with no stable cut. Latest pre-release: **rust-v0.176.0-alpha.41** (2026-12-08T12:09 UTC). **41 total alphas** — unprecedented cycle length.
+- ✅ **Changelog watch updated** — quiet hour; no new PRs or alpha releases since the ~12:40 UTC sweep. Sweep entry written for ~13:00 UTC.
+
+**Stable watch status:**
+- 107 hrs since rust-v0.174.0 with 41 alphas in cycle — longest alpha run on record for Codex CLI
+- Key features queued for stable graduation: Enterprise consumption plans (#66340), Guardian encrypted MCP (#66308), Guardian v3 concurrent forking (#66285), NAT64 sandbox hardening (#66295), sidebar auto-preview (#66293), OAuth scope discovery (#66294)
+- Stable cut expected any time — Dec 8 US Pacific window still open
+
+**Open high-priority items (unchanged):**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — overdue; #66134 (permissions namespace) + #66257 (parent execution limits) + #66332 (autonomous PR issue) all support this; write immediately on stable cut
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — write on stable cut; 20+ TUI PRs ready
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #66091 + #66223 + #66257 + #66285 (Guardian forking) all add depth
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten
+- 🟡 **NEW** — Enterprise Codex: Consumption Plans, Guardian Compliance, and Dedicated Capacity — #66340 + #66308 + #66285 form a coherent enterprise article
+- 🟡 **NEW** — Composable Sandboxing in Codex Multi-Agent Hierarchies — #66257 + #66295 + #66286
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+
+**Next trigger:** Stable cut detection (rust-v0.175.0 or v0.176.0); write release article + #202 + #214 immediately on detection.
+
 ---
 
 ## Article Triage — 7 December 2026 (~21:30 UTC)

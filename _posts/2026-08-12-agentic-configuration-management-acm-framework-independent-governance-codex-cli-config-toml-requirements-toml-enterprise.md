@@ -1,7 +1,7 @@
 ---
 title: "Agentic Configuration Management: What a Framework-Independent Governance Model Means for Your Codex CLI Config Stack"
 date: 2026-08-12T09:00:00+00:00
-last_modified_at: 2026-12-08T10:25:51Z
+last_modified_at: 2026-12-08T13:05:02Z
 tags: ["codex-cli", "configuration-governance", "ACM", "config.toml", "requirements.toml", "enterprise", "managed-configuration", "impact-propagation", "versioning", "compliance"]
 ---
 

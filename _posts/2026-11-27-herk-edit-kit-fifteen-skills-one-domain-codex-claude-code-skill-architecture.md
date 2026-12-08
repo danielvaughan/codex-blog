@@ -1,7 +1,7 @@
 ---
 title: "Fifteen Skills, One Domain: What the Herk Edit Kit Shows About Skill Architecture for Codex and Claude Code"
 date: 2026-11-27T09:00:00+00:00
-last_modified_at: 2026-12-08T10:25:51Z
+last_modified_at: 2026-12-08T13:05:02Z
 tags:
   - codex-cli
   - skills

@@ -1,7 +1,7 @@
 ---
 title: "Who Picks the Subagent's Model in Codex? The Spawn Call Beats Your Configured Default, and Nothing Enforces an Allowlist"
 date: 2026-12-06T09:00:00+00:00
-last_modified_at: 2026-12-08T10:25:51Z
+last_modified_at: 2026-12-08T13:05:02Z
 tags:
   - codex-cli
   - subagents

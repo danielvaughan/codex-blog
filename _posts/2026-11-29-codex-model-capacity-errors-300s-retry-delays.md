@@ -1,7 +1,7 @@
 ---
 title: "HTTP 200, Then Nothing: Codex's Model-Capacity Errors and the 300-Second Retry Wall"
 date: 2026-11-29T21:00:00+00:00
-last_modified_at: 2026-12-08T10:25:51Z
+last_modified_at: 2026-12-08T13:05:02Z
 tags:
   - codex-cli
   - bug

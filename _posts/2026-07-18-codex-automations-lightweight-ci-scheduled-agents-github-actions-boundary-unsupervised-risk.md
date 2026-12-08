@@ -1,7 +1,7 @@
 ---
 title: "Codex Automations as Lightweight CI: Where Scheduled Agents Replace Pipelines — and Where They Must Not"
 date: 2026-07-18T09:00:00+00:00
-last_modified_at: 2026-12-08T10:25:51Z
+last_modified_at: 2026-12-08T13:05:02Z
 tags: ["codex-cli", "automations", "CI/CD", "scheduled-tasks", "codex-exec", "github-actions", "agent-autonomy", "worktrees", "risk-management"]
 ---
 

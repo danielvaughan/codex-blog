@@ -1,7 +1,7 @@
 ---
 title: "Copilot Code Review Goes GA with Agent Skills and MCP: Building a Combined Review Pipeline with Codex CLI"
 date: 2026-07-30T09:00:00+00:00
-last_modified_at: 2026-12-08T10:25:51Z
+last_modified_at: 2026-12-08T13:05:02Z
 tags: ["codex-cli", "github-copilot", "code-review", "agent-skills", "mcp", "SKILL.md", "review-pipeline", "automation"]
 ---
 
