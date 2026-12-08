@@ -1,7 +1,7 @@
 ---
 title: "The Week of Sandbox Escapes: What Pillar Security's Cross-Tool Research Means for Codex CLI Users"
 date: 2026-07-28T09:00:00+00:00
-last_modified_at: 2026-12-07T23:05:37Z
+last_modified_at: 2026-12-08T03:14:07Z
 tags: ["codex-cli", "security", "sandbox", "pillar-security", "docker", "git-hooks", "cursor", "gemini-cli", "CVE", "defence-in-depth"]
 ---
 

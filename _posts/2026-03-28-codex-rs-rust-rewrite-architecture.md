@@ -1,7 +1,7 @@
 ---
 title: "The codex-rs Architecture: How OpenAI Rewrote Codex CLI in Rust"
 date: 2026-03-28T09:00:00+00:00
-last_modified_at: 2026-12-07T23:05:37Z
+last_modified_at: 2026-12-08T03:14:07Z
 description: "When OpenAI open-sourced Codex CLI in April 2025, the codebase was TypeScript on Node.js — a deliberate choice for velocity."
 substack_status: draft
 tags:

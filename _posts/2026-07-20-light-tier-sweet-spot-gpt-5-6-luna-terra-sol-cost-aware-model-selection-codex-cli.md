@@ -1,7 +1,7 @@
 ---
 title: "The Light-Tier Sweet Spot: When Luna at 10x Speed Beats Sol at 10x Cost"
 date: 2026-07-20T09:00:00+00:00
-last_modified_at: 2026-12-07T23:05:37Z
+last_modified_at: 2026-12-08T03:14:07Z
 tags: ["codex-cli", "gpt-5.6", "luna", "terra", "sol", "model-selection", "cost-optimisation", "named-profiles", "token-economics"]
 ---
 
