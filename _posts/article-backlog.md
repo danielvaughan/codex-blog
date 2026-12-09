@@ -1,10 +1,35 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-09T10:26:16Z
+last_modified_at: 2026-12-09T11:05:40Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 9 December 2026 (~08:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,154 articles, 134 premium. Sketchnotes: 23 sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts accurate.
+- ✅ **rust-v0.175.0 stable release article written** — `2026-12-09-codex-v0175-stable-release-exec-cloud-diff-worktree-plugin-hooks-config-deprecation.md`. Covers `codex exec --cloud`, worktree-wide `/diff`, plugin hooks, `tui.max_conversation_width`, Unicode shortcuts, rate limits in `/status`, and both breaking changes (`-c`/`--config` deprecated; `codex cloud`/`codex apply` removed). Known regressions #66554 and #66566 noted.
+- ✅ **Current stable: rust-v0.175.0** (2026-12-09T01:53 UTC) — first stable in 5 days after 45-alpha cycle. Latest pre-release: rust-v0.177.0-alpha.1 (01:18 UTC).
+
+**Open high-priority items:**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten; #66134 + #66257 + #66332 + #66530 (`HostToolPolicy` per-step tool restriction) all add depth
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — now valid post-stable; 20+ TUI PRs from the cycle documented in changelog-watch
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #66091 + #66223 + #66257 + #66285 + account plugin catalog (#66558)
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten; 45-alpha cycle is a strong new data point
+- 🟡 **NEW** — Enterprise Codex: Consumption Plans, Guardian Compliance, and Dedicated Capacity — #66340 + #66308 + #66285
+- 🟡 **NEW** — Composable Sandboxing in Codex Multi-Agent Hierarchies — #66257 + #66295 + #66286
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation — partially addressed by v0.175.0 release article; standalone deep-dive still warranted
+- 🟡 **#210** — The Remote-Work AI Agent Playbook — still unwritten
+
+**Watching for:**
+- Hotfix for `-c` project path regression (#66554) and Cloud file preview regression (#66566)
+- v0.177.0-alpha.2 (alpha cadence usually resumes within hours of stable cut)
+
 ---
 
 ## Article Triage — 8 December 2026 (~18:00 UTC)
