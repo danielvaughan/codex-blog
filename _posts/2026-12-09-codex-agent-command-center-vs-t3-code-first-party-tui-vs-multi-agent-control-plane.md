@@ -1,7 +1,7 @@
 ---
 title: "Agent Command Center vs T3 Code: A Terminal Task List and a Multi-Agent Control Plane Solve Different Problems"
 date: 2026-12-09T09:00:00+00:00
-last_modified_at: 2026-12-09T07:08:05Z
+last_modified_at: 2026-12-09T10:09:09Z
 tags:
   - codex-cli
   - agent-command-center
@@ -11,6 +11,7 @@ tags:
   - tui
   - third-party-tools
   - comparison
+copy_edited: true
 ---
 
 Two tools now answer the question "how do I keep an eye on several coding agents at once?" Codex CLI has a first-party **Agent Command Center** inside the terminal UI. **T3 Code** is an open-source, MIT-licensed control plane that sits above several agents, Codex among them. They are easy to put in the same box. The primary sources show that they are not the same kind of thing, and the choice between them is mostly a choice about scope.
@@ -39,7 +40,7 @@ For the release-by-release story, see the existing write-ups of [v0.167.0](2026-
 
 The [T3 Code README](https://github.com/pingdotgg/t3code) describes it as "the open-source control plane for coding agents" that "runs the coding agents on your machine and gives them one fast interface". Its main claims:
 
-- **Many agents.** It "works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any ACP agent." Each agent must already be installed and signed in on your machine.
+- **Many agents.** It "works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any ACP agent". Each agent must already be installed and signed in on your machine.
 - **Worktrees per thread.** "Each thread can work in its own worktree."
 - **Review and ship.** "Review the diff, then commit, push, and open a pull request with one button."
 - **Remote access.** "Run agents on any machine. Connect over your local network, Tailscale, or T3 Connect." And: "One server, and every client shows the same threads", with iOS and Android apps listed.

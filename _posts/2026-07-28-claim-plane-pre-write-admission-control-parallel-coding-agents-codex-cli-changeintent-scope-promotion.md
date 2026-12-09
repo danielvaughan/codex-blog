@@ -1,7 +1,7 @@
 ---
 title: "Claim Plane and Pre-Write Admission Control: Why Parallel Coding Agents Need Coordination Before the First Keystroke"
 date: 2026-07-28T09:00:00+00:00
-last_modified_at: 2026-12-09T07:08:05Z
+last_modified_at: 2026-12-09T10:09:09Z
 tags: ["codex-cli", "multi-agent", "parallel-agents", "coordination", "claim-plane", "worktrees", "merge-conflicts", "changeintent", "admission-control"]
 ---
 

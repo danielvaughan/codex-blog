@@ -6,7 +6,7 @@ timestamp: 2026-04-21T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-21-codex-cli-amazon-bedrock-provider-multi-cloud-model-access"
 tags: ["codex-cli", "amazon-bedrock", "multi-cloud", "enterprise", "configuration", "providers"]
 date: 2026-04-21T09:00:00+00:00
-last_modified_at: 2026-12-09T07:08:05Z
+last_modified_at: 2026-12-09T10:09:09Z
 ---
 # Amazon Bedrock Provider for Codex CLI: Multi-Cloud Model Access
 

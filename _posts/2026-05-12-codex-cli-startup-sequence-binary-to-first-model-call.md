@@ -6,7 +6,7 @@ timestamp: 2026-05-12T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-12-codex-cli-startup-sequence-binary-to-first-model-call"
 tags: ["codex-cli", "internals", "architecture", "startup", "configuration", "AGENTS.md", "MCP", "sandbox", "skills"]
 date: 2026-05-12T09:00:00+00:00
-last_modified_at: 2026-12-09T07:08:05Z
+last_modified_at: 2026-12-09T10:09:09Z
 ---
 # What Happens When You Type `codex`: The Complete Startup Sequence from Binary to First Model Call
 
