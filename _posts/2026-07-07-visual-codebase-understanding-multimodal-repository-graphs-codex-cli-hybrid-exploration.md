@@ -1,7 +1,7 @@
 ---
 title: "Visual Codebase Understanding: What Multimodal Repository Graphs Reveal About Token-Efficient Exploration — and How to Wire Hybrid Visual Context into Codex CLI"
 date: 2026-07-07T09:00:00+00:00
-last_modified_at: 2026-12-08T21:05:27Z
+last_modified_at: 2026-12-09T07:08:05Z
 tags: ["codex-cli", "multimodal", "codebase-navigation", "visual-context", "token-efficiency", "repository-exploration", "fault-localisation"]
 ---
 

@@ -2,7 +2,7 @@
 title: "Claude Code ↔ Codex CLI: Bidirectional MCP Integration"
 description: "The Model Context Protocol (MCP) was designed as a universal interface between AI agents and external tools."
 date: 2026-03-26T09:00:00+00:00
-last_modified_at: 2026-12-08T21:05:27Z
+last_modified_at: 2026-12-09T07:08:05Z
 tags: ["mcp", "claude-code", "codex", "integration", "orchestration"]
 type: Technical Article
 timestamp: 2026-03-26T09:00:00+00:00

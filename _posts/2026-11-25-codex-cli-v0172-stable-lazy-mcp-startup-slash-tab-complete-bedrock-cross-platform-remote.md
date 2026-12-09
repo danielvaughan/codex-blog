@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.172.0 Stable: Lazy MCP Startup, Slash-Command Tab Completion, Bedrock Runtime, and Cross-Platform Remote Sessions"
 date: 2026-11-25T09:00:00+00:00
-last_modified_at: 2026-12-08T21:05:27Z
+last_modified_at: 2026-12-09T07:08:05Z
 tags:
   - codex-cli
   - v0.172.0

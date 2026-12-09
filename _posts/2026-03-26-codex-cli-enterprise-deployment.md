@@ -2,7 +2,7 @@
 title: "Codex CLI Enterprise Deployment: Managed Policies and Team Configuration"
 description: "Rolling Codex CLI out to a team of ten is a different proposition from running it on your own laptop. At scale you need guardrails that users cannot."
 date: 2026-03-26T09:00:00+00:00
-last_modified_at: 2026-12-08T21:05:27Z
+last_modified_at: 2026-12-09T07:08:05Z
 tags:
   - configuration
   - enterprise

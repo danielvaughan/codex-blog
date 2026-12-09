@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.169.0 Stable: Multi-Tab Side Chat, Task Search in Agent Command Centre, Runtime Auth Overhaul, and Incremental Exec Catalog"
 date: 2026-11-16T08:00:00+00:00
-last_modified_at: 2026-12-08T21:05:27Z
+last_modified_at: 2026-12-09T07:08:05Z
 parent: "Articles"
 nav_order: 2110
 tags:
