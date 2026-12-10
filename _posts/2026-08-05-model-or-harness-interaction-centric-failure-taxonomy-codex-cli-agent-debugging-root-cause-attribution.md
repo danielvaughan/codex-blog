@@ -1,7 +1,7 @@
 ---
 title: "Model or Harness? Using the Interaction-Centric Failure Taxonomy to Debug Your Codex CLI Workflows"
 date: 2026-08-05T09:00:00+00:00
-last_modified_at: 2026-12-09T11:05:40Z
+last_modified_at: 2026-12-10T03:12:21Z
 tags: ["codex-cli", "agent-failures", "debugging", "taxonomy", "harness-engineering", "PostToolUse", "hooks", "root-cause-attribution"]
 ---
 

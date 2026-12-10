@@ -6,7 +6,7 @@ timestamp: 2026-05-06T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-06-codex-cli-configurable-tui-keymaps-custom-keyboard-shortcuts"
 tags: ["codex-cli", "config-toml", "tui", "keymaps", "productivity"]
 date: 2026-05-06T09:00:00+00:00
-last_modified_at: 2026-12-09T11:05:40Z
+last_modified_at: 2026-12-10T03:12:21Z
 ---
 # Configurable TUI Keymaps in Codex CLI: Custom Keyboard Shortcuts for Every Context
 

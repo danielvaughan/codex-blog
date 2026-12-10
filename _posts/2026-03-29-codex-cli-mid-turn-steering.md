@@ -2,7 +2,7 @@
 title: "Mid-Turn Steering in Codex CLI: Redirecting Agents in Flight"
 description: "The default posture for working with agentic tools has always been: write a careful prompt, send it, wait, evaluate the output, and iterate."
 date: 2026-03-29T09:00:00+00:00
-last_modified_at: 2026-12-09T11:05:40Z
+last_modified_at: 2026-12-10T03:12:21Z
 tags:
   - workflow-patterns
   - approval-modes

@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.175.0 Stable: codex exec --cloud, Worktree-Wide /diff, Plugin Hooks, and the End of Legacy Commands"
 date: 2026-12-09T09:00:00+00:00
-last_modified_at: 2026-12-09T11:05:40Z
+last_modified_at: 2026-12-10T03:12:21Z
 tags:
   - codex-cli
   - v0.175.0
@@ -187,7 +187,7 @@ Two regressions were reported within hours of the stable cut:
 
 v0.175.0 closes a 45-alpha sprint — the longest pre-release cycle in the Codex CLI history to date. The sprint ran from 5–8 December 2026 and encompassed infrastructure for `codex exec --cloud` scripting, the TUI thread-view retention system, the UI Tree visual regression test suite (52 new fixtures), and plugin mention preservation for Cloud sessions.
 
-The v0.177.0-alpha.1 pre-release appeared on 9 December at 01:18 UTC, eighteen minutes before v0.175.0 itself was tagged at 01:53 UTC, indicating that the development track had already moved on before the stable tag landed.
+The v0.177.0-alpha.1 pre-release appeared on 9 December at 01:18 UTC, thirty-five minutes before v0.175.0 itself was tagged at 01:53 UTC, indicating that the development track had already moved on before the stable tag landed.
 
 ---
 

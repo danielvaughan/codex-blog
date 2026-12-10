@@ -6,7 +6,7 @@ timestamp: 2026-04-27T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-27-codex-cli-game-development-unity-godot-mcp-agent-driven-workflows"
 tags: ["codex-cli", "game-development", "unity", "godot", "mcp", "agents-md", "bevy", "gdscript", "csharp"]
 date: 2026-04-27T09:00:00+00:00
-last_modified_at: 2026-12-09T11:05:40Z
+last_modified_at: 2026-12-10T03:12:21Z
 ---
 # Codex CLI for Game Development Teams: Unity MCP, Godot MCP, and Agent-Driven Game Workflows
 
