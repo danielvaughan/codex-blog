@@ -1,7 +1,7 @@
 ---
 title: "Long-Horizon-Terminal-Bench: What Dense Reward Grading Reveals About Your Codex CLI Session Strategy"
 date: 2026-08-06T09:00:00+00:00
-last_modified_at: 2026-12-10T05:11:38Z
+last_modified_at: 2026-12-10T07:11:32Z
 tags: ["codex-cli", "benchmarks", "long-horizon", "terminal-bench", "goal-mode", "session-management", "dense-rewards", "token-budgets"]
 ---
 
