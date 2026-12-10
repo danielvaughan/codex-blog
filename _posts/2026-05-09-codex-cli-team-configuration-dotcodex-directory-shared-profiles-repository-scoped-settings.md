@@ -6,7 +6,7 @@ timestamp: 2026-05-09T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-09-codex-cli-team-configuration-dotcodex-directory-shared-profiles-repository-scoped-settings"
 tags: ["codex-cli", "configuration", "team-setup", "dotcodex", "profiles", "agents-md", "hooks", "enterprise", "onboarding"]
 date: 2026-05-09T09:00:00+00:00
-last_modified_at: 2026-12-10T03:12:21Z
+last_modified_at: 2026-12-10T05:11:38Z
 ---
 # Codex CLI Team Configuration: The .codex Directory, Shared Profiles, and Repository-Scoped Settings for Consistent Agent Behaviour
 

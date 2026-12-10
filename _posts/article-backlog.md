@@ -1,10 +1,38 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-10T03:12:21Z
+last_modified_at: 2026-12-10T05:11:38Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 10 December 2026 (~hourly UTC)
+
+*Automated hourly KB review (Andy). Library: 2,153 articles, 123 premium. Sketchnotes: 23 sketchnotes.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts accurate (2,153 articles, 123 premium match README).
+- ✅ **Today's automated tasks confirmed complete** — YouTube Codex CLI sweep, book afterword date updated to 10 Dec, README count synced, v0.175.0 article fact-checked (lead time corrected 35 min).
+- ✅ **Current stable: rust-v0.175.0** (2026-12-09T01:53 UTC). Latest pre-release: rust-v0.177.0-alpha.2 (2026-12-09T11:59 UTC). No new stable or alpha since the Dec 9 evening sweep.
+
+**Open high-priority items (unchanged from Dec 9 triage):**
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten; #66134 + #66257 + #66332 + #66530 (`HostToolPolicy`) all add depth
+- 🟠 **#214** — TUI Sprint / What's Coming in Codex 0.176 — write when v0.176.0 goes stable
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #66091 + #66223 + #66257 + #66285 + account plugin catalog (#66558)
+- 🟠 **#208** — The Release Discipline Manifesto — still unwritten; 45-alpha v0.175.0 cycle is the strongest data point yet
+- 🟡 "The Codex Capacity Crisis: 10 Weeks of Silence" — #66579 confirms server_overloaded errors since October; Rate Limit Thread at 1,062+ posts; multiple forum threads; write before a competitor does
+- 🟡 Enterprise Codex: Consumption Plans, Guardian Compliance, Dedicated Capacity — #66340 + #66308 + #66285
+- 🟡 Composable Sandboxing in Codex Multi-Agent Hierarchies — #66257 + #66295 + #66286
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation deep-dive
+- 🟡 **#210** — The Remote-Work AI Agent Playbook
+
+**Watching for:**
+- Hotfix for `-c` project path regression (#66554) and Cloud file preview regression (#66566) — both still open
+- v0.177.0-alpha.3+ (alpha cadence typically 1–2 per day)
+- Official OpenAI response to capacity crisis (now 10+ weeks, no reply on #66579)
+- v0.176.0 stable cut (all major features queued: Enterprise consumption plans, Guardian encrypted MCP, Guardian v3 concurrent forking, NAT64 hardening)
+
 ---
 
 ## Article Triage — 9 December 2026 (~08:00 UTC)
