@@ -1,7 +1,7 @@
 ---
 title: "The Multi-Agent V2 Governance Playbook: From Encrypted Delegation to Fleet Cost Control"
 date: 2026-07-24T09:00:00+00:00
-last_modified_at: 2026-12-10T07:11:32Z
+last_modified_at: 2026-12-10T10:07:05Z
 tags: ["codex-cli", "multi-agent", "governance", "cost-control", "EU-AI-Act", "config.toml", "enterprise"]
 ---
 

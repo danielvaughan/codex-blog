@@ -5,7 +5,7 @@ timestamp: 2026-05-31T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-31-codex-doctor-comprehensive-diagnostics-troubleshooting-v0135"
 tags: ["codex-cli", "diagnostics", "troubleshooting", "devtools", "codex-doctor"]
 date: 2026-05-31T09:00:00+00:00
-last_modified_at: 2026-12-10T07:11:32Z
+last_modified_at: 2026-12-10T10:07:05Z
 ---
 # Codex Doctor: Comprehensive Runtime Diagnostics and Troubleshooting in v0.135
 

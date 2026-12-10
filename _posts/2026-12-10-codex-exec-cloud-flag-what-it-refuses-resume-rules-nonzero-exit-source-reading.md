@@ -1,7 +1,7 @@
 ---
 title: "codex exec --cloud in Scripts: The Flags It Refuses, How Resume Really Works, and When It Exits Non-Zero"
 date: 2026-12-10T09:00:00+00:00
-last_modified_at: 2026-12-10T07:11:32Z
+last_modified_at: 2026-12-10T10:07:05Z
 tags:
   - codex-cli
   - codex-exec
@@ -10,6 +10,7 @@ tags:
   - automation
   - v0.175.0
   - source-reading
+copy_edited: true
 ---
 
 The backlog idea for this article promised `codex exec --cloud` as a clean CI primitive: a JSON result schema, a `--resume` flag, budget guards. I could not source most of that. What the source does show is more useful for anyone writing a script: `--cloud` is a narrow mode that rejects a long list of flags before it opens a thread, resumes through a subcommand rather than a flag, and has two specific ways of failing a pipeline step.[^1][^2] I read `openai/codex` at commit `7d31c81` on `main` (9 December 2026). The checkout had no release tags, so I could not pin this to the v0.175.0 tag itself. Nothing was run, no Cloud account was used, and I did not read the documentation site.[^3]

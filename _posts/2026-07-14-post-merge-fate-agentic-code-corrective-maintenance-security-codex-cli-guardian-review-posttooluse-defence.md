@@ -1,7 +1,7 @@
 ---
 title: "The Post-Merge Fate of Agentic Code: Why Merged AI Contributions Need 49% More Corrective Maintenance — and How Codex CLI's Review and Verification Stack Shifts the Burden Left"
 date: 2026-07-14T09:00:00+00:00
-last_modified_at: 2026-12-10T07:11:32Z
+last_modified_at: 2026-12-10T10:07:05Z
 tags: ["codex-cli", "agentic-code", "post-merge", "corrective-maintenance", "security", "guardian", "auto-review", "PostToolUse", "static-analysis", "code-quality"]
 ---
 

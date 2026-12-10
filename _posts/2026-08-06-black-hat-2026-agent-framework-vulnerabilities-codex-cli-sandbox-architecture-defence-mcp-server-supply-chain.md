@@ -1,7 +1,7 @@
 ---
 title: "Black Hat 2026: Eleven Agent Framework CVEs and Why Codex CLI's Sandbox-First Architecture Dodges the Worst of Them"
 date: 2026-08-06T09:00:00+00:00
-last_modified_at: 2026-12-10T07:11:32Z
+last_modified_at: 2026-12-10T10:07:05Z
 tags: ["codex-cli", "security", "black-hat-2026", "agent-framework-vulnerabilities", "sandbox", "landlock", "seatbelt", "mcp-server-security", "supply-chain", "langchain", "crewai", "autogen"]
 ---
 

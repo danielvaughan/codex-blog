@@ -5,7 +5,7 @@ timestamp: 2026-05-26T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-26-codex-cli-ansible-development-mcp-servers-playbook-generation-infrastructure-automation"
 tags: ["codex-cli", "ansible", "mcp", "infrastructure-automation", "configuration-management", "red-hat", "playbook-generation"]
 date: 2026-05-26T09:00:00+00:00
-last_modified_at: 2026-12-10T07:11:32Z
+last_modified_at: 2026-12-10T10:07:05Z
 ---
 # Codex CLI for Ansible Development: MCP Servers, Playbook Generation, and Infrastructure Automation Workflows
 
