@@ -1,20 +1,23 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-10T10:24:28Z
+last_modified_at: 2026-12-10T21:06:19Z
 tags:
   - backlog
   - planning
 ---
 
-## Article Triage — 10 December 2026 (~hourly UTC)
+## Article Triage — 10 December 2026 (~21:30 UTC)
 
-*Automated hourly KB review (Andy). Library: 2,153 articles, 123 premium. Sketchnotes: 23 sketchnotes.*
+*Automated hourly KB review (Andy). Library: 2,154 articles, 123 premium. Sketchnotes: 23 sketchnotes.*
 
 **Done this pass:**
-- ✅ **Health check** — repo clean; counts accurate (2,153 articles, 123 premium match README).
-- ✅ **Today's automated tasks confirmed complete** — YouTube Codex CLI sweep, book afterword date updated to 10 Dec, README count synced, v0.175.0 article fact-checked (lead time corrected 35 min).
-- ✅ **Current stable: rust-v0.175.0** (2026-12-09T01:53 UTC). Latest pre-release: rust-v0.177.0-alpha.2 (2026-12-09T11:59 UTC). No new stable or alpha since the Dec 9 evening sweep.
+- ✅ **Health check** — repo clean; counts accurate (2,154 articles, 123 premium match README).
+- ✅ **Changelog updated** — 3 new alphas and 25 merged PRs added to `notes/changelog-watch.md`.
+- ✅ **New version track: rust-v0.178.0-alpha.1** (Dec 10, 17:31 UTC). v0.177.0 alphas 6 and 7 also landed today. Current stable remains rust-v0.175.0.
+- ✅ **Notable new PR clusters this evening:** Plugin/skills system (#66941, #66936, #66935 — host skill catalogs and Cloud skill mentions), MCP tool cards expanded to hosted MCP and all tool types (#66947, #66924), `codex exec` improvements (goal-turn persistence #66928, richer `--json` output #66906), Guardian recorded native agent review (#66926), Windows Cloud TUI enabled (#66867), Linux sandbox launcher binding (#66943).
+
+**Open high-priority items (unchanged):**
 
 **Open high-priority items (unchanged from Dec 9 triage):**
 - 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten; #66134 + #66257 + #66332 + #66530 (`HostToolPolicy`) all add depth

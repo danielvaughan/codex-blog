@@ -1,7 +1,7 @@
 ---
 title: "Specification-First Convergence: What a 189-File Refactoring with Zero Post-Deployment Bugs Teaches Us About Codex CLI's Audit-Verification Workflow"
 date: 2026-08-14T09:00:00+00:00
-last_modified_at: 2026-12-10T10:24:28Z
+last_modified_at: 2026-12-10T21:06:19Z
 tags: ["codex-cli", "specification-driven-development", "refactoring", "AGENTS.md", "verification", "audit-cycles", "large-codebase", "convergence"]
 ---
 
