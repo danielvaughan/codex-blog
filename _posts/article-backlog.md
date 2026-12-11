@@ -1,10 +1,45 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-11T13:05:56Z
+last_modified_at: 2026-12-11T17:06:02Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 11 December 2026 (~17:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,158 articles, 134 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts unchanged (2,158 articles, 134 premium).
+- ✅ **Changelog updated** — `notes/changelog-watch.md` ~17:00 UTC sweep added: 3 new PRs merged (#67227 sidebar view restore, #67243 Bazel CI, #67245 TUI sidebar nav futures); 7 new issues; cybersecurity FP cluster escalated; instruction-following failure cluster noted.
+
+**Key development since ~15:00 UTC:**
+- 🟢 **#67227 merged — "Restore the previous sidebar view after closing a link"** — first concrete code fix touching the sidebar regression cluster. Restores prior sidebar state after a link opens, partially mitigating project-mixing confusion. Watch for rust-v0.177.2 or alpha.4 hotfix drop.
+- 🔴 **Cybersecurity FP cluster expanding** — three distinct flavours in 90 minutes: MLIR bytecode development (#67244), C89/AmigaOS legacy code review (#67234), general instruction-violation (#67239). Safety policy is catching legitimate technical work.
+- ⚠️ **Instruction-following failure cluster** — #67239 (work stopped entirely), #67226 (corrections not persisting); separate from safety-FP but compounding user-trust issues.
+- ⚠️ **TUI sidebar agent-navigation futures** (#67245 merged) — scaffolding for dedicated agent-nav panel in TUI sidebar; watch for multi-agent navigation UX in coming alphas.
+
+**Open high-priority items (updated):**
+- 🔴 **Sidebar regression + #67227 fix** — partial fix is now in; "What Just Changed In Your Sidebar" is the most timely short post
+- 🔴 **Cloud/sidebar project mixing regression** — still unwritten despite 10+ reports; becomes more urgent now that a partial fix has shipped
+- 🔴 **MCP reconnect storm on macOS** (#67220) — still open, no fix or acknowledgement yet
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **Cybersecurity safety-FP cluster** — three flavours today; short pattern-piece opportunity
+- 🟠 **Linux Desktop Git watcher resource spike** (#67135) — still open, no fix
+- 🟠 **#214** — TUI Sprint Deep Dive (v0.177.0 + sidebar nav futures)
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive
+- 🟠 **#208** — The Release Discipline Manifesto
+
+**Watching for:**
+- rust-v0.177.2 or rust-v0.178.0-alpha.4 (sidebar fix hotfix)
+- OpenAI response to MCP reconnect storm (#67220)
+- Cybersecurity FP official acknowledgement
+- Linux Git watcher hotfix (#67135)
+- Official OpenAI clarification on shared usage pool token accounting
+
 ---
 
 ## Article Triage — 11 December 2026 (~13:00 UTC sweep)

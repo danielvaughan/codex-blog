@@ -3,7 +3,7 @@ title: "CROCODIL: The 14% Cross-Model Edit Tax and What It Means for Codex CLI M
 parent: "Articles"
 nav_order: 1143
 date: 2026-09-07T08:00:00+00:00
-last_modified_at: 2026-12-11T13:05:56Z
+last_modified_at: 2026-12-11T17:06:02Z
 tags: ["codex-cli", "multi-agent", "code-editing", "model-routing", "rl-training", "style-drift", "AGENTS.md"]
 ---
 

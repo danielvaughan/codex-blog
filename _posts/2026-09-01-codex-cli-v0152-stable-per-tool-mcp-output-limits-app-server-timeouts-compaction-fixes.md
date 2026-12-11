@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1087
 title: "Codex CLI v0.152.0 Stable: Per-Tool MCP Output Limits, App-Server Timeouts, and What the Alpha Preview Didn't Cover"
 date: 2026-09-01T12:00:00+00:00
-last_modified_at: 2026-12-11T13:05:56Z
+last_modified_at: 2026-12-11T17:06:02Z
 tags: ["codex-cli", "v0.152", "mcp", "release", "app-server", "configuration", "compaction", "security"]
 ---
 
