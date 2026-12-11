@@ -2,7 +2,7 @@
 title: "Building Custom Harnesses with the Codex Responses API: Phase, Compaction, and Conversation State"
 description: "The Codex CLI, TypeScript SDK, and Python SDK all abstract away the Responses API."
 date: 2026-04-01T08:00:00+00:00
-last_modified_at: 2026-12-11T07:08:02Z
+last_modified_at: 2026-12-11T10:08:14Z
 tags:
   - architecture
   - agent-loop

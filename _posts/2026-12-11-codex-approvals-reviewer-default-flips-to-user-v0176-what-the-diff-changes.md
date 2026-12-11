@@ -1,7 +1,7 @@
 ---
 title: "Codex v0.176.0 Approvals: The Default Reviewer Is Now You, What the Diff Removed, and What Still Pins It"
 date: 2026-12-11T09:00:00+00:00
-last_modified_at: 2026-12-11T07:08:02Z
+last_modified_at: 2026-12-11T10:08:14Z
 tags:
   - codex-cli
   - approvals
@@ -11,6 +11,7 @@ tags:
   - enterprise
   - v0.176.0
   - source-reading
+copy_edited: true
 ---
 
 The v0.176.0 release notes put it in one line: "Approval requests now go directly to you by default. Automatic review remains available through `approvals_reviewer`."[^1] The backlog idea for this article added a before/after flow, an `--approve-for-me` interaction and a `plugin.json` angle. I could not source those and have dropped them. What the code does show is narrower and more useful: the change is a deletion of a conditional default, the setting still has three accepted values, and a managed requirement can still pin the answer whatever you put in your own config.[^2][^3]
@@ -32,7 +33,7 @@ Before the pull request, when you did not set the key, the loader chose `auto_re
 3. the effective permission profile required the workspace-write sandbox;
 4. the approval policy was one that routes to the guardian.
 
-Otherwise it chose `user`.[^2] The pull request deletes that whole block. The fallback branch now sets `ApprovalsReviewer::User` and nothing else; if requirements disallow `user`, it logs a warning ("default approvals reviewer is disallowed by requirements; falling back to required default").[^2] The same text is still on `main`.[^3]
+Otherwise, it chose `user`.[^2] The pull request deletes that whole block. The fallback branch now sets `ApprovalsReviewer::User` and nothing else; if requirements disallow `user`, it logs a warning ("default approvals reviewer is disallowed by requirements; falling back to required default").[^2] The same text is still on `main`.[^3]
 
 The PR description says approvals now go to the user "including for OpenAI sessions with workspace-write permissions", and that auto review stays available "through an explicit `approvals_reviewer` setting or when managed requirements require it".[^5]
 
@@ -66,7 +67,7 @@ To stay on manual review whatever other layers say, `approvals_reviewer = "user"
 
 ## A stale line in the schema
 
-On `main` the schema description for the enum still reads "Eligible OpenAI sessions default to `auto_review`", which the code no longer does.[^3][^4] I checked the generated file at both the PR commit and `main`. Trust the code and the release note over that sentence, and expect it to be corrected.
+On `main`, the schema description for the enum still reads "Eligible OpenAI sessions default to `auto_review`", which the code no longer does.[^3][^4] I checked the generated file at both the PR commit and `main`. Trust the code and the release note over that sentence, and expect it to be corrected.
 
 ## What I could not source
 

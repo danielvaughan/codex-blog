@@ -1,7 +1,7 @@
 ---
 title: "Hooks as Checkpoints: Preventing Silent Failures in Multi-Step Codex Pipelines"
 date: 2026-10-21T14:00:00+00:00
-last_modified_at: 2026-12-11T07:08:02Z
+last_modified_at: 2026-12-11T10:08:14Z
 parent: "Articles"
 nav_order: 1198
 tags:

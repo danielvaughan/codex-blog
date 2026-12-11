@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.177.0 Stable: Plugin Search, Conversation Switching, Vim Counts, and OTel Gateway"
 date: 2026-12-11T01:00:00+00:00
-last_modified_at: 2026-12-11T07:08:02Z
+last_modified_at: 2026-12-11T10:08:14Z
 tags:
   - codex-cli
   - v0.177.0
@@ -12,10 +12,8 @@ tags:
   - observability
   - opentelemetry
   - cloud
-copy_edited: false
+copy_edited: true
 ---
-
-# Codex CLI v0.177.0 Stable: Plugin Search, Conversation Switching, Vim Counts, and OTel Gateway
 
 **Release date:** 11 December 2026, 00:32 UTC
 **Version:** rust-v0.177.0 stable
