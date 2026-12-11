@@ -1,7 +1,7 @@
 ---
 title: "Persistent Cloud Sessions: What 'Tasks Run After the Laptop Closes' Actually Means"
 date: 2026-10-21T08:00:00+00:00
-last_modified_at: 2026-12-11T10:08:14Z
+last_modified_at: 2026-12-11T10:33:17Z
 parent: "Articles"
 nav_order: 1194
 tags:
