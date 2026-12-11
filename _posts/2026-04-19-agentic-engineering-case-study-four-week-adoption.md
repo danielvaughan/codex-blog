@@ -6,7 +6,7 @@ timestamp: 2026-04-19T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-19-agentic-engineering-case-study-four-week-adoption"
 tags: ["codex-cli", "agentic-engineering", "case-study", "workflow", "adoption", "productivity"]
 date: 2026-04-19T09:00:00+00:00
-last_modified_at: 2026-12-11T11:05:48Z
+last_modified_at: 2026-12-11T13:05:56Z
 ---
 # I Used This Setup → This Is What Changed: An Agentic Engineering Case Study
 

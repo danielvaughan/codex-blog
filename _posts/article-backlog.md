@@ -1,10 +1,46 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-11T11:05:48Z
+last_modified_at: 2026-12-11T13:05:56Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 11 December 2026 (~13:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,158 articles, 134 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts updated to 2,158 articles, 134 premium.
+- ✅ **Changelog updated** — `notes/changelog-watch.md` ~13:00 UTC sweep added: 2 new PRs merged (#67139 wake idle hosted roots, #67142 fixture auth hardening); 9 new issues flagged; Linux Desktop Git watcher resource spike escalated to critical (#67135); subagent lifecycle opacity (#67134) compounding quota-spiral risk.
+
+**New escalations since 11:00 UTC sweep:**
+- 🔴 **Linux Desktop Git file watcher resource spike** (#67135) — CPU pinned + ~9 GiB RAM leak. Serious resource regression affecting all Linux Desktop users. No fix or acknowledgement yet.
+- ⚠️ **Subagent lifecycle opacity on usage-limit exhaustion** (#67134) — subagents silently dropped with no lifecycle event when account hits usage limit. Pairs with GPT-6.2 Astra Max quota spiral (#67121); together they represent a multi-agent billing blind spot.
+- ⚠️ **Session stability cluster expanding** — #67137 (reconnect 1/5 cycling) + #67138 (conversation history disappearing intermittently) now add breadth to the sidebar/project mixing regression.
+
+**Open high-priority items (updated):**
+- 🔴 **Cloud/sidebar project mixing regression** — now 9+ reports across 6+ hours; still unwritten; write today
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; strongest article opportunity this week
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **Linux Desktop Git watcher resource spike** — new, concrete, reproducible regression (#67135); short technical post opportunity
+- 🟠 **#214** — TUI Sprint Deep Dive (target v0.177.0) — conversation switching, Vim counts, plugin autocomplete, OTel gateway
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive
+- 🟠 **#208** — The Release Discipline Manifesto — triple-stable-drop (v0.177.0/v0.176.1/v0.177.1) + 45-alpha 0.175.0 cycle makes this compelling
+- 🟠 **GPT-6.2 Astra Max `list_agents` quota spiral + subagent lifecycle opacity** — #67121 + #67134 as a combined multi-agent billing risk story
+- 🟡 Enterprise Codex: Consumption Plans, Guardian Compliance, Dedicated Capacity
+- 🟡 Composable Sandboxing in Codex Multi-Agent Hierarchies
+- 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation deep-dive
+- 🟡 **#210** — The Remote-Work AI Agent Playbook
+
+**Watching for:**
+- SIGILL confirmed resolved on Sandy Bridge / Ivy Bridge (v0.177.1 / v0.176.1)
+- v0.178.0-alpha.4+
+- OpenAI Desktop team response or hotfix for sidebar mixing
+- Linux Git watcher hotfix (#67135)
+- Official OpenAI clarification on shared usage pool token accounting
+
 ---
 
 ## Article Triage — 11 December 2026 (~11:00 UTC sweep)

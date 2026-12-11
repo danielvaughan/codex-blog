@@ -1,7 +1,7 @@
 ---
 title: "Graph-Guided Trajectory Repair: What AgentTether Reveals About Diagnosing Agent Failures — and How to Wire Equivalent Recovery into Codex CLI"
 date: 2026-07-08T09:00:00+00:00
-last_modified_at: 2026-12-11T11:05:48Z
+last_modified_at: 2026-12-11T13:05:56Z
 tags: ["codex-cli", "agent-reliability", "trajectory-repair", "AgentTether", "PostToolUse-hooks", "repair-memory", "runtime-intervention", "critical-transition-graph", "failure-localisation"]
 ---
 

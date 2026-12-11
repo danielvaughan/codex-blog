@@ -1,7 +1,7 @@
 ---
 title: "AI Reviews AI: What 248,641 GitHub PRs Reveal About Cross-Product Review Bias — and How to Configure Codex CLI for Independent Coverage"
 date: 2026-08-25T09:00:00+00:00
-last_modified_at: 2026-12-11T11:05:48Z
+last_modified_at: 2026-12-11T13:05:56Z
 tags: ["code-review", "multi-agent", "guardian", "hooks", "arXiv", "cross-product-review", "ai-to-ai"]
 ---
 
