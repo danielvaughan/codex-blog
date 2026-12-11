@@ -1,7 +1,7 @@
 ---
 title: "Databricks Unity AI Gateway and Codex CLI: Governed Enterprise Data Access via Agent Bricks, Managed MCP Servers, and the ucode CLI"
 date: 2026-08-01T09:00:00+00:00
-last_modified_at: 2026-12-11T10:33:17Z
+last_modified_at: 2026-12-11T11:05:48Z
 tags: ["codex-cli", "databricks", "unity-ai-gateway", "agent-bricks", "mcp", "enterprise", "governance", "ucode", "unity-catalog", "genie-one"]
 ---
 

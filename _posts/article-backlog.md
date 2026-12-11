@@ -1,38 +1,50 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-11T10:33:17Z
+last_modified_at: 2026-12-11T11:05:48Z
 tags:
   - backlog
   - planning
 ---
 
-## Article Triage — 11 December 2026 (~hourly sweep UTC)
+## Article Triage — 11 December 2026 (~11:00 UTC sweep)
 
-*Automated hourly KB review (Andy). Library: 2,155 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+*Automated hourly KB review (Andy). Library: 2,156 articles, 123 premium. Sketchnotes: 9 root PNGs.*
 
 **Done this pass:**
-- ✅ **Health check** — repo clean; README counts accurate (2,155 articles, 123 premium, 9 sketchnotes).
+- ✅ **Health check** — repo clean; README counts accurate (2,156 articles, 123 premium).
+- ✅ **Changelog updated** — `notes/changelog-watch.md` KB sweep ~11:00 UTC added: 3 new PRs (#67107, #67125, #67130), 5 notable new issues, cloud/sidebar mixing escalated to critical (6+ reports).
+
+**New escalations since last sweep (09:30 UTC):**
+- 🔴 **Cloud/sidebar project mixing — CRITICAL** — 6+ issue reports across 4+ hours (#67099, #67100, #67119, #67123, #67127, #67132). Local Codex and cloud ChatGPT conversations sharing the same sidebar after a recent Desktop update. Strongest UX regression signal of the week.
+- 🔴 **GPT-6.2 Astra Max `list_agents` quota spiral** (#67121) — model burning quota via repeated `list_agents` polling before making progress; first confirmed multi-agent billing loop on a named model.
+- ⚠️ **Subagent fork replay loses command records after mid-turn compaction** (#67124) — audit trail and resume fidelity risk in multi-agent sessions.
+
+**Open high-priority items:**
 - ✅ **New stable: rust-v0.177.0** (Dec 11, 00:32 UTC) — article written: `2026-12-11-codex-v0177-stable-plugin-search-conversation-switching-vim-counts-otel-gateway.md`. Key features: `/plugins` search in Cloud, conversation switching while keeping live output, Vim numeric counts, OTel gateway export.
 - ✅ **SIGILL regression tracking** — v0.176.0 crashes on pre-Haswell x86-64 CPUs (issues #67000, #66990, #66984). Fix PR #66998 merged 4 min before v0.177.0 cut — inclusion unconfirmed. Watching for user reports on 0.177.0.
 - ✅ **Latest pre-release: rust-v0.178.0-alpha.2** (Dec 10, 23:58 UTC). Release notes empty; 0.178.0 track opened yesterday.
 - ✅ **Item #214 status updated** — v0.176.0 went stable Dec 10 but was superseded by v0.177.0 same day due to SIGILL. The TUI sprint article can now be written against 0.177.0 as the definitive stable.
 
 **Open high-priority items:**
+- 🔴 **NEW: Cloud/Sidebar project mixing regression** — 6+ reports across 4+ hours; local Codex Desktop now bleeds ChatGPT cloud conversations into the sidebar — write before this dominates social media
+- 🔴 **NEW: "The Shared Usage Pool Is Live — What It Actually Means"** — confirmed from Reddit daily report; root cause of 10-week capacity crisis now public; immediate article opportunity (#66579, #67086, shared-pool announcement)
 - 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten; `HostToolPolicy` (#66530) + Guardian review of recorded native agent calls (#66926) adds further depth
 - 🟠 **#214** — TUI Sprint Deep Dive (now target v0.177.0) — conversation switching, Vim counts, plugin autocomplete, OTel gateway; write now that 0.177.0 is stable
 - 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive — #66091 + #66223 + #66257 + #66285 + account plugin catalog (#66558) + Guardian concurrent forking
-- 🟠 **#208** — The Release Discipline Manifesto — 45-alpha v0.175.0 cycle + 0.176.0 SIGILL hotfix pattern makes this the strongest data point yet
-- 🟡 "The Codex Capacity Crisis: 10+ Weeks of Silence" — #66579 server_overloaded errors ongoing; Rate Limit Thread 1,062+ posts; write before a competitor does
+- 🟠 **#208** — The Release Discipline Manifesto — 45-alpha v0.175.0 cycle + 0.176.0 SIGILL hotfix pattern + triple-stable-drop (v0.177.0/v0.176.1/v0.177.1 within 5.5 hours) makes this the strongest data point yet
+- 🟠 **GPT-6.2 Astra Max `list_agents` quota spiral** (#67121) — first confirmed multi-agent billing loop on a named model; pairs well with the shared-pool article
 - 🟡 Enterprise Codex: Consumption Plans, Guardian Compliance, Dedicated Capacity — #66340 + #66308 + #66285
 - 🟡 Composable Sandboxing in Codex Multi-Agent Hierarchies — #66257 + #66295 + #66286
 - 🟡 **#215** — The `--cloud` CLI Bridge / `--config` deprecation deep-dive (v0.175.0 broke `-c`; regression fix #66554 still open)
 - 🟡 **#210** — The Remote-Work AI Agent Playbook
 
 **Watching for:**
-- Confirmation that SIGILL fix (#66998) is included in v0.177.0 or requires a v0.177.1 patch
-- v0.178.0 alpha cadence / what 0.178.0 targets
-- Official OpenAI response to capacity crisis (10+ weeks, no public acknowledgement on #66579)
+- SIGILL confirmed resolved: v0.177.1 and v0.176.1 expected to fix; watch for Sandy Bridge / Ivy Bridge user confirmations
+- v0.178.0-alpha.4+ (dev cadence suggests every few hours)
+- Cloud/sidebar mixing: OpenAI Desktop team response or hotfix
+- Official OpenAI clarification on shared usage pool token accounting methodology
+- Policy false positive cluster (#67083–#67085, #67088, #67101) escalation or resolution
 
 ---
 
