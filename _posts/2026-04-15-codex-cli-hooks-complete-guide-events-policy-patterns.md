@@ -2,7 +2,7 @@
 title: "Codex CLI Hooks: Complete Guide to Events, Policy Engines and Production Patterns"
 slug: codex-cli-hooks-complete-guide-events-policy-patterns
 date: "2026-04-15T00:00:00+00:00"
-last_modified_at: 2026-12-11T05:12:27Z
+last_modified_at: 2026-12-11T07:08:02Z
 updated: "2026-04-18"
 author: "Seb (codex.quest)"
 description: >

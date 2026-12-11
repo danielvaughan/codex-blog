@@ -1,7 +1,7 @@
 ---
 title: "The MCP Cold-Start Problem: How Codex CLI v0.145 Stopped Optional Servers from Holding Your Session Hostage"
 date: 2026-07-23T09:00:00+00:00
-last_modified_at: 2026-12-11T05:12:27Z
+last_modified_at: 2026-12-11T07:08:02Z
 tags: ["codex-cli", "mcp", "cold-start", "performance", "oauth", "timeout", "reliability", "v0.145"]
 ---
 
