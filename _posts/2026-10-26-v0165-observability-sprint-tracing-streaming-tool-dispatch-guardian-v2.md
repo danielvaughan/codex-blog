@@ -1,7 +1,7 @@
 ---
 title: "Inside the Black Box: Codex CLI v0.165.0's Observability Sprint"
 date: 2026-10-26T09:00:00+00:00
-last_modified_at: 2026-12-11T17:06:02Z
+last_modified_at: 2026-12-11T21:06:07Z
 parent: "Articles"
 nav_order: 1205
 tags:

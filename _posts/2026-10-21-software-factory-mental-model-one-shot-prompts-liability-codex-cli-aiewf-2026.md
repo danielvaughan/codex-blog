@@ -1,7 +1,7 @@
 ---
 title: "The Software Factory Mental Model: When One-Shot Prompts Become a Liability"
 date: 2026-10-21T13:00:00+00:00
-last_modified_at: 2026-12-11T17:06:02Z
+last_modified_at: 2026-12-11T21:06:07Z
 parent: "Articles"
 nav_order: 1197
 tags:

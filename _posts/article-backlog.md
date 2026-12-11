@@ -1,10 +1,49 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-11T17:06:02Z
+last_modified_at: 2026-12-11T21:06:07Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 11 December 2026 (~19:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,156 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts stable (2,156 articles, 123 premium, 9 root PNGs).
+- ✅ **Changelog updated** — `notes/changelog-watch.md` ~19:00 UTC sweep added: 12 PRs merged including GPT-6.3 Astra catalog addition (#67276); 14 new issues; safety FP cluster now 5 flavours; Bedrock compat break (#67266); shared-pool structural demand (#67274).
+
+**Key developments since ~17:00 UTC:**
+- 🟡 **GPT-6.3 Astra added to Codex model catalogs** (#67276, 19:21) — but **immediately blocked** (#67287, 20:16): users can select GPT-6.3 Astra but receive access-denied errors with ChatGPT accounts. Classic staged-rollout entitlement gap. Short timely post opportunity.
+- 🔴 **Safety/cybersecurity FP cluster hits 5 flavours in one day** — MLIR bytecode (#67244), C89/AmigaOS (#67234), general instruction (#67239), OWASP SCVS (#67269), Ubuntu TrueType fonts (#67249). No official acknowledgement. This is now the dominant reliability story of December.
+- 🟠 **Bedrock support broken by Codex default** (#67266, 18:28) — enterprise Bedrock deployments affected by Codex's new default model selection. No fix yet.
+- 🟠 **Shared-pool structural demand growing** — #67274 (19:19) requests separate allowance buckets for ChatGPT chat vs Codex/Work; second structural feature request alongside #66233. Backlash is shifting from complaint to product-request phase.
+- 🟠 **Multi-agent V3 sprint clearly underway** — 5 TUI/subagent PRs in 2 hours (#67291, #67285, #67290, #67288, #67278) covering subagent nav state, ephemeral thread tool catalogs, extension lifecycle hooks, and V2 child thread unloading. Watch for a coherent alpha feature drop.
+- 🟠 **Cloud Codex gains built-in ChatGPT skills** (#67294, 21:02) — Cloud sessions can now invoke native ChatGPT skills (web search, browsing) directly from prompts. Capability expansion worth a short note.
+
+**Open high-priority items (updated):**
+- 🔴 **Cybersecurity safety-FP cluster** — 5 flavours, no acknowledgement; "When Codex Cries Wolf" pattern piece — write today
+- 🔴 **Cloud/sidebar project mixing regression** — still unwritten; partial fix (#67227) now in
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; #67274 adds urgency
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **GPT-6.3 Astra rollout gap** — timely short post; entitlement error should resolve quickly so publish fast
+- 🟠 **MCP reconnect storm on macOS** (#67220) — still open, no fix or acknowledgement
+- 🟠 **Linux Desktop Git watcher resource spike** (#67135) — still open, no fix
+- 🟠 **Bedrock compat break** (#67266) — new; enterprise-angle short note
+- 🟠 **#214** — TUI Sprint Deep Dive (v0.177.0 + sidebar nav futures + multi-agent sprint)
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive
+- 🟠 **#208** — The Release Discipline Manifesto
+
+**Watching for:**
+- GPT-6.3 Astra entitlement fix / access-denied resolution
+- v0.178.0-alpha.4+ (dev cadence suggests imminent given PR volume)
+- Official OpenAI response to safety-FP cluster
+- Bedrock-compat fix (#67266)
+- Linux Desktop custom MCP fix (#67255)
+- v0.177.2 hotfix for sidebar / remaining regressions
+
 ---
 
 ## Article Triage — 11 December 2026 (~17:00 UTC sweep)

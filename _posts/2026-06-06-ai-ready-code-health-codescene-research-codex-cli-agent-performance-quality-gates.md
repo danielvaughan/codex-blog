@@ -5,7 +5,7 @@ timestamp: 2026-06-06T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-06-ai-ready-code-health-codescene-research-codex-cli-agent-performance-quality-gates"
 tags: ["codex-cli", "code-health", "codescene", "mcp", "quality-gates", "technical-debt", "agentic-coding", "research"]
 date: 2026-06-06T09:00:00+00:00
-last_modified_at: 2026-12-11T17:06:02Z
+last_modified_at: 2026-12-11T21:06:07Z
 ---
 # AI-Ready Code: How Code Health Determines Codex CLI Agent Performance
 
