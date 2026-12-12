@@ -1,7 +1,7 @@
 ---
 title: "Codex Reasoning Summaries: What the /config Picker Sets, What None Actually Does, and the Default You Did Not Choose"
 date: 2026-12-05T09:00:00+00:00
-last_modified_at: 2026-12-12T07:09:26Z
+last_modified_at: 2026-12-12T09:05:30Z
 tags:
   - codex-cli
   - v0.174.0

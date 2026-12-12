@@ -3,7 +3,7 @@ title: "Agentic Coding in the Wild: What 95 Trillion Tokens Reveal About Codex C
 parent: "Articles"
 nav_order: 1149
 date: 2026-09-08T08:00:00+00:00
-last_modified_at: 2026-12-12T07:09:26Z
+last_modified_at: 2026-12-12T09:05:30Z
 tags: ["codex-cli", "production", "kv-cache", "context-compaction", "tool-execution", "workflow-archetypes", "performance", "agentic-infrastructure"]
 ---
 
