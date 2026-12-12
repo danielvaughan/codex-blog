@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-12T11:06:22Z
+last_modified_at: 2026-12-12T11:36:00Z
 tags:
   - backlog
   - planning
@@ -52,7 +52,7 @@ tags:
 
 **Key developments since ~00:00 UTC Dec 12:**
 - 🟢 **New article published** — "Reading the codex exec --json Stream: What the Phase Field and the Spawn Events Actually Contain" — source-reading piece on the JSON stream event schema; covers the phase field lifecycle and subagent spawn events.
-- 🟢 **GPT-6.3 Astra benchmarks confirmed** — Terminal-Bench 4.1: 67.3% (beats Claude Fable 5.2 at 65.8% and Gemini 4 Neon at 61.2%); Code Migration: 89.6%; context window 1.05M tokens; 25% faster than GPT-6.2; $8/$40 per million input/output tokens.
+- 🟢 **GPT-6.3 Astra benchmarks confirmed** — Terminal-Bench 4.1: 67.3% (beats Claude Fable 5.2 at 65.8% and Gemini 4 Neon at 61.2%); Code Migration: 89.6%; context window 1.05M tokens; 25% faster than GPT-6.2; \$8/\$40 per million input/output tokens.
 - 🟢 **Persistent Mode (beta) specs confirmed** — tasks lasting hours or over 24 hours with continuous reasoning chain; 78.5% on math research at max effort; described by Codex team member Thibault Sottiaux as "the first model where it all clicks".
 - 🟢 **SIGILL regression confirmed fixed** — v0.177.1 resolves the SIGILL crash on pre-Haswell CPUs (Sandy Bridge / Ivy Bridge / Pentium Silver). Status: closed.
 - 🔴 **Persistent Mode killed by safety FP (#67402)** — Persistent Mode is functionally unusable for routine development tasks: agent starts inspection → safety FP fires → session terminates immediately. The flagship GPT-6.3 Astra feature is launch-blocked by its own safety filter.
