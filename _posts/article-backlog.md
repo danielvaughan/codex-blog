@@ -1,10 +1,45 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-12T11:36:00Z
+last_modified_at: 2026-12-12T17:05:55Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 12 December 2026 (~14:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,157 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts stable (2,157 articles, 123 premium, 9 root PNGs).
+- ✅ **Changelog updated** — `notes/changelog-watch.md` Dec 12 ~14:00 UTC sweep added: 3 new issues since ~13:00 UTC; scheduled-task automation dispatch failure first reported; auto-compaction inline audio bloat root cause identified; capacity cluster enters day 8.
+
+**Key developments since ~13:00 UTC:**
+- 🔴 **Capacity cluster enters day 8** — #67464 extends the continuous capacity-rejection cluster; user on v0.177.3 reports 4 straight days of "Reconnecting…" / "Model at capacity" with no productive sessions; zero official OpenAI acknowledgement.
+- 🟠 **Scheduled task automation dispatch failure (new — #67465)** — first report of a task passing "Run now" in the UI but failing when triggered by the scheduler; implies a routing or auth difference between scheduled dispatch and interactive invocation; watch for a second report before writing.
+- 🟠 **Auto-compaction inline audio bloat (new — #67470)** — root cause identified: inline `input_audio` payloads assigned zero token cost in compaction budget, causing unbounded re-embedding; single 12-hour session hit 4.20 GB rollout JSONL; fix path is clear (charge audio proportional to byte length). Premium angle: "What Your ~/.codex Directory Weighs After One Long Audio Session".
+
+**Open high-priority items (updated):**
+- 🔴 **"Persistent Mode Launches, Safety Filter Kills It"** — #67402 still unpatched; write before it's resolved
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 8 Days of Silence Mean"** — cluster now spans 8 days; strongest individual case study in repo history
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; opposition at page 36
+- 🔴 **Cloud/local project-merge backlash** — write before it escalates
+- 🟠 **Safety FP cluster investigation** — 10+ flavours, confirmed cross-platform
+- 🟠 **Image generation moderation regression** — potential premium angle (Codex + ChatGPT shared filter)
+- 🟠 **v0.177.3 release note** — GPT-6.3 Astra as Bedrock/Vertex default
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **Scheduled-task automation dispatch failure (#67465)** — watch for second report; then write
+- 🟠 **Auto-compaction inline audio bloat (#67470)** — well-scoped; premium article candidate
+
+**Watching for:**
+- Official OpenAI response to safety FP cluster and capacity cluster (both 0 acknowledgements, day 8)
+- GPT-6.3 Astra capacity fix (stalling since Dec 5 — 8 days)
+- Windows Desktop 26.1209 fix (7 confirmed failure modes)
+- Second report of scheduled-task automation dispatch failure (#67465)
+- PR for inline audio compaction fix (#67470)
+- v0.178.0-alpha.4+
+
 ---
 
 ## Article Triage — 12 December 2026 (~11:00 UTC sweep)
