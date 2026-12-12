@@ -1,10 +1,49 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-11T21:06:07Z
+last_modified_at: 2026-12-12T03:06:19Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 12 December 2026 (~00:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,158 articles, 134 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts stable (2,158 articles, 134 premium, 9 root PNGs).
+- ✅ **Changelog updated** — `notes/changelog-watch.md` Dec 12 ~00:00 UTC sweep added: rust-v0.177.3 new stable (GPT-6.3 Astra default on Bedrock/Vertex); 25 new Dec 12 issues including 6th safety-FP flavour, GPT-6.3 rollout chaos cluster, Team Mode proposal, Windows execution-policy regression.
+
+**Key developments since ~19:00 UTC Dec 11:**
+- 🟢 **rust-v0.177.3 released (Dec 11, 23:26 UTC)** — GPT-6.3 Astra is now the default model in the bundled catalog on Amazon Bedrock and Google Vertex AI; unsupported reasoning options hidden on incompatible platforms. This patches the Bedrock compatibility break from #67266 and extends the GPT-6.3 rollout to enterprise managed deployments.
+- 🔴 **GPT-6.3 Astra rollout still chaotic despite v0.177.3** — #67357 (missing from picker on bundled CLI 0.177.1), #67342 (behaviour regression with GPT-6.3 Astra), #67327 (Windows WSL cached app-server blocking new model). The model is now default on Bedrock/Vertex but inconsistent everywhere else.
+- 🔴 **Safety FP cluster reaches 6th flavour** — #67351 adds PHP data recovery to the MLIR, C89, OWASP, Ubuntu fonts, and general instruction FP flavours. Still zero official acknowledgement from OpenAI.
+- 🟠 **Team Mode proposal** (#67334) — community feature request for specialized AI agents with shared token budgets and autonomous collaboration; most architecturally ambitious ask of December.
+- 🟠 **Plan mode fires non-blocking questions** (#67354) — agent asks critical questions without blocking plan execution; builds plans on unconfirmed assumptions.
+- 🟠 **Windows execution-policy regression** (#67341) — CreateProcess rejected by policy with no user-readable error; complements the existing Windows cluster.
+
+**Open high-priority items (updated):**
+- 🔴 **Cybersecurity safety-FP cluster** — 6 flavours, no acknowledgement; "When Codex Cries Wolf" pattern piece — write this week
+- 🔴 **Cloud/sidebar project mixing regression** — still unwritten; partial fix (#67227) is in
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+- 🔴 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟠 **v0.177.3 release note** — GPT-6.3 Astra as Bedrock/Vertex default; pairs well with rollout-chaos angle
+- 🟠 **GPT-6.3 Astra rollout chaos** — 3 issues in one window; short "why rolling out a new default is hard" piece
+- 🟠 **Team Mode proposal** — "What the Community Is Actually Asking For" note
+- 🟠 **MCP reconnect storm on macOS** (#67220) — still open, no fix
+- 🟠 **Linux Desktop custom MCP tools unavailable** (#67255) — still open, no fix
+- 🟠 **#214** — TUI Sprint Deep Dive
+- 🟠 **#216** — Multi-Agent V3 Architecture Deep Dive
+- 🟠 **#208** — The Release Discipline Manifesto
+
+**Watching for:**
+- Official OpenAI response to safety-FP cluster (6 reports, 0 acknowledgements)
+- v0.178.0-alpha.4+
+- GPT-6.3 Astra behaviour regression fix (#67342)
+- Plan mode blocking-question fix (#67354)
+- Linux Desktop custom MCP fix (#67255)
+
 ---
 
 ## Article Triage — 11 December 2026 (~19:00 UTC sweep)

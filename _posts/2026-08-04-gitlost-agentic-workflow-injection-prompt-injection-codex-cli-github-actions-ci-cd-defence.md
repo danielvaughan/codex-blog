@@ -1,7 +1,7 @@
 ---
 title: "GitLost and the Agentic Workflow Injection Threat: What GitHub's Private Repository Leak Means for Your Codex CLI CI/CD Pipelines"
 date: 2026-08-04T09:00:00+00:00
-last_modified_at: 2026-12-11T21:06:07Z
+last_modified_at: 2026-12-12T03:06:19Z
 tags: ["codex-cli", "security", "prompt-injection", "github-actions", "ci-cd", "agentic-workflows", "gitlost", "supply-chain"]
 ---
 
