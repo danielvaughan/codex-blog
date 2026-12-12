@@ -1,7 +1,7 @@
 ---
 title: "codex exec --cloud in Scripts: The Flags It Refuses, How Resume Really Works, and When It Exits Non-Zero"
 date: 2026-12-10T09:00:00+00:00
-last_modified_at: 2026-12-12T09:05:30Z
+last_modified_at: 2026-12-12T10:08:46Z
 tags:
   - codex-cli
   - codex-exec

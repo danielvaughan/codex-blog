@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.175.0 Stable: codex exec --cloud, Worktree-Wide /diff, Plugin Hooks, and the End of Legacy Commands"
 date: 2026-12-09T09:00:00+00:00
-last_modified_at: 2026-12-12T09:05:30Z
+last_modified_at: 2026-12-12T10:08:46Z
 tags:
   - codex-cli
   - v0.175.0
@@ -14,8 +14,6 @@ tags:
   - tui
 copy_edited: true
 ---
-
-# Codex CLI v0.175.0 Stable: codex exec --cloud, Worktree-Wide /diff, Plugin Hooks, and the End of Legacy Commands
 
 **Release date:** 9 December 2026, 01:53 UTC
 **Version:** rust-v0.175.0 stable

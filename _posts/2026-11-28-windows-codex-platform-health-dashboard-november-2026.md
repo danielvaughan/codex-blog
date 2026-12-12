@@ -1,7 +1,7 @@
 ---
 title: "Windows Codex Platform Health Dashboard — November 2026"
 date: 2026-11-28T23:00:00+00:00
-last_modified_at: 2026-12-12T09:05:30Z
+last_modified_at: 2026-12-12T10:08:46Z
 tags:
   - codex-cli
   - windows
