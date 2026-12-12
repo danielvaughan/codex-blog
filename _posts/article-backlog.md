@@ -1,10 +1,45 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-12T10:08:46Z
+last_modified_at: 2026-12-12T11:06:22Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 12 December 2026 (~11:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,157 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts stable (2,157 articles, 123 premium, 9 root PNGs).
+- ✅ **Changelog updated** — `notes/changelog-watch.md` Dec 12 ~11:00 UTC sweep added: 15 new issues since ~09:30 UTC; capacity cluster severity escalated to CRITICAL; Windows regression cluster +2; Cloud/local project-merge backlash emerges (2 reports in 90 min); image generation moderation regression confirmed.
+
+**Key developments since ~09:30 UTC:**
+- 🔴 **Capacity cluster hits 6-day mark** — #67428 documents 21 capacity errors in a single task with stalling since Dec 6; #67435 reveals a 323-second hidden retry behind a "Working" indicator with 100% quota remaining; Pro 100 and ProMax users both affected; zero OpenAI acknowledgement.
+- 🔴 **Windows Desktop regression cluster grows** — #67441 adds MXC 0x8007000F failures on dual-boot PCs (Computer Use completely non-functional); #67434 adds Dot-chat freeze on every conversation switch; three distinct Windows Desktop failure modes now active from the Dec-9 build.
+- 🟠 **Cloud/local project-merge backlash** — #67429 and #67430 filed within 3 minutes of each other objecting to sidebar project mixing; first organised backlash against a TUI layout change since the workspace redesign.
+- 🟠 **Image generation moderation regression** — #67427 reports previously-approved prompts now rejected across both Codex and ChatGPT since Dec 11; timing aligns with GPT-6.3 Astra rollout.
+- 🟠 **Safety FP cluster confirmed on Linux** — #67440 extends the "This content can't be shown" / safety FP pattern to Debian 13 Stable; now confirmed across macOS, Windows, and Linux.
+- 🟠 **GPT-6.3 Astra missing from custom API provider model picker** — #67431; rollout incomplete for non-managed provider configurations.
+
+**Open high-priority items (updated):**
+- 🔴 **"Persistent Mode Launches, Safety Filter Kills It"** — #67402 still unpatched; write before it's resolved
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 6 Days of Silence Mean"** — #67428 + #67435 provide ideal case-study material; new UX-failure angle (silent retry)
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; opposition at page 36
+- 🔴 **Cloud/local project-merge backlash** — write before it escalates
+- 🔴 **Windows Desktop system-freeze (#67394)** — monitor for second report to confirm scope
+- 🟠 **Safety FP cluster investigation** — now 9+ flavours, confirmed cross-platform
+- 🟠 **Image generation moderation regression** — potential premium angle (Codex + ChatGPT shared filter)
+- 🟠 **v0.177.3 release note** — GPT-6.3 Astra as Bedrock/Vertex default
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+
+**Watching for:**
+- Official OpenAI response to safety FP cluster and capacity cluster (both 0 acknowledgements)
+- GPT-6.3 Astra capacity fix (stalling since Dec 6 — 6 days)
+- Windows Desktop 26.1209 fix (system-freeze + MXC error + Dot-chat freeze)
+- v0.178.0-alpha.4+
+
 ---
 
 ## Article Triage — 12 December 2026 (~10:30 UTC sweep)
