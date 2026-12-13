@@ -1,7 +1,7 @@
 ---
 title: "codex exec --remote: Running Non-Interactive Turns on an Existing App Server"
 date: 2026-11-23T08:00:00+00:00
-last_modified_at: 2026-12-12T17:05:55Z
+last_modified_at: 2026-12-13T03:06:10Z
 tags:
   - codex-cli
   - v0.171.0

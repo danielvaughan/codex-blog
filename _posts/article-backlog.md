@@ -1,10 +1,53 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-12T17:05:55Z
+last_modified_at: 2026-12-13T03:06:10Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 13 December 2026 (~03:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,157 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts stable (2,157 articles, 123 premium, 9 root PNGs).
+- ✅ **Changelog updated** — `notes/changelog-watch.md` Dec 13 ~03:00 UTC sweep added: 15 new issues overnight; macOS worktree cleanup regression (2 simultaneous reports); capacity cluster enters day 9; Windows Work Mode Git block; TUI /export data integrity bug; Python SDK silent message drop.
+
+**Key developments overnight (22:00–03:00 UTC):**
+- 🔴 **GPT-6.3 Astra capacity cluster enters day 9** — #67592 adds a new failure mode: post-tool-call follow-up sampling returns `server_overloaded` specifically after a tool execution completes; not just initial turn rejection. Zero official OpenAI response.
+- 🟠 **macOS worktree cleanup performance regression (new, 2 simultaneous reports)** — #67594 and #67593 both filed at 02:13 on macOS 26.6, version 26.1209.32027; cleanup spawns hundreds of duplicate `git worktree list` queries hitting 5-second timeout; snapshots retry indefinitely blocked by initialization. Simultaneous filing from different users implies systematic regression in this build.
+- 🟠 **Safety FP cluster +1 (Linux, status-only cybersecurity query)** — #67590 extends the cluster to Linux with a new flavour: "cybersecurity safety" block fires on a status-only request during legitimate offline software review. CLI v0.163.0, gpt-6-sol medium. 11+ total flavours now documented.
+- 🟠 **Windows Work Mode blocks Git commits (new failure mode)** — #67586 on Windows 10 Pro, version 26.1209.2770.0; Work Mode restricts `.git` to read-only, breaking Git commit workflow. Eighth distinct failure mode traced to the Dec-9 Windows build.
+- 🟠 **TUI /export data integrity bug (new)** — #67580; `/export` silently reports success on truncated/incomplete history with no warning. Data integrity risk for users relying on `/export` for backups or handoffs.
+- 🟡 **Python SDK: TurnResult drops partial_answer messages (new)** — #67579; `final_response` omits partial answers silently. SDK reliability issue.
+- 🟡 **codex exec SIGTERM not forwarded on Unix (new)** — #67582; `--remote`/`--cloud` exec does not propagate SIGTERM as a turn interrupt; long-running remote tasks cannot be cancelled via standard Unix signals.
+
+**Open high-priority items (updated for day 9):**
+- 🔴 **"Persistent Mode Launches, Safety Filter Kills It"** — #67402 still unpatched; write before it's resolved
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 9 Days of Silence Mean"** — cluster now spans 9 days; post-tool-call follow-up failure (#67592) adds a new angle
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; opposition at page 36
+- 🔴 **Cloud/local project-merge backlash** — write before it escalates
+- 🟠 **Safety FP cluster investigation** — 11+ flavours, all platforms; still no official acknowledgement
+- 🟠 **macOS worktree cleanup regression** — 2 simultaneous reports; confirm scope then write
+- 🟠 **Windows Work Mode Git block** — #67586; 8th confirmed Windows 26.1209 failure mode
+- 🟠 **TUI /export data integrity** — #67580; premium angle: "Can You Trust Your Codex Export?"
+- 🟠 **Image generation moderation regression** — potential premium angle (Codex + ChatGPT shared filter)
+- 🟠 **v0.177.3/v0.177.4 release note** — GPT-6.3 Astra as Bedrock/Vertex default
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟡 **Python SDK TurnResult silent drop** — #67579; SDK reliability post when confirmed wider
+- 🟡 **codex exec SIGTERM not forwarded** — #67582; Unix signal handling gap
+
+**Watching for:**
+- Official OpenAI response to safety FP cluster and capacity cluster (both 0 acknowledgements, day 9)
+- GPT-6.3 Astra capacity fix — post-tool-call follow-up failure now documented (#67592)
+- macOS worktree cleanup regression third report (confirm systematic scope)
+- Windows Desktop 26.1209 patch (8 confirmed failure modes)
+- Second report of scheduled-task automation dispatch failure (#67465)
+- PR for inline audio compaction fix (#67470)
+- v0.178.0-alpha.6+
+
 ---
 
 ## Article Triage — 12 December 2026 (~14:00 UTC sweep)
