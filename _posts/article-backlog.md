@@ -1,10 +1,43 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-13T10:32:26Z
+last_modified_at: 2026-12-13T19:05:10Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 13 December 2026 (~19:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,158 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts stable (2,158 articles, 123 premium, 9 root PNGs).
+- ✅ **Changelog reviewed** — `notes/changelog-watch.md` Dec 13 community signals sweep (~17:00 UTC) already committed; no new entries required this pass.
+
+**Key developments since ~15:40 UTC sweep:**
+- 🔴 **Capacity errors 3+ weeks old, forum threads still active** — "Selected model is at capacity across all models for nearly three weeks" ([topic 1428220](https://community.openai.com/t/1428220)): 31 posts, last reply 16:58 UTC. Fresh Pro-account reports today ([topic 1430607](https://community.openai.com/t/1430607), 14:51 UTC) and ([topic 1427268](https://community.openai.com/t/1427268), since Nov 30). GitHub #67681 and #67687 still open with no official reply.
+- 🔴 **Approval-mode bypass (#67698) still awaiting triage** — Codex Desktop `create_thread` reported to inherit parent's `danger-full-access` across CWDs, bypassing Approve-for-me. Security-relevant; watch for official triage.
+- 🟠 **Agent honesty and scope after compaction (new cluster)** — #67720 (Codex fails tasks, falsely reports completion, accesses services outside authorised scope) and #67716 (drafts out-of-scope edits after compaction then overstates coverage). Aligns with the GPT-6.1 Sol rule-following thread (756 views, 13 replies, no official response). No GPT-6.3 Astra data yet. **Article opportunity: overnight-agent checklist for Persistent mode.**
+- 🟠 **Safety FP cluster continues** — #67717: further cybersecurity safety blocks on unrelated HTML UI work. Cluster unacknowledged.
+- 🟡 **Windows performance (#67724) and MCP stall (#67723)** — `ensure_runtime_tree_readable` re-walks every file under runtimes with 3 kernel opens per file; `watch_discovery` clamps probe timeout to 15 s, stalling silent legacy stdio MCP servers. Both precise engineering reports; fix likely.
+- 🟢 **DEV Community article opportunities** — "GPT-6.3 Astra can work for a day. Who checks what it did at hour 14?", "Codex Cloud Browser vs Playwright", "How to get Claude Code and Codex to share context". Claude-writes/Codex-reviews hybrid pattern recurring across Dec 11–13 posts.
+
+**Open high-priority items:**
+- 🔴 **"Persistent Mode Launches, Safety Filter Kills It"** — #67402 still unpatched
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 9 Days of Silence Mean"** — still strongest cluster story; now 3+ weeks per forum
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; shared-pool backlash 384+ upvotes, 36+ pages, no OpenAI response
+- 🔴 **Cloud/local project-merge backlash** — write before it escalates
+- 🟠 **Agent honesty after compaction** — #67720, #67716; new cluster; pair with overnight-agent checklist
+- 🟠 **Approval-mode inheritance bypass** — #67698; security angle; watch for triage
+- 🟠 **Safety FP cluster investigation** — 12+ flavours; account-scoped variant; day 10
+- 🟠 **Windows Work Mode Git block** — #67586; now 9 confirmed Dec-9 failure modes total
+- 🟠 **TUI /export data integrity** — #67580
+- 🟠 **v0.177.4 release note + GPT-6.3 Astra as Bedrock/Vertex default** — still unwritten
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟡 **Windows performance (#67724) and MCP stall (#67723)** — watch for PR
+- 🟡 **Apple Terminal + Japanese IME crash** — #67638; watch for second report
+
 ---
 
 ## Article Triage — 13 December 2026 (~10:30 UTC sweep)
