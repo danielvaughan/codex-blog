@@ -2,7 +2,7 @@
 title: "Codex CLI Configuration Reference: Precedence, All Keys and Inline Overrides"
 description: "Codex CLI's behaviour is governed by a layered configuration system built on TOML files, CLI flags, environment variables, and — in enterprise environments."
 date: 2026-04-08T08:00:00+00:00
-last_modified_at: 2026-12-13T03:15:53Z
+last_modified_at: 2026-12-13T07:08:25Z
 tags:
   - reference
   - config-toml

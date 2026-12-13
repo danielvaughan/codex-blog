@@ -1,7 +1,7 @@
 ---
 title: "Three Terminals Meet the Editor: Codex CLI vs Claude Code vs Gemini CLI vs Cursor"
 date: 2026-04-19T00:00:00+00:00
-last_modified_at: 2026-12-13T03:15:53Z
+last_modified_at: 2026-12-13T07:08:25Z
 tags:
   - codex-cli
   - claude-code

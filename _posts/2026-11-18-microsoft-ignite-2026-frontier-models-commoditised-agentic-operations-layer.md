@@ -1,7 +1,7 @@
 ---
 title: "The Agentic Operations Layer: What Microsoft Ignite 2026 Signals for Enterprise AI"
 date: 2026-11-18T00:00:00+00:00
-last_modified_at: 2026-12-13T03:15:53Z
+last_modified_at: 2026-12-13T07:08:25Z
 tags:
   - microsoft-ignite
   - enterprise

@@ -1,7 +1,7 @@
 ---
 title: "Guardian v2 vs. GPT-6.1 Sol: Enforcing AGENTS.md at the System Level"
 date: 2026-10-29T08:00:00+00:00
-last_modified_at: 2026-12-13T03:15:53Z
+last_modified_at: 2026-12-13T07:08:25Z
 parent: "Articles"
 nav_order: 1210
 tags:
