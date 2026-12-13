@@ -1,10 +1,47 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-13T07:08:25Z
+last_modified_at: 2026-12-13T09:07:03Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 13 December 2026 (~10:30 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,158 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; counts stable (2,158 articles, 123 premium, 9 root PNGs).
+- ✅ **Changelog updated** — `notes/changelog-watch.md` Dec 13 ~10:30 UTC sweep added: 8 new issues and 2 PRs since 09:30 UTC; safety FP cluster extends to 12+ flavours with account-scoped variant (#67637); Apple Terminal + Japanese IME crash first reported (#67638); Windows Docker interrupt adds 9th confirmed Windows Dec-9 failure mode (#67639); billing audit gap (#67633); MCP login server name autocomplete PR merged (#67641).
+
+**Key developments since 09:30 UTC:**
+- 🟠 **Safety FP cluster reaches 12+ flavours (account-scoped variant)** — #67637 (08:33): the safety block now documented as firing on a per-account basis with identical prompts succeeding from other accounts; extends the trigger dimensions to account routing alongside prompt content and platform. Still zero official OpenAI acknowledgement.
+- 🟠 **Apple Terminal + Japanese IME crash (new, first IME crash in repo)** — #67638 (08:43): crash fires specifically when an approval prompt appears during active kana/kanji IME composition in Apple Terminal; not reproduced in iTerm2 or Kitty. New platform-specific crash category.
+- 🟠 **Windows Dec-9 build cluster: Docker Desktop interrupt (9th failure mode)** — #67639 (08:45): Codex Store background updates interrupt active Docker Desktop containers; ninth confirmed distinct failure mode in the Dec-9 Windows build. No patch timeline.
+- 🟡 **Billing audit gap** — #67633 (08:15): promotional usage reset with no audit record; watch for second report before writing.
+- 🟡 **PRs merged**: #67641 (MCP login server name autocomplete in TUI), #67635 (Cloud thread preloading in agents overview).
+
+**Open high-priority items (unchanged):**
+- 🔴 **"Persistent Mode Launches, Safety Filter Kills It"** — #67402 still unpatched
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 9 Days of Silence Mean"** — still strongest cluster story
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+- 🔴 **Cloud/local project-merge backlash** — write before it escalates
+- 🟠 **Safety FP cluster investigation** — 12+ flavours now; account-scoped variant new
+- 🟠 **Windows Work Mode Git block** — #67586; now 9 confirmed Dec-9 failure modes total
+- 🟠 **TUI /export data integrity** — #67580
+- 🟠 **v0.177.3/v0.177.4 release note** — GPT-6.3 Astra as Bedrock/Vertex default
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟡 **Apple Terminal + Japanese IME crash** — #67638; watch for second report
+- 🟡 **Windows Docker interrupt** — #67639; ninth failure mode; watch for patch acknowledgement
+
+**Watching for:**
+- Third macOS worktree cleanup report (confirm systematic scope)
+- Official response to safety FP cluster (12+ flavours, 0 acknowledgements)
+- Official response to capacity cluster (day 9)
+- Windows Full Access revert (#67631) patch
+- Docker Desktop interrupt workaround (#67639)
+
 ---
 
 ## Article Triage — 13 December 2026 (~03:00 UTC sweep)

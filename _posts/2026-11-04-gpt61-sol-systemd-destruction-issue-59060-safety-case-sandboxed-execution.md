@@ -1,7 +1,7 @@
 ---
 title: "GPT-6.1 Sol Destroyed My Systemd: The Safety Case for Sandboxed Codex Execution"
 date: 2026-11-04T09:00:00+00:00
-last_modified_at: 2026-12-13T07:08:25Z
+last_modified_at: 2026-12-13T09:07:03Z
 parent: "Articles"
 nav_order: 1215
 tags:
