@@ -1,7 +1,7 @@
 ---
 title: "Codex's OpenTelemetry Gateway Exporter: What `exporter = \"gateway\"` Requires, and What the Backlog Idea Got Wrong"
 date: 2026-12-13T09:00:00+00:00
-last_modified_at: 2026-12-13T09:07:03Z
+last_modified_at: 2026-12-13T10:07:03Z
 tags:
   - codex-cli
   - opentelemetry
@@ -10,6 +10,7 @@ tags:
   - enterprise
   - oauth
   - source-reading
+copy_edited: true
 ---
 
 The backlog idea for this article described v0.177.0's OpenTelemetry change as "no local collector needed", a gateway "configured via `codex.toml` with an endpoint URL and optional headers", and a worked Grafana Cloud setup. The source says something different. The new `gateway` exporter is not a generic managed endpoint you point at. It sends telemetry only to a managed inference gateway that an administrator has enrolled, and it authenticates with that gateway's saved OAuth login.[^1][^2] I read `openai/codex` at commit `cc9222fb04` (`origin/main`, 13 December 2026), mainly the commit for pull request #66513, which I could read in full.[^1][^3] The checkout had no usable working tree, so I read files with `git show`. Nothing was run, and I did not read the documentation site.
@@ -52,7 +53,7 @@ The export is always binary OTLP over HTTP (`OtelHttpProtocol::Binary`) with no 
 
 Three safeguards come from the pull request text:[^1]
 
-- Requests "bind the credential to the configured signal endpoint", and the `GatewayAuth` struct carries that endpoint, and the unit test asserts `auth.endpoint == endpoint`.[^2][^9]
+- Requests "bind the credential to the configured signal endpoint"; the `GatewayAuth` struct carries that endpoint, and the unit test asserts `auth.endpoint == endpoint`.[^2][^9]
 - Redirects are disabled for these requests, so a redirect cannot carry the credential elsewhere.[^1]
 - The credential header is whatever the enrolment configured. The test uses `X-Gateway-Authorization` with the `Bearer` scheme; the default and custom header cases are both covered by the added tests.[^1][^9]
 
@@ -72,13 +73,13 @@ sequenceDiagram
     T->>G: same batch, once more
 ```
 
-`OAuthSessionManager` implements a new `GatewayTokenProvider` trait. Its `access_token` method first calls `without_interactive_login()`, so a background exporter never opens a sign-in prompt. If no token was rejected it resolves the current one; if the previous one was rejected it calls `refresh_access_token` with that token.[^11] The pull request describes the effect: background exports "can refresh the credential and replay the same batch once after an HTTP 401".[^1] Tests cover that replay for identical log, metric and trace batches with default and custom authorization headers.[^1]
+`OAuthSessionManager` implements a new `GatewayTokenProvider` trait. Its `access_token` method first calls `without_interactive_login()`, so a background exporter never opens a sign-in prompt. If no token was rejected, it resolves the current one; if the previous one was rejected, it calls `refresh_access_token` with that token.[^11] The pull request describes the effect: background exports "can refresh the credential and replay the same batch once after an HTTP 401".[^1] Tests cover that replay for identical log, metric and trace batches with default and custom authorization headers.[^1]
 
 I did not read the exporter code that performs the replay (it is in `codex-otel`), so "once" rests on the pull request description, not on code I inspected.
 
 ## Startup order: the signal stays off until discovery finishes
 
-The app server can start with local requirements alone so an operator can sign in or repair a failed discovery. In that state `resolve_gateway` returns `None` and the signal is `OtelExporter::None`. The code comment says "Never fall back to another exporter."[^2] A new watcher, `pending_gateway` in `app-server/src/otel_reloader.rs`, waits until the cloud configuration policy becomes active, then rebuilds the provider, swaps the logger layer, and shuts down the old provider on a blocking task.[^12] It logs `codex.app_server.otel_reloaded` when it succeeds, and `failed to reload telemetry config` or `failed to rebuild telemetry exporters` as warnings when it does not.[^12]
+The app server can start with local requirements alone, so an operator can sign in or repair a failed discovery. In that state, `resolve_gateway` returns `None` and the signal is `OtelExporter::None`. The code comment says "Never fall back to another exporter."[^2] A new watcher, `pending_gateway` in `app-server/src/otel_reloader.rs`, waits until the cloud configuration policy becomes active, then rebuilds the provider, swaps the logger layer, and shuts down the old provider on a blocking task.[^12] It logs `codex.app_server.otel_reloaded` when it succeeds, and `failed to reload telemetry config` or `failed to rebuild telemetry exporters` as warnings when it does not.[^12]
 
 The practical reading: telemetry for the first moments of a session, before enrolment discovery completes, is not sent to a fallback destination. I did not check whether it is buffered; the diff does not show that.
 
@@ -86,10 +87,10 @@ The practical reading: telemetry for the first moments of a session, before enro
 
 The source suggests a conservative design, with content logging separate from the exporter choice:
 
-- `log_user_prompt` defaults to `false`; `log_agent_responses` and `log_guardian_assessments` default to `false` too, and the two latter are capped at 64 KiB.[^5]
+- `log_user_prompt` defaults to `false`; `log_agent_responses` and `log_guardian_assessments` default to `false` too, and the latter two are capped at 64 KiB.[^5]
 - Those two opt-ins take effect only with an explicit OTLP log destination. #66513 made `Gateway` count as one through a new `is_explicit_otlp` helper, alongside `OtlpHttp` and `OtlpGrpc`; `None` and `Statsig` do not.[^13]
 
-That means switching logs to `"gateway"` makes the gateway a valid destination for response text if `log_agent_responses = true` is also set. Without that second flag the exporter choice alone does not turn it on.[^13] Other `[otel]` fields in the same struct include `environment` (default `dev`), `span_attributes`, `tracestate`, `log_sse_deltas` (default `true`) and `tool_result`.[^5] The source also says repository-local configuration cannot set OTel options, so these belong in the user or managed layer.[^5]
+That means switching logs to `"gateway"` makes the gateway a valid destination for response text if `log_agent_responses = true` is also set. Without that second flag, the exporter choice alone does not turn it on.[^13] Other `[otel]` fields in the same struct include `environment` (default `dev`), `span_attributes`, `tracestate`, `log_sse_deltas` (default `true`) and `tool_result`.[^5] The source also says repository-local configuration cannot set OTel options, so these belong in the user or managed layer.[^5]
 
 ## What this means for a team
 
