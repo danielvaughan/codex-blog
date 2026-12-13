@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.177.0 Stable: Plugin Search, Conversation Switching, Vim Counts, and OTel Gateway"
 date: 2026-12-11T01:00:00+00:00
-last_modified_at: 2026-12-13T03:06:10Z
+last_modified_at: 2026-12-13T03:15:53Z
 tags:
   - codex-cli
   - v0.177.0
@@ -18,7 +18,7 @@ copy_edited: true
 **Release date:** 11 December 2026, 00:32 UTC
 **Version:** rust-v0.177.0 stable
 **Previous stable:** rust-v0.176.0 (10 December 2026, 19:52 UTC)
-**Note:** v0.176.0 carries a known SIGILL regression on pre-Haswell / non-AVX x86-64 CPUs (Sandy Bridge, Ivy Bridge). Users on those CPUs should upgrade to v0.177.0 immediately.
+**Note:** v0.176.0 and v0.177.0 carry a known SIGILL regression on pre-Haswell / non-BMI2 x86-64 CPUs (Sandy Bridge, Ivy Bridge — these CPUs have AVX but lack BMI2/SHLX). Users on those CPUs should upgrade to v0.177.1 or later immediately (fix confirmed in rust-v0.177.1, released 11 December 2026, 05:52 UTC).
 
 ---
 
@@ -82,11 +82,11 @@ Related gateway work also merged in this cycle:
 
 ## v0.176.0 SIGILL Regression — What You Need to Know
 
-v0.176.0 (released 10 December 2026, 19:52 UTC) introduced a SIGILL crash on x86-64 CPUs that pre-date Haswell — specifically CPUs that lack AVX or BMI2/SHLX support. Affected hardware includes Sandy Bridge and Ivy Bridge processors (GitHub issues #67000, #66990, #66984).
+v0.176.0 (released 10 December 2026, 19:52 UTC) introduced a SIGILL crash on x86-64 CPUs that pre-date Haswell — specifically CPUs that lack BMI2/SHLX support. Sandy Bridge and Ivy Bridge processors have AVX but not AVX2 or BMI2, making them vulnerable; the faulting instruction is SHLX (GitHub issues #67000, #66990, #66984). v0.177.0 also carries the regression — the fix was not yet included at the time v0.177.0 was published.
 
-PR #66998 ("Preserve baseline x86-64 compatibility for Linux musl releases") was merged at 00:28 UTC on 11 December 2026 — four minutes before v0.177.0 was published. The PR is not listed in the v0.177.0 changelog. Whether the fix is included in v0.177.0 is unconfirmed at the time of writing.
+PR #66998 ("Preserve baseline x86-64 compatibility for Linux musl releases") was merged at 00:28 UTC on 11 December 2026 — four minutes before v0.177.0 was published at 00:32 UTC. The fix is confirmed absent from v0.177.0 and present in **rust-v0.176.1** (released 11 December 2026, 04:46 UTC), **rust-v0.177.1** (released 11 December 2026, 05:52 UTC), and rust-v0.178.0-alpha.3+.
 
-If you are running Codex on a pre-Haswell x86-64 machine and v0.177.0 still crashes with SIGILL, the fix may land in a v0.177.1 patch or v0.178.0. Watch issue #66998 for confirmation.
+If you are running Codex on a pre-Haswell x86-64 machine, upgrade to v0.177.1 (or v0.176.1) to resolve the crash.
 
 ---
 
