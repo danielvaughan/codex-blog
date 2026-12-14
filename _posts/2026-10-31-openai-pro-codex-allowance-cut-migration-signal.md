@@ -1,7 +1,7 @@
 ---
 title: "OpenAI Halves Pro Codex Allowance: The Trigger Developers Were Waiting For"
 date: 2026-10-31T09:30:00+00:00
-last_modified_at: 2026-12-14T10:07:42Z
+last_modified_at: 2026-12-14T11:04:04Z
 tags:
   - codex-cli
   - pricing

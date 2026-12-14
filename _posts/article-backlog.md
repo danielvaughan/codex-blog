@@ -1,10 +1,46 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-14T10:07:42Z
+last_modified_at: 2026-12-14T11:04:04Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 14 December 2026 (~11:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,159 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; no new articles since ~09:30 UTC sweep; counts stable.
+- ✅ **GitHub issues reviewed** — 13 new issues filed since ~09:30 UTC (up to #67895).
+
+**New signals since ~09:30 UTC sweep:**
+- 🔴 **Safety FP cluster reinforced — now hitting read-only engineering reviews (#67894)** — Astra cyber-policy blocks during read-only engineering reviews (feedback uploaded). Safety FP day 11+; cluster now spans EDA/HDL, C++ firmware, cybersecurity tooling, debugging, and engineering reviews. Still zero official acknowledgement.
+- 🟠 **Windows model availability regression (#67886, since Dec 9)** — Only GPT-5.6 Luna appearing in Work and Codex Desktop on Windows while web and CLI show Sol and Astra. NEW regression cluster forming; 5-day regression with no fix.
+- 🟠 **Windows sandbox service failure on Windows 10 (#67892)** — `CodexSandboxService` stuck `START_PENDING` (PID 0, `sc start 87`), activation timeout `0x800705B4`. Correlated with damaged servicing stack. Extension of Windows stability cluster.
+- 🟠 **Cloud task environment bug: Sites workflow helper missing (#67890)** — Workflow helper gone from refreshed Cloud task environment; affects automation users.
+- 🟡 **[Dots] Feature: saved prompts and custom slash commands (#67895)** — Feature request; Dots product direction signal.
+- 🟡 **Excessive baseline input-token overhead in CLI (#67889)** — Feature request to reduce overhead; tokenomics angle for power users.
+- 🟡 **WebM/no-audio-track transcription failure (#67887)** — Desktop fails on WebM files with no audio track; edge-case media regression.
+- 🟢 **[macOS] New chats in local projects don't show selected mode before first message (#67882)** — UX polish issue; local project onboarding gap.
+
+**Updated open high-priority items:**
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — NEW; most urgent regression story
+- 🔴 **"Persistent Mode Launches, Safety Filter Kills It"** — #67402 still unpatched; Daybreak day 11+ now reinforced by #67894 (read-only engineering reviews)
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 9+ Days of Silence Mean"** — megathread now 1,067 replies; multi-model; strongest cluster story
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; shared-pool backlash 384+ upvotes
+- 🔴 **Cloud/local project-merge backlash** — write before it escalates
+- 🟠 **Windows model availability regression** — NEW; Luna-only on Windows since Dec 9; 5 days old; write soon
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass (#67698)** — security angle; still awaiting triage
+- 🟠 **Safety FP cluster investigation** — 12+ flavours, 4+ workflow categories, day 11; strongest long-term platform quality story
+- 🟠 **Windows Work Mode Git block** — 9 confirmed failure modes
+- 🟠 **v0.177.4 release note + GPT-6.3 Astra as Bedrock/Vertex default** — still unwritten
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟡 **Linux desktop app — Codex implications** — high traffic; write while hot
+- 🟡 **Astra quota arithmetic explainer** — Astra ~1.4× token burn; demystifies the "3× reset" math
+
 ---
 
 ## Article Triage — 14 December 2026 (~12:00 UTC sweep)
