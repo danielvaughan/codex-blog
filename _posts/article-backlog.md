@@ -1,10 +1,48 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-14T11:04:04Z
+last_modified_at: 2026-12-14T19:05:06Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 14 December 2026 (~18:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,159 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; working tree stable; counts unchanged since ~12:00 UTC sweep.
+- ✅ **Changelog reviewed** — Dec 14 sweeps at ~13:00, ~15:00, community signals, and ~17:00 UTC all committed to `notes/changelog-watch.md`; no new changelog entry required this pass.
+
+**Key developments since ~12:00 UTC sweep (synthesised across four sweeps):**
+- 🔴 **Astra quota mis-billing CONFIRMED (#67942)** — measured at 1.06× weekly-limit cost per token; Help Center documents ~0.33×. Confirmed on both $500 and $200 accounts. NEW article opportunity: **"What Astra Really Costs Per Task"** — community now has numbers; topic is time-pressured.
+- 🔴 **Safety FP / Daybreak cluster now terminating long-running Persistent sessions (#67961)** — `cyber_policy` false positive killed a 9-hour Persistent Mode mathematical research task (Yu-Gi-Oh! Turing completeness). Day 11+. Cluster has now broken EDA/HDL, C++ firmware, cybersecurity tooling, debugging, engineering reviews, and pure maths research. Zero official acknowledgement. NEW article opportunity: **"When the Safety Filter Kills Your 9-Hour Run"**.
+- 🔴 **Credits-disappearing cluster forming (#67929)** — ChatGPT credits vanished Dec 14 without corresponding usage; forum thread ["You've hit your usage limit…"](https://community.openai.com/t/1431257) active; second distinct billing-integrity cluster alongside Astra mis-billing.
+- 🔴 **Capacity errors confirmed across all model families** — community forum case #22749001 reports "at capacity" across all Codex models with 0% usage; thread ["Selected model is at capacity for nearly three weeks"](https://community.openai.com/t/1428220): 923 views, 39 posts; gpt-6.2-sol thread: 1,443 views, 33 posts. GitHub #43337 (94 comments) and #64618 (80 comments) still open. No official response in any thread.
+- 🟠 **Windows turn-diff disk exhaustion (#67949, #67924)** — #67949: 7.6 GiB of Git objects accumulated on Windows system drive; #67924 (macOS): 69,207 unreachable loose blobs. Forum: ["52 GB of Git data left in macOS home directory"](https://community.openai.com/t/1431163). Three independent reports of same symptom in a day with disk-space impact. Watch for fix or advisory.
+- 🟠 **AGENTS.md injection regression (#67950)** — transient `AGENTS.md` read failure on session resume injected as "instructions no longer apply"; never recovers without restart. Affects overnight-agent workflows.
+- 🟠 **MessagePort crash (#67926)** — Desktop crash associated with 427.88 MiB of queued follow-ups.
+- 🟠 **macOS Computer Use `noWindowsAvailable` after reboot (#67931)** — Finder and Safari coordinate clicks fail after macOS reboot; regression in 26.5.2.
+- 🟡 **7 PRs merged between 15:00–17:00 UTC** — Highlights: #67933 (fresh approval required for command retries outside sandbox), #67955 (MCP resource tools deferred for opt-in models), #67936 (auto-close Command Center after chat switch), #67964 (stop retrying when stronger sign-in required).
+- 🟡 **Guardian v3 multi-agent security review docs (#67916, 13:09 UTC)** — clarifies coordination between agents in Guardian v3 framework; relevant to multi-agent orchestration article pipeline.
+
+**Updated open high-priority items:**
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten; now also compounded by Safety FP (#67961)
+- 🔴 **"What Astra Really Costs Per Task"** — NEW; mis-billing confirmed; write immediately
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — NEW; Safety FP day 11+ + Persistent Mode; write immediately
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 9+ Days of Silence Mean"** — still strongest cluster story; 3+ weeks, all model families
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; 384+ upvotes
+- 🔴 **Cloud/local project-merge backlash** — write before it escalates
+- 🟠 **Windows model availability regression** — Luna-only on Windows since Dec 9; now 5 days old
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass (#67698)** — security angle; still awaiting triage
+- 🟠 **Windows Work Mode Git block** — 9 confirmed failure modes
+- 🟠 **v0.177.4 release note + GPT-6.3 Astra as Bedrock/Vertex default** — still unwritten
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟡 **Linux desktop app — Codex implications** — high traffic; write while hot
+- 🟡 **Astra quota arithmetic explainer** — now has measured data; bump to 🟠
+
 ---
 
 ## Article Triage — 14 December 2026 (~11:00 UTC sweep)
