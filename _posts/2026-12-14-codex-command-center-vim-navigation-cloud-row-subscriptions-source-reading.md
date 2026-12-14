@@ -1,7 +1,7 @@
 ---
 title: "Codex Command Center: Vim Navigation and Visible-Row Cloud Subscriptions, What Two Pull Requests Change"
 date: 2026-12-14T09:00:00+00:00
-last_modified_at: 2026-12-14T09:03:53Z
+last_modified_at: 2026-12-14T10:07:42Z
 tags:
   - codex-cli
   - command-center
@@ -17,9 +17,9 @@ The backlog idea for this article was a tour of the Agent Command Center that le
 
 ## Vim motions: `h` in, `l` open
 
-The commit message for #67617 states the behaviour: "In Vim Normal mode, use `h` from an empty prompt to focus the Command Center and `l` to open the highlighted task. Also allow navigation from read-only prompts when Vim is enabled."[^2] Before the change the only entry key was the plain Left arrow, and a function `agents_navigation_key_available()` checked whether the editor's `move_left` binding included it.[^3]
+The commit message for #67617 states the behaviour: "In Vim Normal mode, use `h` from an empty prompt to focus the Command Center and `l` to open the highlighted task. Also allow navigation from read-only prompts when Vim is enabled."[^2] Before the change, the only entry key was the plain Left arrow, and a function `agents_navigation_key_available()` checked whether the editor's `move_left` binding included it.[^3]
 
-The new version takes the pressed key and decides per key. In Vim Normal mode it accepts whatever is bound to `vim_normal.move_left`. A draft in the prompt, a transient input surface or an explicit editor remap still takes precedence, as the file's header comment says.[^3] Keys bound to the composer's submit, queue, shortcut-toggle and history-search actions are refused, so `h` cannot steal a binding the user set.[^3] In Insert mode with a frozen editor, only non-conflicting Vim motions are added and editor-only shortcuts such as `Ctrl+B` are not imported.[^3]
+The new version takes the pressed key and decides per key. In Vim Normal mode, it accepts whatever is bound to `vim_normal.move_left`. A draft in the prompt, a transient input surface or an explicit editor remap still takes precedence, as the file's header comment says.[^3] Keys bound to the composer's submit, queue, shortcut-toggle and history-search actions are refused, so `h` cannot steal a binding the user set.[^3] In Insert mode with a frozen editor, only non-conflicting Vim motions are added and editor-only shortcuts such as `Ctrl+B` are not imported.[^3]
 
 Inside the Command Center, a new file `keymap/navigation.rs` imports the Vim "move right" motions as extra "open" bindings. It skips Left and Right, Tab, Shift-Tab, `?` and Backspace without a modifier, any key already bound to a list action, and any key the Command Center reserves for its own shortcuts.[^4] The author's comment: "Only Right opens a task. Never import Left as a no-op over a native shortcut."[^4]
 
@@ -35,7 +35,7 @@ The code does this in two places. When the Command Center opens from a key other
 
 #67365 changes which Cloud tasks the Command Center listens to. Its description: "Use the task titles rendered in Command Center to select read-only Cloud subscriptions. Prioritize the highlighted task and keep a conversation that's still opening at the front of the list even if it scrolls out of view."[^1]
 
-The mechanism is in the render code. A row counts as visible only if it has room for a status icon (`rect.width > 2`), has no connection notice, is not archived and belongs to a backend. The highlighted row is moved to the front of the `rendered_threads` list, and the others are appended once.[^9] A new file `cloud_rows.rs` ("Maintain read-only Cloud subscriptions for the rows visible in Command Center") takes that list, puts a Cloud conversation that is still connecting first, drops rows that are archived, pending archive, removed or side threads, and passes the result to `set_visible_threads`.[^10] When a row leaves the list its preview is discarded, and a connecting view with no unsent input and no event store is removed.[^10]
+The mechanism is in the render code. A row counts as visible only if it has room for a status icon (`rect.width > 2`), has no connection notice, is not archived and belongs to a backend. The highlighted row is moved to the front of the `rendered_threads` list, and the others are appended once.[^9] A new file `cloud_rows.rs` ("Maintain read-only Cloud subscriptions for the rows visible in Command Center") takes that list, puts a Cloud conversation that is still connecting first, drops rows that are archived, pending archive, removed or side threads, and passes the result to `set_visible_threads`.[^10] When a row leaves the list, its preview is discarded, and a connecting view with no unsent input and no event store is removed.[^10]
 
 Two behaviours the description names: while a Cloud conversation is connecting, you can scroll the preview history without adding it to scrollback or exports, and unsent drafts survive a failed connection.[^1] The code also guards against stale logins: if the model catalog is no longer current, previews are cleared and the user is told "Cloud connection changed. Reopen Codex to continue." or, after a sign-in change, "Cloud sign-in changed. Sign in again and reopen Codex."[^10] A preload now returns nothing if a task's `updated_at` or `recency_at` has moved since the preview was fetched.[^11]
 
