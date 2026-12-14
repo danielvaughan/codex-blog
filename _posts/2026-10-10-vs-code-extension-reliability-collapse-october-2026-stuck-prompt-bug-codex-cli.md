@@ -3,7 +3,7 @@ title: "VS Code Extension Reliability Collapse: What the October 2026 Stuck-Prom
 parent: "Articles"
 nav_order: 1176
 date: 2026-10-10T07:00:00+00:00
-last_modified_at: 2026-12-13T19:05:10Z
+last_modified_at: 2026-12-14T03:13:48Z
 tags: ["codex-cli", "vs-code", "ide-integration", "reliability", "debugging", "architecture", "windows", "v0.162.0", "developer-experience"]
 copy_edited: true
 ---

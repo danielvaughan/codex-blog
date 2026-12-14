@@ -1,7 +1,7 @@
 ---
 title: "Codex's OpenTelemetry Gateway Exporter: What `exporter = \"gateway\"` Requires, and What the Backlog Idea Got Wrong"
 date: 2026-12-13T09:00:00+00:00
-last_modified_at: 2026-12-13T19:05:10Z
+last_modified_at: 2026-12-14T03:13:48Z
 tags:
   - codex-cli
   - opentelemetry
@@ -108,7 +108,7 @@ That means switching logs to `"gateway"` makes the gateway a valid destination f
 
 ## Sources
 
-[^1]: Commit `ffa343fa9f`, "Export OpenTelemetry signals through the managed gateway (#66513)", 8 December 2026: https://github.com/openai/codex/pull/66513
+[^1]: Commit `ffa343fa9f`, "Export OpenTelemetry signals through the managed gateway (#66513)", 9 December 2026: https://github.com/openai/codex/pull/66513
 [^2]: `core/src/otel_init.rs`, `GatewayExporter::for_signal`, `resolve_gateway`, `build_provider`, in the diff of #66513: https://github.com/openai/codex/pull/66513/files
 [^3]: Source read in the `openai/codex` repository at `cc9222fb04` (`origin/main`, 13 December 2026); files read with `git show`.
 [^4]: `core/config.schema.json`, new `"gateway"` enum value for the OTel exporter kind, in the diff of #66513.
