@@ -1,7 +1,7 @@
 ---
 title: "Codex Remote GA: Mobile Approvals, QR Pairing, and the Four-Plane Governance Model for Enterprise Agent Workflows"
 date: 2026-07-14T09:00:00+00:00
-last_modified_at: 2026-12-14T03:13:48Z
+last_modified_at: 2026-12-14T07:07:51Z
 tags: ["codex-cli", "codex-remote", "mobile-approvals", "qr-pairing", "enterprise", "governance", "remote-connections", "digitalocean", "security", "ssh"]
 ---
 

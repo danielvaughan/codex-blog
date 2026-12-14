@@ -2,7 +2,7 @@
 title: "Codex CLI as a Unix Pipeline Citizen: stdin, JSONL Streams, and Structured Output"
 description: "Most coverage of Codex CLI focuses on the interactive TUI — the conversational loop where you type a prompt and watch the agent work. But codex exec turns."
 date: 2026-04-01T08:00:00+00:00
-last_modified_at: 2026-12-14T03:13:48Z
+last_modified_at: 2026-12-14T07:07:51Z
 tags:
   - ci-cd
   - automation

@@ -1,7 +1,7 @@
 ---
 title: "Phantom Guardrails: When Self-Improving Agents Fabricate Safety Rules — and How to Defend Your Codex CLI Instruction Stack"
 date: 2026-07-17T09:00:00+00:00
-last_modified_at: 2026-12-14T03:13:48Z
+last_modified_at: 2026-12-14T07:07:51Z
 tags: ["codex-cli", "agents-md", "phantom-guardrails", "self-improving-agents", "guardian", "pretooluse", "posttooluse", "instruction-hygiene", "warrant-aware-acceptance", "rule-accumulation"]
 ---
 

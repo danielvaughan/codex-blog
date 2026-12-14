@@ -1,7 +1,7 @@
 ---
 title: "Signal or Noise? What WebDev-Skills-Bench Teaches Us About Calibrating Your Codex CLI AGENTS.md"
 date: 2026-08-26T09:00:00+00:00
-last_modified_at: 2026-12-14T03:13:48Z
+last_modified_at: 2026-12-14T07:07:51Z
 tags: ["codex-cli", "agents-md", "skills", "benchmarks", "context-management", "performance", "calibration"]
 ---
 

@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1102
 title: "HarnessDev: What Happens When an LLM Builds Its Own Agent Harness — and Why Codex CLI's Engineering Still Wins"
 date: 2026-09-02T18:00:00+00:00
-last_modified_at: 2026-12-14T03:13:48Z
+last_modified_at: 2026-12-14T07:07:51Z
 tags: ["codex-cli", "harness-engineering", "benchmarks", "research", "architecture", "evaluation", "terminal-bench", "swe-bench"]
 ---
 
