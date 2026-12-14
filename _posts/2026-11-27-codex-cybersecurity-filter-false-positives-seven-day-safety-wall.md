@@ -1,7 +1,7 @@
 ---
 title: "The Seven-Day Safety Wall: How Codex's Cybersecurity Filter Is Blocking Legitimate Developer Work"
 date: 2026-11-27T10:00:00+00:00
-last_modified_at: 2026-12-14T07:08:33Z
+last_modified_at: 2026-12-14T09:03:53Z
 tags:
   - codex-cli
   - safety

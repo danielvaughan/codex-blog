@@ -1,10 +1,50 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-14T07:08:33Z
+last_modified_at: 2026-12-14T09:03:53Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 14 December 2026 (~12:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,159 articles, 123 premium. Sketchnotes: 9 root PNGs.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; 1 new article added today (`2026-12-14-codex-command-center-vim-navigation-cloud-row-subscriptions-source-reading.md`); counts updated (2,159 articles, 123 premium, 9 root PNGs).
+- ✅ **Changelog reviewed** — Dec 14 sweeps at 02:00, 05:30, 07:10, and 09:30 UTC all committed; no new changelog entry required this pass.
+
+**Key developments since Dec 13 ~19:00 UTC (synthesised across 4 sweeps):**
+- 🔴 **Persistent Mode "Request blocked" regression (#67815) — 84% failure rate on GPT-6.3 Astra** — NEW MAJOR regression. Persistent Mode nearly unusable on Astra. No official response yet. **Article opportunity: "Persistent Mode on Astra: When 84% of Turns Say Request Blocked".**
+- 🔴 **Multi-model capacity crisis deepens (#67846, megathread 1,067 replies)** — `server_is_overloaded` and "at capacity" now confirmed across CLI, Desktop, and multiple model families. Workaround: use full versioned model ID (`gpt-6.2-sol-20261101`) instead of alias. GitHub #67681 and #67687 still without official reply.
+- 🔴 **Safety FP / Daybreak cluster day 11+ (12+ reports, now 3+ workflow categories)** — expanded to EDA/HDL hardware verification (#67860), C++ ESP32 firmware (#67820), cybersecurity tooling (#67851), and routine debugging (#67857). Still zero official acknowledgement.
+- 🟠 **Windows stdio MCP regression (#67817, #67864)** — all locally-spawned stdio MCP servers fail `initialize` handshake on Windows Desktop; companion issue #67864 confirms draft marked `send:false` was subsequently submitted.
+- 🟠 **Windows Desktop stability cluster (#67835, #67841, #67850)** — stale `DynamicDependenciesInUse` hang on update; worktree creation fails due to sandbox making `.git` read-only; app-server silently exits on 0.177.4 without log output.
+- 🟠 **IME freeze cluster confirmed cross-language (#67826, #67839)** — Chinese IME interrupted by Tab-to-accept predictions (Desktop composer); Korean IME freezes CLI on macOS during interactive question dialogs. Two distinct IME failure modes in 24 hours.
+- 🟠 **`codex exec` approval gap (#67761)** — untrusted project approval dropped; one broken rule silently suppresses all tool calls. Security-relevant; awaiting triage.
+- 🟠 **Worktree accumulation (#67766)** — Codex coordinator accumulates overlapping uncommitted worktrees without integrating or pruning. New cluster pattern for multi-agent orchestration users.
+- 🟡 **Linux ChatGPT desktop app preview** — 117,859 Reddit views; biggest story of the week. Ships as AppImage; Wayland experimental; Flatpak/.deb demand high. Potential article: "Linux Gets a Codex Desktop — What It Means for the CLI."
+- 🟡 **GPT-6.3 Astra quota burn (#67824, #67825)** — Astra consumes ~1.4× tokens vs Sol (3× quota uplift nets ~2.1× effective for Astra users, not 3×); usage resets dropped from 2 to 1 silently. New quota/usage cluster forming.
+- 🟡 **ZDR Desktop regression (#67854)** — Desktop sends `store:true` for ZDR accounts → 400 error; CLI unaffected.
+- 🟢 **MXC sandbox fix merged (#67791, 01:55 UTC)** — skips empty drives and unrecognised volumes; direct fix for Windows MXC 0x80070005 cluster (5+ reports since Dec 13). Will land in next stable.
+- 🟢 **Vim-style yank motions in TUI (#67780)** — quality-of-life improvement for TUI users; small but noted.
+
+**Open high-priority items (updated):**
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — NEW; most urgent regression story
+- 🔴 **"Persistent Mode Launches, Safety Filter Kills It"** — #67402 still unpatched; now reinforced by Daybreak day 11+
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 9+ Days of Silence Mean"** — megathread now 1,067 replies; multi-model; still strongest cluster story
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; shared-pool backlash 384+ upvotes
+- 🔴 **Cloud/local project-merge backlash** — write before it escalates
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass (#67698)** — security angle; still awaiting triage
+- 🟠 **Safety FP cluster investigation** — 12+ flavours, 3+ workflow categories, day 11; strongest long-term platform quality story
+- 🟠 **Windows Work Mode Git block** — 9 confirmed failure modes
+- 🟠 **v0.177.4 release note + GPT-6.3 Astra as Bedrock/Vertex default** — still unwritten
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+- 🟡 **Linux desktop app — Codex implications** — high traffic; write while hot
+- 🟡 **Astra quota arithmetic explainer** — Astra ~1.4× token burn; demystifies the "3× reset" math
+
 ---
 
 ## Article Triage — 13 December 2026 (~19:00 UTC sweep)

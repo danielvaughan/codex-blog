@@ -6,7 +6,7 @@ timestamp: 2026-04-11T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-11-codex-worktree-lifecycle-app-vs-cli"
 tags: ["worktree", "codex-app", "lifecycle", "cleanup", "workspace", "parallel-agents"]
 date: 2026-04-11T09:00:00+00:00
-last_modified_at: 2026-12-14T07:08:33Z
+last_modified_at: 2026-12-14T09:03:53Z
 ---
 # Codex CLI Worktree Lifecycle: App vs CLI Worktree Management
 

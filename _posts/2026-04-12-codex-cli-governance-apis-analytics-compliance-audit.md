@@ -6,7 +6,7 @@ timestamp: 2026-04-12T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-12-codex-cli-governance-apis-analytics-compliance-audit"
 tags: ["governance", "analytics-api", "compliance-api", "audit-trail", "enterprise", "privacy", "telemetry", "managed-configuration", "observability"]
 date: 2026-04-12T09:00:00+00:00
-last_modified_at: 2026-12-14T07:08:33Z
+last_modified_at: 2026-12-14T09:03:53Z
 ---
 # Codex CLI Governance APIs: Analytics Dashboard, Compliance Exports, and the Enterprise Audit Pipeline
 

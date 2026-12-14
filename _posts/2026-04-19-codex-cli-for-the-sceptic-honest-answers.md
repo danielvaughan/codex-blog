@@ -6,7 +6,7 @@ timestamp: 2026-04-19T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-19-codex-cli-for-the-sceptic-honest-answers"
 tags: ["codex-cli", "agentic-engineering", "developer-experience", "honest-assessment", "adoption"]
 date: 2026-04-19T09:00:00+00:00
-last_modified_at: 2026-12-14T07:08:33Z
+last_modified_at: 2026-12-14T09:03:53Z
 ---
 # Codex CLI for the Sceptic: Honest Answers to "Why Should I Bother?"
 
