@@ -2,7 +2,7 @@
 title: "Open Knowledge Format and Codex CLI: Giving Your Agent a Knowledge Base It Can Actually Read"
 description: "Google has published an open specification for packaging knowledge as markdown files with YAML frontmatter. It maps directly to patterns Codex CLI already supports — and it formalises what many teams have been doing informally with AGENTS.md, skills, and MCP servers."
 date: 2026-06-17T09:00:00+00:00
-last_modified_at: 2026-12-14T07:07:51Z
+last_modified_at: 2026-12-14T07:08:33Z
 tags:
   - context-engineering
   - mcp
@@ -15,7 +15,6 @@ resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-17-o
 ---
 # Open Knowledge Format and Codex CLI: Giving Your Agent a Knowledge Base It Can Actually Read
 
-![Sketchnote diagram for: Open Knowledge Format and Codex CLI: Giving Your Agent a Knowledge Base It Can Actually Read](/sketchnotes/articles/2026-06-17-open-knowledge-format-okf-codex-cli-agent-context-markdown-knowledge-bundles.png)
 
 
 ---

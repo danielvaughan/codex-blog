@@ -1,7 +1,7 @@
 ---
 title: "The execpolicy ~ Bypass: How Tilde Shorthand Silently Voids Your Prefix Rules in Codex CLI v0.171–v0.172"
 date: 2026-11-30T12:00:00+00:00
-last_modified_at: 2026-12-14T07:07:51Z
+last_modified_at: 2026-12-14T07:08:33Z
 parent: "Articles"
 nav_order: 2143
 tags:
@@ -23,7 +23,6 @@ substack: 4
 
 # The `execpolicy` `~` Bypass: How Tilde Shorthand Silently Voids Your Prefix Rules in Codex CLI v0.171–v0.172
 
-![Sketchnote diagram for: The execpolicy ~ Bypass: How Tilde Shorthand Silently Voids Your Prefix Rules in Codex CLI v0.171–v0.172](/sketchnotes/articles/2026-11-30-execpolicy-tilde-home-prefix-rule-bypass-codex-cli-v0172.png)
 
 A `prefix_rule` with `mode = "forbidden"` on `~/.ssh` looks airtight. It is not. If the tool call that reaches your execpolicy engine contains a tilde or the string `$HOME`, the engine silently fails to parse the command and skips every prefix rule check. The rule is never evaluated. The command runs.
 

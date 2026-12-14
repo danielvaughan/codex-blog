@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.171.0 Stable: GPT-6.2 Sol Default, TUI Workspace On, Remote Exec, and MCP Status Line"
 date: 2026-11-20T09:00:00+00:00
-last_modified_at: 2026-12-14T07:07:51Z
+last_modified_at: 2026-12-14T07:08:33Z
 tags:
   - codex-cli
   - v0.171.0
@@ -20,7 +20,6 @@ substack: 4
 copy_edited: true
 ---
 
-![Sketchnote diagram for: Codex CLI v0.171.0 Stable: GPT-6.2 Sol Default, TUI Workspace On, Remote Exec, and MCP Status Line](/sketchnotes/articles/2026-11-20-codex-cli-v0171-stable-gpt62-sol-default-tui-workspace-remote-exec-mcp-statusline.png)
 
 **Release date:** 20 November 2026, 00:44 UTC
 **Version:** v0.171.0 stable

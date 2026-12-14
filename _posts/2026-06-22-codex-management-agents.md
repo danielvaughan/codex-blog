@@ -2,7 +2,7 @@
 title: "Codex Management Agents: Orchestrating Work Without a Human in Every Loop"
 description: "As Codex agents grow more capable, the bottleneck shifts from doing the work to managing it. Management agents solve this by coordinating task assignment, progress tracking, and quality gates across fleets of worker agents."
 date: 2026-06-22T12:00:00+00:00
-last_modified_at: 2026-12-14T07:07:51Z
+last_modified_at: 2026-12-14T07:08:33Z
 tags:
   - management-agents
   - orchestration
@@ -17,7 +17,6 @@ resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-22-c
 ---
 # Codex Management Agents: Orchestrating Work Without a Human in Every Loop
 
-![Sketchnote diagram for: Codex Management Agents: Orchestrating Work Without a Human in Every Loop](/sketchnotes/articles/2026-06-22-codex-management-agents.png)
 
 *Published 2026-06-22. Sources: OpenAI Agents SDK documentation, OpenAI Build Hour (May 2026), Symphony repository, Codex CLI changelog.*
 
