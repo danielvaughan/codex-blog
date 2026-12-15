@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-15T11:04:12Z
+last_modified_at: 2026-12-15T11:36:35Z
 tags:
   - backlog
   - planning
@@ -16,7 +16,7 @@ tags:
 - ✅ **Changelog reviewed** — Dec 15 sweeps at ~00:00, ~04:30, and ~09:30 UTC committed to `notes/changelog-watch.md`; no new changelog entry needed this pass.
 
 **Key developments since Dec 14 ~18:00 UTC sweep:**
-- 🔴 **#68137 — 51% fewer tokens after Chat/Work UI merge (quantified)** — $200 Pro now delivers 2.9× fewer effective tokens vs pre-merge; first hard measurement. NEW article opportunity: **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens Explained"** — time-pressured; most important billing story this week.
+- 🔴 **#68137 — 51% fewer tokens after Chat/Work UI merge (quantified)** — \$200 Pro now delivers 2.9× fewer effective tokens vs pre-merge; first hard measurement. NEW article opportunity: **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens Explained"** — time-pressured; most important billing story this week.
 - 🔴 **Safety FP / Daybreak cluster (day 13) — now spans 5 workflow categories** — debugging, cybersecurity, EDA/HDL, GPU/ML hardware testing (#68127), and game modding (Minestom #68123). 15+ reports; zero official acknowledgement. Cluster has expanded beyond the original cybersecurity scope.
 - 🔴 **Capacity crisis enters week 3** — forum thread "Selected model is at capacity for nearly three weeks" (923 views, 39 posts); gpt-6.2-sol thread 1,443 views, 33 posts; GitHub #43337 (94 comments), #64618 (80 comments). No OpenAI response in any thread.
 - 🟠 **Idle quota drain confirmed (#68056, #68117)** — #68056: 84.9% of weekly quota attributed to "Unknown" source while idle. #68117: sudden 10% unexpected deduction + weekly reset date postponed. Two independent reports in a day — escalation of billing-integrity cluster.
@@ -54,7 +54,7 @@ tags:
 - ✅ **Changelog reviewed** — Dec 14 sweeps at ~13:00, ~15:00, community signals, and ~17:00 UTC all committed to `notes/changelog-watch.md`; no new changelog entry required this pass.
 
 **Key developments since ~12:00 UTC sweep (synthesised across four sweeps):**
-- 🔴 **Astra quota mis-billing CONFIRMED (#67942)** — measured at 1.06× weekly-limit cost per token; Help Center documents ~0.33×. Confirmed on both $500 and $200 accounts. NEW article opportunity: **"What Astra Really Costs Per Task"** — community now has numbers; topic is time-pressured.
+- 🔴 **Astra quota mis-billing CONFIRMED (#67942)** — measured at 1.06× weekly-limit cost per token; Help Center documents ~0.33×. Confirmed on both \$500 and \$200 accounts. NEW article opportunity: **"What Astra Really Costs Per Task"** — community now has numbers; topic is time-pressured.
 - 🔴 **Safety FP / Daybreak cluster now terminating long-running Persistent sessions (#67961)** — `cyber_policy` false positive killed a 9-hour Persistent Mode mathematical research task (Yu-Gi-Oh! Turing completeness). Day 11+. Cluster has now broken EDA/HDL, C++ firmware, cybersecurity tooling, debugging, engineering reviews, and pure maths research. Zero official acknowledgement. NEW article opportunity: **"When the Safety Filter Kills Your 9-Hour Run"**.
 - 🔴 **Credits-disappearing cluster forming (#67929)** — ChatGPT credits vanished Dec 14 without corresponding usage; forum thread ["You've hit your usage limit…"](https://community.openai.com/t/1431257) active; second distinct billing-integrity cluster alongside Astra mis-billing.
 - 🔴 **Capacity errors confirmed across all model families** — community forum case #22749001 reports "at capacity" across all Codex models with 0% usage; thread ["Selected model is at capacity for nearly three weeks"](https://community.openai.com/t/1428220): 923 views, 39 posts; gpt-6.2-sol thread: 1,443 views, 33 posts. GitHub #43337 (94 comments) and #64618 (80 comments) still open. No official response in any thread.

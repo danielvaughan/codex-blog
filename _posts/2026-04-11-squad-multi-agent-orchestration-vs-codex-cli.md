@@ -2,7 +2,7 @@
 title: "Squad vs Codex CLI: Multi-Agent Orchestration Compared and Replicated"
 description: "Brady Gaster's Squad provides multi-agent orchestration on top of GitHub Copilot — a team of specialised agents that live in your repository as plain-text."
 date: 2026-04-11T05:30:00+00:00
-last_modified_at: 2026-12-15T11:04:12Z
+last_modified_at: 2026-12-15T11:36:35Z
 tags:
   - squad
   - multi-agent
