@@ -5,7 +5,7 @@ timestamp: 2026-06-13T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-13-codex-cli-platform-engineering-golden-paths-idp-agent-ready-templates"
 tags: ["codex-cli", "platform-engineering", "golden-paths", "backstage", "internal-developer-platform", "AGENTS.md", "MCP", "templates"]
 date: 2026-06-13T09:00:00+00:00
-last_modified_at: 2026-12-14T19:05:06Z
+last_modified_at: 2026-12-15T07:08:36Z
 ---
 # Codex CLI for Platform Engineering Teams: Golden Paths, Internal Developer Platforms, and Agent-Ready Templates
 

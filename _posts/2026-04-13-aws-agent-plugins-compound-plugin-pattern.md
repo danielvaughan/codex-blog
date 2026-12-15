@@ -6,7 +6,7 @@ timestamp: 2026-04-13T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-13-aws-agent-plugins-compound-plugin-pattern"
 tags: ["aws", "plugins", "compound-plugin", "cloud-infrastructure", "enterprise", "marketplace", "mcp", "iac", "cost-estimation"]
 date: 2026-04-13T09:00:00+00:00
-last_modified_at: 2026-12-14T19:05:06Z
+last_modified_at: 2026-12-15T07:08:36Z
 ---
 # AWS Agent Plugins and the Compound Plugin Pattern: How Cloud Providers Are Shipping Production-Grade Agent Skills
 

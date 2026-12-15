@@ -6,7 +6,7 @@ timestamp: 2026-04-24T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-24-codex-chronicle-screen-context-memories-ambient-developer-awareness"
 tags: ["codex", "chronicle", "memories", "screen-context", "ambient-awareness", "privacy", "mcp", "open-chronicle", "macOS"]
 date: 2026-04-24T09:00:00+00:00
-last_modified_at: 2026-12-14T19:05:06Z
+last_modified_at: 2026-12-15T07:08:36Z
 ---
 # Codex Chronicle and Screen-Context Memories: Ambient Developer Awareness for AI Coding Agents
 
