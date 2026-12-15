@@ -1,7 +1,7 @@
 ---
 title: "Paperclip Budget Controls: Why a Hard Stop Enforced on Recorded Spend Is Not a Spending Cap"
 date: 2026-11-25T08:00:00+00:00
-last_modified_at: 2026-12-15T07:08:36Z
+last_modified_at: 2026-12-15T10:06:56Z
 tags:
   - codex-cli
   - paperclip
