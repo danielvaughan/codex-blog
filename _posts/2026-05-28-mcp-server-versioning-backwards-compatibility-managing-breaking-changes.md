@@ -5,7 +5,7 @@ timestamp: 2026-05-28T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-28-mcp-server-versioning-backwards-compatibility-managing-breaking-changes"
 tags: ["mcp", "versioning", "backwards-compatibility", "codex-cli", "migration", "breaking-changes", "schema-evolution"]
 date: 2026-05-28T09:00:00+00:00
-last_modified_at: 2026-12-15T11:36:35Z
+last_modified_at: 2026-12-15T13:05:09Z
 ---
 # MCP Server Versioning and Backwards Compatibility: Managing Breaking Changes Across MCP Server Upgrades
 

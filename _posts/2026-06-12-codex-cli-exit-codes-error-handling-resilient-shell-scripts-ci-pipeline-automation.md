@@ -5,7 +5,7 @@ timestamp: 2026-06-12T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-12-codex-cli-exit-codes-error-handling-resilient-shell-scripts-ci-pipeline-automation"
 tags: ["codex-cli", "exit-codes", "error-handling", "automation", "ci-cd", "shell-scripting", "codex-exec", "resilience", "observability"]
 date: 2026-06-12T09:00:00+00:00
-last_modified_at: 2026-12-15T11:36:35Z
+last_modified_at: 2026-12-15T13:05:09Z
 ---
 # Codex CLI Exit Codes and Error Handling: Building Resilient Shell Scripts and CI Pipelines Around Agent Failures
 

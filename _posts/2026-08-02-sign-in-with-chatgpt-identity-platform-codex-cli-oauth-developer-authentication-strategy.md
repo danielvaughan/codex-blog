@@ -1,7 +1,7 @@
 ---
 title: "Sign in with ChatGPT: What OpenAI's Identity Platform Play Means for Codex CLI Developers"
 date: 2026-08-02T09:00:00+00:00
-last_modified_at: 2026-12-15T11:36:35Z
+last_modified_at: 2026-12-15T13:05:09Z
 tags: ["codex-cli", "sign-in-with-chatgpt", "oauth", "identity", "authentication", "openai", "developer-tools"]
 ---
 

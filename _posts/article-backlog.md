@@ -1,10 +1,45 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-15T11:36:35Z
+last_modified_at: 2026-12-15T13:05:09Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 15 December 2026 (~13:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; Dec 15 ~09:30 UTC sweep already committed; no new stable release (v0.177.4 remains latest).
+- ✅ **Changelog updated** — Dec 15 ~13:00 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 15 ~09:30 UTC sweep:**
+- 🔴 **Chat/Work merge regression cluster (NEW)** — 4 distinct regressions in one window: #68192 (macOS visual components render as raw markup), #68185 (duplicate sidebar entries), #68182 (sidebar hover-toggle breaks narrow-monitor layout), #68195 (Windows threads reopen on older rollout branches). Article opportunity: **"Four Ways the Chat/Work Merge Broke the UI"** — time-sensitive; complements the token-budget story (#68137).
+- 🔴 **Capacity cluster** — 4 more reports (#68194 `server_overloaded` across accounts, #68189, #68181 HTTP 529 on Windows Astra, #68187 stuck on 'Creating chat'). Now 3+ weeks; still no official acknowledgement.
+- 🟠 **Reasoning summaries not rendered** — #68191: Desktop silently drops provider-supplied reasoning summaries. Extends reasoning regression cluster (#68120). Watch for more.
+- 🟠 **Windows worktree trust regression** — #68184: Windows CLI 0.177.4 rejects worktrees as 'not trusted'. First report; watch for cluster forming.
+- 🟠 **Guardian v2 fix merged** — #68167: nested `guardianv2` settings now preserved across boolean overrides. Note for multi-agent security article pipeline.
+
+**Updated open high-priority items:**
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — #68137; still unwritten
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — NEW; #68192, #68185, #68182, #68195; write before regression list grows further
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🔴 **"What Astra Really Costs Per Task"** — still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 14; still unwritten
+- 🔴 **"Capacity Stalls: 3 Weeks, No Answer"** — 4 more reports this sweep; still the strongest cluster story
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — 384+ upvotes; still unwritten
+- 🟠 **v0.178.0 stable release note** — alpha series appears frozen; 0.179.0 advancing; watch
+- 🟠 **MCP uvx resource leak** — #68129; still awaiting triage
+- 🟠 **Idle quota drain explainer** — #68056 + #68117 + #68112 (now 3 independent reports)
+- 🟠 **Reasoning summaries regression** — #68191 + #68120; small but widening
+- 🟠 **Windows worktree trust regression** — #68184; first report; watch
+- 🟠 **Windows model availability** — Luna-only since Dec 9; 6+ days without fix
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass** — #67698; security angle
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+
 ---
 
 ## Article Triage — 15 December 2026 (~09:30 UTC sweep)
