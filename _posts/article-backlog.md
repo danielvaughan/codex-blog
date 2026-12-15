@@ -1,10 +1,53 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-15T15:05:00Z
+last_modified_at: 2026-12-15T17:05:16Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 15 December 2026 (~17:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; Dec 15 ~15:00 UTC sweep already committed; new pre-release: rust-v0.179.0-alpha.4 (16:40 UTC).
+- ✅ **Changelog updated** — Dec 15 ~17:00 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 15 ~15:00 UTC sweep:**
+- 🔴 **Quota/billing crisis peaks** — #68261: Plus+Windows lost 46% of 5-hour quota + 8% weekly quota in a single 15-minute idle gap (Astra High), then remaining 52% consumed on 1.44M tokens. Single largest one-incident quota loss reported to date; confirms idle drain now hitting non-Pro accounts severely.
+- 🟠 **Safety FP cluster (day 15) — new surface** — #68250 (defensive security work blocked in local dev project), #68253 (music composition blocked via hidden "system-level instruction" not in session). Now spanning 9+ task categories including creative tasks.
+- 🟠 **Auth regression cluster** — #68257 (Mac: `invalid_auth_step` + network permission revoked loop), #68268 (macOS: Daybreak inaccessible after YubiKey authentication). Two independent auth-path failures in the same window.
+- 🟠 **Cache regression** — #68263: Codex Desktop cached input rate drops from 98.8% → 15.7% and holds low for 93 consecutive requests. First cache-hit regression; potential cost multiplier for heavy users.
+- 🟠 **Computer Use regression** — #68264: macOS 27.3 Finder alert blocks physical clicks during read-only window observation. New Computer Use surface failure.
+- 🟠 **Chat/Work merge regression extends** — #68251: Windows desktop missing project Sources visible on Android — cross-platform data inconsistency variant.
+- 🟠 **CLI phantom terminal bug** — #68260: `/cd` blocked by "Active background terminals" with `/ps` reporting none. Reproducible CLI state corruption.
+- 🟠 **Guardian v3 hardening continues** — #68232 (input-cap enforcement), #68246 (async/sync budget alignment) merged; 4+ Guardian v3 PRs now landed; write-up angle mature.
+- ⬆️ **rust-v0.179.0-alpha.4** published 16:40 UTC — fourth alpha of the 0.179.0 series in one day.
+
+**Updated open high-priority items:**
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — #68137; still unwritten; now reinforced by #68217, #68261 (quota multiplier evidence deepens)
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — #68192, #68185, #68182, #68195, #68231, #68251; six regressions; write immediately
+- 🔴 **"Capacity Stalls: 3 Weeks, No Answer"** — 4+ more Pro accounts since ~15:00 sweep; still the strongest cluster story
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🔴 **"What Astra Really Costs Per Task"** — still unwritten; #68261 adds devastating single-session evidence
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 15; still unwritten
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — 384+ upvotes; still unwritten
+- 🟠 **"Budget Guardian: What the New Cost-at-Approval UX Means for Teams"** — #68229 + #68232 + #68246 merged; timely write-up window open
+- 🟠 **"The Cache Collapse: When Codex Forgets What It Knows"** — NEW; #68263 (98.8% → 15.7% cache hit rate); strong cost/performance angle; consider for premium
+- 🟠 **v0.178.0 stable release note** — 0.179.0-alpha.4 now out; v0.178.0 likely skipped; watch for 0.179.0 stable
+- 🟠 **MCP uvx resource leak** — #68129; still awaiting triage
+- 🟠 **Idle quota drain explainer** — #68056 + #68117 + #68221 + #68261 (now 4 independent reports, two from Dec 15; non-Pro confirmed)
+- 🟠 **Reasoning summaries regression** — #68191 + #68120; small but persistent
+- 🟠 **Windows worktree trust regression** — #68184; still watching for cluster
+- 🟠 **Browser-control policy bypass** — #68204; security angle; still watching
+- 🟠 **Auth regression cluster** — #68257 + #68268 (NEW this sweep); two independent auth-path failures; watch for cluster forming
+- 🟠 **Cache regression** — #68263 (NEW this sweep); strong cost-multiplier angle
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass** — #67698; security angle
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+
 ---
 
 ## Article Triage — 15 December 2026 (~15:00 UTC sweep)
