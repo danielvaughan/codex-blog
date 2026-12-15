@@ -1,10 +1,48 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-15T13:05:09Z
+last_modified_at: 2026-12-15T15:05:00Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 15 December 2026 (~15:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; Dec 15 ~13:00 UTC sweep already committed; no new stable release (v0.177.4 remains latest); no new alpha since rust-v0.179.0-alpha.3.
+- ✅ **Changelog updated** — Dec 15 ~15:00 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 15 ~13:00 UTC sweep:**
+- 🔴 **Quota/billing cluster escalates** — #68221: 89%→0% five-hour depletion while idle after reopening CLI; #68217: 3–4× quota consumption in ChatGPT Work long conversations; #68202/#68201: simple queries consuming 10–12% of Plus allowance. Both idle drain AND Work-mode overconsumption active simultaneously — strongest billing signal to date. Combined with #68056 (84.9% idle, Dec 15 ~00:00) this is now a multi-surface billing crisis.
+- 🔴 **Capacity crisis deepens** — #68211, #68226, #68230, #68208 add 4 more Pro accounts reporting permanent `server_overloaded` blocks; #68226 notes 300–375s retry windows; a Plus account on same network is unaffected — suggesting account-specific throttling. 3+ weeks, still no OpenAI response.
+- 🟠 **Work mode approval regression** — #68231: ChatGPT Work missing "Approve for me"; inconsistent approval policies; Windows sandbox execution failures. Extends Chat/Work merge regression cluster from #68192 (raw markup), #68185 (duplicate sidebar), #68182 (layout).
+- 🟠 **Browser-control policy bypass** — #68204: Codex controls the in-app browser even when browser control is disabled in Settings. Security-relevant; watch for triage.
+- 🟠 **Safety FP cluster (day 15)** — #68220/#68219 (inter-thread communication variant), #68206 (Rindr programming language) add two new surfaces. Now spanning: debugging, cybersecurity, EDA/HDL, GPU/ML, game modding, pure maths, and inter-thread comms. 17+ reports.
+- 🟠 **Guardian v3 / Budget Guardian now in pre-release** — #68227 (inbox posts as separate reviewer inputs), #68229 (cost evidence at approval time) both merged. Write-up angle: approval UX and cost transparency.
+- 🟠 **macOS Keychain freeze** — #68205: clicking Dictate freezes entire Codex app during synchronous Keychain certificate check. New macOS regression.
+
+**Updated open high-priority items:**
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — #68137; still unwritten; now reinforced by #68217 (3–4× Work consumption) and #68202/#68201 (Plus overconsumption)
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — #68192, #68185, #68182, #68195 + #68231 (Work approval); five regressions; write immediately
+- 🔴 **"Capacity Stalls: 3 Weeks, No Answer"** — 4 more Pro accounts this sweep; still the strongest cluster story
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🔴 **"What Astra Really Costs Per Task"** — still unwritten; quota cluster now multi-surface
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 15; still unwritten
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — 384+ upvotes; still unwritten
+- 🟠 **"Budget Guardian: What the New Cost-at-Approval UX Means for Teams"** — NEW; #68229 merged; timely angle on Guardian v3 cost transparency
+- 🟠 **v0.178.0 stable release note** — 0.178 alpha series appears frozen; 0.179.0 may supersede; watch closely
+- 🟠 **MCP uvx resource leak** — #68129; still awaiting triage
+- 🟠 **Idle quota drain explainer** — #68056 + #68117 + #68221 (now 3 independent reports covering Dec 15)
+- 🟠 **Reasoning summaries regression** — #68191 + #68120; small but persistent
+- 🟠 **Windows worktree trust regression** — #68184; first report; watch
+- 🟠 **Browser-control policy bypass** — #68204; NEW; security angle; watch for triage
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass** — #67698; security angle
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+
 ---
 
 ## Article Triage — 15 December 2026 (~13:00 UTC sweep)
