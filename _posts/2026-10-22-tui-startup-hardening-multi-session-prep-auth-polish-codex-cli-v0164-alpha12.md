@@ -1,7 +1,7 @@
 ---
 title: "TUI Startup Hardening, Multi-Session Prep, and Auth Polish: Codex CLI v0.164.0-alpha.12"
 date: 2026-10-22T15:00:00+00:00
-last_modified_at: 2026-12-15T10:06:56Z
+last_modified_at: 2026-12-15T10:28:09Z
 parent: "Articles"
 nav_order: 1199
 tags:
