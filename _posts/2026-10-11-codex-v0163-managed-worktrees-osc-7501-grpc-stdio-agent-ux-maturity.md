@@ -3,7 +3,7 @@ title: "Reading the v0.163.0 Alpha Sprint: Worktrees, Terminal Signals, and the 
 parent: "Articles"
 nav_order: 1179
 date: 2026-10-11T09:00:00+00:00
-last_modified_at: 2026-12-15T10:28:09Z
+last_modified_at: 2026-12-15T11:04:12Z
 tags: ["codex-cli", "v0.163.0", "git-worktrees", "terminal-integration", "grpc", "observability", "agent-ux", "release-analysis"]
 copy_edited: true
 ---

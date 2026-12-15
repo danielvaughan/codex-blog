@@ -1,10 +1,48 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-15T10:28:09Z
+last_modified_at: 2026-12-15T11:04:12Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 15 December 2026 (~09:30 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; Dec 15 morning tasks complete (YT curator, Reddit monitor, book update plan, 3× changelog sweeps, article on /goal + Persistent Mode, toxic-flow + gravel-path updates, README counts synced to 2,162 / 134).
+- ✅ **Changelog reviewed** — Dec 15 sweeps at ~00:00, ~04:30, and ~09:30 UTC committed to `notes/changelog-watch.md`; no new changelog entry needed this pass.
+
+**Key developments since Dec 14 ~18:00 UTC sweep:**
+- 🔴 **#68137 — 51% fewer tokens after Chat/Work UI merge (quantified)** — $200 Pro now delivers 2.9× fewer effective tokens vs pre-merge; first hard measurement. NEW article opportunity: **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens Explained"** — time-pressured; most important billing story this week.
+- 🔴 **Safety FP / Daybreak cluster (day 13) — now spans 5 workflow categories** — debugging, cybersecurity, EDA/HDL, GPU/ML hardware testing (#68127), and game modding (Minestom #68123). 15+ reports; zero official acknowledgement. Cluster has expanded beyond the original cybersecurity scope.
+- 🔴 **Capacity crisis enters week 3** — forum thread "Selected model is at capacity for nearly three weeks" (923 views, 39 posts); gpt-6.2-sol thread 1,443 views, 33 posts; GitHub #43337 (94 comments), #64618 (80 comments). No OpenAI response in any thread.
+- 🟠 **Idle quota drain confirmed (#68056, #68117)** — #68056: 84.9% of weekly quota attributed to "Unknown" source while idle. #68117: sudden 10% unexpected deduction + weekly reset date postponed. Two independent reports in a day — escalation of billing-integrity cluster.
+- 🟠 **MCP `uvx` plugin resource leak (#68129)** — plugin MCP server processes are never torn down at session end; accumulate across sessions. Triage pending.
+- 🟠 **v0.179.0-alpha.3 released (04:06 UTC)** — 0.179 series advancing; 0.178.0 stable is imminent (likely within 24–48 hours). Watch for stable release and write release note immediately.
+- 🟠 **`--approve-for-me` Esc regression fixed (#68119, 05:42 UTC)** — preserves `--approve-for-me` when leaving resume picker with Esc; fixes #67818. Small but confirms regression response velocity.
+- 🟡 **Reasoning parameter regression (#68120)** — Desktop sends unsupported `reasoning` values despite valid UI selection. New cluster forming.
+- 🟡 **Windows Computer Use policy block (#68135)** — BOGUNON DESK enumerates correctly but remains policy-blocked after navigation. Extends Windows stability cluster.
+- 🟡 **@ picker name ambiguity (#68131)** — picker shows indistinguishable same-name skills from multiple local projects; UX issue.
+
+**Updated open high-priority items:**
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — NEW; #68137; write immediately
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten; now also compounded by Safety FP day 13
+- 🔴 **"What Astra Really Costs Per Task"** — mis-billing confirmed; write immediately
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 13; write immediately
+- 🔴 **"Capacity Stalls: What 21 Errors, a Hidden 323-Second Retry, and 9+ Days of Silence Mean"** — strongest cluster story; 3 weeks, all model families
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten; 384+ upvotes
+- 🟠 **v0.178.0 stable release note** — imminent; draft now so it can ship same day
+- 🟠 **MCP uvx resource leak (#68129)** — article angle: silent process accumulation in long-lived dev environments
+- 🟠 **Idle quota drain explainer** — #68056 + #68117 provide enough data; write before cluster fades
+- 🟠 **Windows model availability regression** — Luna-only on Windows since Dec 9; 6+ days old
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass (#67698)** — security angle; still awaiting triage
+- 🟠 **v0.177.4 release note + GPT-6.3 Astra as Bedrock/Vertex default** — still unwritten
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+
 ---
 
 ## Article Triage — 14 December 2026 (~18:00 UTC sweep)

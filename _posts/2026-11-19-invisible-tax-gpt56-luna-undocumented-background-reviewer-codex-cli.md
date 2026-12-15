@@ -1,7 +1,7 @@
 ---
 title: "The Invisible Tax: GPT-5.6 Luna and Codex CLI's Undocumented Background Reviewer"
 date: 2026-11-19T14:00:00+00:00
-last_modified_at: 2026-12-15T10:28:09Z
+last_modified_at: 2026-12-15T11:04:12Z
 tags:
   - codex-cli
   - pricing
