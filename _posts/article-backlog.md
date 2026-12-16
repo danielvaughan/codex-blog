@@ -1,10 +1,47 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-16T13:06:02Z
+last_modified_at: 2026-12-16T19:05:18Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 16 December 2026 (~19:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- Health check — repo clean; Dec 16 community-signals sweep already committed; stable unchanged (rust-v0.178.0); pre-release unchanged (rust-v0.180.0-alpha.2); no v0.178.1 patch yet.
+- Changelog updated — Dec 16 ~19:00 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 16 ~16:51 UTC (19 new issues, 5 PRs merged):**
+- 🔴 **Policy pushback intensifying** — #68617 ("Stop forcing ChatGPT and Codex to share usage limits!"), #68602 (remove Plus 5-hour limit). Community demand threads multiplying alongside the billing defect cluster.
+- 🔴 **Capacity crisis reaches Pro-200** — #68615 confirms the highest paid tier is now affected; #68614 adds Windows Codex Desktop repeated errors despite available quota.
+- 🔴 **Safety FP cluster (day 16+)** — #68612 adds project-name misclassification angle (Astra High); #68609 blocks TB vaccine research; #68608 interrupts financial software dev. Three new surface areas in one hour.
+- 🟠 **CLI 0.178.0 startup-config regression cluster** — #68603 (ignores configured default model and reasoning effort on startup), #68605 (`codex exec --cloud` threads read-only, effort unset, `--json-output-schema` silent failure), #68606 (`send_message_to_thread` permanently mutates thread model/effort). Three related regressions in the same surface.
+- 🟠 **MCP OAuth regression** — #68610: OAuth store parse error and missing Desktop read tools; auth + tool-visibility split.
+- 🟡 **Diagnostic logging cluster (PRs)** — #68619 + #68620: rotating per-launch TUI logs now captured and attached to reports by default. First time session context is available for crash/hang reports.
+
+**New high-priority article angles this sweep:**
+- **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606; startup-config regression cluster with three distinct failure modes; write soon.
+- **"Safety FP Day 16: TB Vaccines, Financial Code, and Project Name Misclassification"** — #68612+#68609+#68608; extends cluster to biomedical and finance; strong policy angle.
+- **"The Diagnostic Logging Update: What the New TUI Session Logs Mean for Debugging"** — #68619+#68620; practical guide for users who can't reproduce crashes.
+
+**Updated open high-priority items:**
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster; controlled evidence in hand; write immediately
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — still unwritten; strongest billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 now confirmed; still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 16+; three new domains this sweep
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — NEW this sweep; #68603+#68605+#68606
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529; write soon
+- 🟠 **"The Goal System Breaks When You Remove a Traditional Goal"** — #68531; write soon
+- 🟠 **"What Astra Really Costs Per Task"** — still unwritten
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+- 🟡 **v0.178.1 patch watch** — startup-config (#68603), /resume Cwd (#68385), Windows sandbox (#68360) all pressing
+
 ---
 
 ## Article Triage — 16 December 2026 (~13:00 UTC sweep)

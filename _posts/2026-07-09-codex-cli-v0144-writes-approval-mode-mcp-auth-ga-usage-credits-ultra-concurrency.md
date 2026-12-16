@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.144.0 Release Guide: The writes Approval Mode, MCP Authentication GA, and Usage-Credit Redemption"
 date: 2026-07-09T09:00:00+00:00
-last_modified_at: 2026-12-16T13:06:02Z
+last_modified_at: 2026-12-16T19:05:18Z
 tags: ["codex-cli", "v0.144.0", "release-guide", "approval-modes", "mcp-authentication", "usage-credits", "configuration"]
 ---
 
