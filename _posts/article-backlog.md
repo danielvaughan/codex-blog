@@ -1,10 +1,48 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-15T17:05:16Z
+last_modified_at: 2026-12-16T01:04:38Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 16 December 2026 (~01:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- ✅ **Health check** — repo clean; Dec 15 ~17:00 UTC sweep already committed; new pre-release: rust-v0.179.0-alpha.5 (Dec 16, 00:55 UTC).
+- ✅ **Changelog updated** — Dec 16 alpha.5 entry added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 15 ~17:00 UTC sweep:**
+- 🔴 **Quota/billing crisis continues** — #68358 ([Plus][GPT-6 Luna][CLI] 4.09× same-day discrepancy in observed quota consumption per local token; 3.27× cross-month increase); #68364 (GPT-6.2 Sol High: single exchange in long thread used ~20% of five-hour allowance). Multi-tier, multi-model billing anomalies now confirmed across Luna, Sol High, and Astra.
+- 🟠 **Sandbox regression in v0.178.0** — #68360: Windows filesystem deny rule breaks approved command escalation in v0.178.0. First confirmed regression in the new stable; watch for cluster.
+- 🟠 **Capacity cluster persists** — #68361: "Selected model is at capacity" (2 comments); ongoing pressure on Pro/Plus capacity; extends 3-week cluster.
+- 🟠 **MCP OAuth regression (Windows)** — #68362: MCP OAuth discovery fails with TDMCP 1.1.64 despite valid root metadata. Extends auth/MCP regression cluster.
+- 🟠 **Codex web Remote Control regression** — #68363: shows 'Select a project to continue' when starting a chat from a connected project's New chat action. New codex-web session bug.
+- 🟠 **rust-v0.179.0-alpha.5** published Dec 16, 00:55 UTC — fifth alpha of the 0.179.0 series. Release notes incomplete at time of sweep.
+- 🟢 **subagent `codex exec` flags** — #68365: adds subagent flags for new local `codex exec` threads; extends exec surface.
+- 🟢 **JSON utils refactor** — #68367: JSON equivalence checking extracted to `codex-utils-json-equality`; ongoing modularisation.
+
+**Updated open high-priority items:**
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — #68137 + #68217 + #68261 + #68364 (Sol High 20% single-exchange); strongest billing story; write immediately
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — #68192, #68185, #68182, #68195, #68231, #68251; six regressions; still unwritten
+- 🔴 **"Capacity Stalls: 3 Weeks, No Answer"** — #68361 adds another data point; still the strongest cluster story
+- 🔴 **"What Astra Really Costs Per Task"** — #68358 (4.09× Luna discrepancy) + #68364 (Sol High) add multi-model cost evidence; still unwritten
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 15+; still unwritten
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — 384+ upvotes; still unwritten
+- 🟠 **"The Sandbox Regression in v0.178.0"** — NEW; #68360 (Windows deny-rule breaks approved escalation); first stable-release regression report; watch for cluster before writing
+- 🟠 **"Budget Guardian: What the New Cost-at-Approval UX Means for Teams"** — #68229 + #68232 + #68246 merged; timely window open
+- 🟠 **"The Cache Collapse: When Codex Forgets What It Knows"** — #68263 (98.8% → 15.7% cache hit rate); strong premium angle
+- 🟠 **MCP OAuth failure cluster** — #68362 (Windows TDMCP 1.1.64) extends auth regression; watch for more reports
+- 🟠 **Idle quota drain explainer** — #68056 + #68117 + #68221 + #68261 + #68358 (now 5 independent reports)
+- 🟠 **v0.179.0 stable watch** — alpha.5 now published; watch for stable drop
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass** — #67698; security angle
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+
 ---
 
 ## Article Triage — 15 December 2026 (~17:00 UTC sweep)
