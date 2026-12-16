@@ -3,7 +3,7 @@ title: "Gemini 4 Argon's Pricing Deadline Is a Strategic Signal, Not Just a Disc
 parent: "Articles"
 nav_order: 1182
 date: 2026-10-15T00:00:00+00:00
-last_modified_at: 2026-12-16T07:14:09Z
+last_modified_at: 2026-12-16T09:04:31Z
 tags:
   - gemini
   - google

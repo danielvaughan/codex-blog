@@ -1,10 +1,54 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-16T07:14:09Z
+last_modified_at: 2026-12-16T09:04:31Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 16 December 2026 (~11:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- Health check — repo clean; Dec 16 ~09:30 UTC sweep already in changelog-watch.md; stable unchanged (rust-v0.178.0); new alpha series: rust-v0.180.0-alpha.2 (Dec 16, 04:53 UTC).
+- Backlog updated — Dec 16 ~11:00 UTC triage entry added.
+
+**Key developments since Dec 16 ~03:00 UTC sweep:**
+- 🔴 **Host feature policy emergency fix cluster** — four PRs in ~90 minutes (03:21→05:08 UTC: #68404, #68422, #68431, #68436) enforce host feature policy at every layer (config merge, managed settings, CLI, in-process app-server). Emergency hardening pass — likely patching a permissions or feature-gate bypass in v0.178.0 discovered overnight. Combined with two Windows sandbox ACL fixes (#68439, #68448), the Dec 16 morning stream is overwhelmingly defensive.
+- 🔴 **Dec 15 switch-over defect quantified** — #68466: Pro 100 account burned 36% of weekly allowance vs expected 25% at ~24 hours after the Dec 15 reset. First quantified evidence of the switch-over defect causing **ongoing overconsumption**, not just a one-time wipe. #68471 adds a new failure mode: Windows "Server is busy" on stale session tokens not refreshed at switch-over.
+- 🔴 **Capacity crisis reaches Pro 200** — #68463 (300-370s retry delays across ALL models), #68464 (Pro 200 tier now affected). Capacity crisis enters week 4 at every subscription level.
+- 🟠 **Account-level throttling hypothesis** — #68455: OpenAI appears to be deprioritising requests from certain Codex accounts; some accounts systematically slower than others on identical hardware. New theory for the capacity cluster.
+- 🟠 **Astra quality regression tied to specific build** — #68454: severe GPT-6.3 Astra capability regression after updating to 0.178.0-alpha.5. Quality drop + guardrail over-triggering now tied to a specific build; Reddit confirms 364 combined views across independent threads.
+- 🟠 **rust-v0.180.0-alpha.2 published** (Dec 16, 04:53 UTC) — version bump to new 0.180.0 series; watch for what this series introduces.
+- 🟠 **@codex GitHub silence** — new forum thread: @codex may have stopped responding to GitHub issues ~Dec 14; aligns with volume of unacknowledged Dec 16 issues (#68418, #68368, #68371).
+- 🟡 **Policy opposition continues** — thread has reached page 70+; users citing subscription cancellations; builder ecosystem remains positive (Meldom, teamlead, Runfader community tooling).
+
+**New article angles this sweep:**
+- **"The Permission Bypass: What the Dec 16 Emergency Patch Cluster Tells Us About v0.178.0"** — host feature policy cluster (#68404, #68422, #68431, #68436) + Windows sandbox ACL (#68439, #68448). Third v0.178.0 regression vector confirmed in one day. Strongest security-angle story of the week.
+- **"The Switch-Over Defect: 36% Overconsumption, No Fix Announced"** — #68466 (quantified ongoing drain) + #68471 (stale session tokens). Two distinct failure modes now documented; OpenAI Support acknowledged but offered no fix. Timely billing story.
+- **"Account-Level Throttling: The Hidden Explanation for Capacity Errors"** — #68455 hypothesis; if confirmed, reframes the entire 4-week capacity cluster as deliberate server-side policy rather than infrastructure failure.
+
+**Updated open high-priority items:**
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — #68137 + #68217 + #68261 + #68364; strongest billing story; write immediately
+- 🔴 **"The Switch-Over Defect: 36% Overconsumption, No Fix Announced"** — NEW this sweep; #68466 + #68471; write immediately
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — #68192, #68185, #68182, #68195, #68231, #68251; six regressions; still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — now week 4; all tiers; still the strongest cluster story
+- 🔴 **"What Astra Really Costs Per Task"** — multi-model cost evidence deepening; still unwritten
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 16+; still unwritten
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — 384+ upvotes; still unwritten
+- 🟠 **"The Sandbox Regression in v0.178.0"** — GROWING; now THREE vectors: /resume Cwd (#68385), Windows sandbox deny-rule (#68360), host policy bypass (#68404 cluster); strong article foundation
+- 🟠 **"The Permission Bypass: What the Dec 16 Emergency Patch Cluster Tells Us"** — NEW this sweep; #68404, #68422, #68431, #68436; security/governance angle
+- 🟠 **"The New `codex exec` Flags: Effort, Verbosity, Reasoning Summary"** — four PRs from ~03:00 sweep; timely practical guide
+- 🟠 **"Budget Guardian: What the New Cost-at-Approval UX Means for Teams"** — #68229 + #68232 + #68246 merged
+- 🟠 **"The Cache Collapse: When Codex Forgets What It Knows"** — #68263 (98.8% → 15.7% cache hit rate); strong premium angle
+- 🟠 **v0.180.0 alpha series watch** — first alpha of a new major series; watch for scope
+- 🟠 **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- 🟠 **Approval-mode inheritance bypass** — #67698; security angle
+- 🟠 **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+
 ---
 
 ## Article Triage — 16 December 2026 (~03:00 UTC sweep)
