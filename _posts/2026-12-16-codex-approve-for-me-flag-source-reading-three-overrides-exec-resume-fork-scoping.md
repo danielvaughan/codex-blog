@@ -1,7 +1,7 @@
 ---
 title: "Codex --approve-for-me: What the Flag Expands To, and How It Carries Into exec, resume and fork"
 date: 2026-12-16T09:00:00+00:00
-last_modified_at: 2026-12-16T09:04:31Z
+last_modified_at: 2026-12-16T10:06:30Z
 tags:
   - codex-cli
   - approve-for-me
@@ -21,7 +21,7 @@ The backlog idea for this article was an upgrade playbook for the removals in v0
 
 ## It is three config overrides
 
-The flag has no behaviour of its own. `take_auto_review_config_overrides` clears the boolean and appends three raw `-c` style overrides, in this order:[^4]
+The flag has no behaviour of its own. `take_auto_review_config_overrides` clears the boolean and appends three raw `-c`-style overrides, in this order:[^4]
 
 ```toml
 approvals_reviewer = "auto_review"
@@ -54,7 +54,7 @@ Two tests pin down the precedence:
 - `codex --approve-for-me resume --ask-for-approval never`: the subcommand's explicit `never` is kept as the approval policy. The preset is stored with `overrides_root_permissions` false, and the interactive `-c` list is empty.[^12]
 - `codex --ask-for-approval never --sandbox read-only resume --approve-for-me` (and the same with `fork`): the root's `never` and `read-only` stay on the interactive command, and the preset is stored with `overrides_root_permissions` true.[^13]
 
-When the TUI starts, it applies the preset to the initial thread. If `overrides_root_permissions` is true it clears the root's `sandbox_mode` and `approval_policy` before loading the preset's config, so a flag typed after `resume` beats a flag typed before it.[^14] If it is false, the root values stay in the overrides. I did not trace which source then wins for each key, so treat the flag-before-subcommand case as unconfirmed.
+When the TUI starts, it applies the preset to the initial thread. If `overrides_root_permissions` is true, it clears the root's `sandbox_mode` and `approval_policy` before loading the preset's config, so a flag typed after `resume` beats a flag typed before it.[^14] If it is false, the root values stay in the overrides. I did not trace which source then wins for each key, so treat the flag-before-subcommand case as unconfirmed.
 
 A comment in the same block says the resolved config is kept out of the launch config used by `/new` and later `/resume` commands.[^14] That fits the help text for the interactive command: the flag "applies to the initial conversation only", and with `codex agents` it applies throughout the session. The `exec` help omits both sentences, and a test checks that.[^2][^15] In practice, if you start with `--approve-for-me` and then run `/new` inside the TUI, I would not assume the new conversation is in auto review. The comment says it is not carried, but I did not start a session to see it.
 
