@@ -1,10 +1,35 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-16T10:24:09Z
+last_modified_at: 2026-12-16T11:04:50Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 16 December 2026 (~12:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- Health check — repo clean; Dec 16 ~11:00 UTC sweep already committed; stable unchanged (rust-v0.178.0); latest pre-release unchanged (rust-v0.180.0-alpha.2, 04:53 UTC).
+- Changelog updated — Dec 16 ~12:00 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 16 ~11:00 UTC:**
+- 🟠 **Switch-over defect extends to Plus tier** — #68509 (11:02 UTC): severe unexpected five-hour quota depletion on Plus with GPT-6.1 Sol Medium. Previously documented at Pro 100 (#68466) and Windows (#68471); now confirmed at Plus. Broadens article evidence base.
+- 🟡 **4 routine PRs merged** (09:56–10:51 UTC): image/audio attribution (#68499), hosted-agent deferred-reply fix (#68501), TUI test isolation (#68505), SQLx 0.9.1 upgrade (#68507). No new features.
+- 🟡 **No new stable or pre-release** since rust-v0.180.0-alpha.2 (04:53 UTC). Watching for v0.178.1 patch.
+
+**Updated open high-priority items (unchanged from ~11:00 sweep):**
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — still unwritten; strongest billing story
+- 🔴 **"The Switch-Over Defect: 36% Overconsumption, No Fix Announced"** — #68466 + #68471 + #68509; Plus tier now confirmed; write immediately
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — still unwritten; strongest cluster story
+- 🔴 **"What Astra Really Costs Per Task"** — still unwritten
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 16+; still unwritten
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — 384+ upvotes; still unwritten
+
 ---
 
 ## Article Triage — 16 December 2026 (~11:00 UTC sweep)
