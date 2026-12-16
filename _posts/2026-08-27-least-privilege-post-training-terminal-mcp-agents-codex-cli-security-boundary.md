@@ -1,7 +1,7 @@
 ---
 title: "Least-Privilege Post-Training for Terminal and MCP Agents: What arXiv:2608.18351 Tells Us About Codex CLI's Security Boundary"
 date: 2026-08-27T09:00:00+00:00
-last_modified_at: 2026-12-16T11:04:50Z
+last_modified_at: 2026-12-16T13:06:02Z
 tags: ["codex-cli", "security", "least-privilege", "MCP", "post-training", "sandboxing", "PreToolUse", "hooks", "GRPO"]
 ---
 

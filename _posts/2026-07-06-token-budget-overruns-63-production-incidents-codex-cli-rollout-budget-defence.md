@@ -1,7 +1,7 @@
 ---
 title: "Token Budget Overruns: What 63 Production Incidents Reveal About Runaway Agent Costs — and How Codex CLI's Rollout Budget Stops the Bleed"
 date: 2026-07-06T09:00:00+00:00
-last_modified_at: 2026-12-16T11:04:50Z
+last_modified_at: 2026-12-16T13:06:02Z
 tags: ["codex-cli", "token-budgets", "cost-control", "production-incidents", "rollout-budget", "agent-safety", "affine-types"]
 ---
 

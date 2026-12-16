@@ -1,10 +1,46 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-16T11:04:50Z
+last_modified_at: 2026-12-16T13:06:02Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 16 December 2026 (~13:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- Health check — repo clean; Dec 16 ~12:00 UTC sweep already committed; stable unchanged (rust-v0.178.0); pre-release unchanged (rust-v0.180.0-alpha.2). Zero PRs merged this hour.
+- Changelog updated — Dec 16 ~13:00 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 16 ~12:00 UTC (14 new issues):**
+- 🔴 **Switch-over defect: controlled reproduction landed** — #68524 (12:05 UTC): Plus/Web GPT-6.2 Sol High isolated and reproduced in a controlled test. The billing defect cluster now has controlled evidence. This is the moment to publish "The Switch-Over Defect" article.
+- 🔴 **Billing defect: 5 reports in 55 minutes** — #68537 (40% in 4 mins, missing attribution), #68534 (12% in seconds, Sol Medium), #68530 (full burn new sub). Three new model variants confirmed. Cluster now spans Pro 100, Plus, multiple Sol variants.
+- 🟠 **Goal-system regression** — #68531 (12:42): removing Traditional Goal silently breaks autonomous execution. First regression in v0.178.0's flagship /goal + /persistent feature.
+- 🟠 **exec-server 1 MiB silent output drop** — #68529 (12:35): silent data loss in exec path. New independent technical bug with strong article angle.
+- 🟠 **macOS Work MCP zero-tools** — #68527 (12:14): @mention MCP plugin works in Local (22 tools) but gives Work mode zero tools. MCP tool-visibility split.
+- 🟡 **Capacity crisis ongoing** — #68532 (all models 7+ hours), #68536 (Pro server_overloaded since Dec 15). No new developments, cluster active.
+- 🟡 **Safety FP day 16 continues** — #68528. No official acknowledgement.
+
+**New high-priority article angles this sweep:**
+- **"Controlled: GPT-6.2 Sol High Depletes a Plus Allowance in Minutes"** — #68524 + #68537 + #68534 + #68530 + #68509 + #68466. Controlled reproduction is the article hook. Write now.
+- **"The Goal System Breaks When You Remove a Traditional Goal"** — #68531. v0.178.0's headline feature has a silent regression. Short sharp bug article.
+- **"exec-server Silently Drops Output Over 1 MiB"** — #68529. Data-loss bug in core agent execution. Concise technical article with reproduction steps.
+
+**Updated open high-priority items:**
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524 (controlled repro) + #68537 + #68534 + #68530 + #68509 + #68466 + #68471; write immediately — controlled reproduction changes urgency
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — still unwritten; strongest billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — still unwritten; strongest cluster story
+- 🔴 **"What Astra Really Costs Per Task"** — still unwritten
+- 🔴 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 16+; still unwritten
+- 🔴 **"The Shared Usage Pool Is Live — What It Actually Means"** — 384+ upvotes; still unwritten
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529; new this sweep; write soon
+- 🟠 **"The Goal System Breaks When You Remove a Traditional Goal"** — #68531; new this sweep
+
 ---
 
 ## Article Triage — 16 December 2026 (~12:00 UTC sweep)

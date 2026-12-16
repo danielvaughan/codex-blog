@@ -1,7 +1,7 @@
 ---
 title: "Cyber-Capable Models and the Evaluation Containment Problem: What Codex CLI's Safer Auto-Review Defaults Actually Defend Against"
 date: 2026-08-14T09:00:00+00:00
-last_modified_at: 2026-12-16T11:04:50Z
+last_modified_at: 2026-12-16T13:06:02Z
 tags: ["codex-cli", "security", "cyber-capable-models", "auto-review", "approval-policy", "sandbox", "evaluation-containment", "GPT-5.6", "Astra"]
 ---
 
