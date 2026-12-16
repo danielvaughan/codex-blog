@@ -1,7 +1,7 @@
 ---
 title: "codex queue Playbook: Async Session Management, Queue Depth, Session Lifecycle, and Resume Patterns"
 date: 2026-11-06T10:00:00+00:00
-last_modified_at: 2026-12-16T03:04:59Z
+last_modified_at: 2026-12-16T07:14:09Z
 parent: "Articles"
 nav_order: 1221
 tags:

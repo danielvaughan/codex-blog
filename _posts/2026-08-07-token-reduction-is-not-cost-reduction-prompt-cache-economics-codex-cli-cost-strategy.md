@@ -1,7 +1,7 @@
 ---
 title: "Token Reduction Is Not Cost Reduction: What Prompt-Cache Economics Mean for Your Codex CLI Cost Strategy"
 date: 2026-08-07T09:00:00+00:00
-last_modified_at: 2026-12-16T03:04:59Z
+last_modified_at: 2026-12-16T07:14:09Z
 tags: ["codex-cli", "cost-optimisation", "prompt-caching", "token-reduction", "context-compression", "GPT-5.6", "agent-economics"]
 ---
 

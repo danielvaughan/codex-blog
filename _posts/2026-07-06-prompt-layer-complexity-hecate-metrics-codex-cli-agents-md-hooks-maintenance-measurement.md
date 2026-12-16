@@ -1,7 +1,7 @@
 ---
 title: "Prompt-Layer Complexity: What Hecate's 52 Metrics Reveal About the Maintenance Burden Traditional Tools Miss — and How to Measure Your Codex CLI Configuration Stack"
 date: 2026-07-06T09:00:00+00:00
-last_modified_at: 2026-12-16T03:04:59Z
+last_modified_at: 2026-12-16T07:14:09Z
 tags: ["codex-cli", "complexity-metrics", "prompt-engineering", "AGENTS.md", "hooks", "maintenance", "Hecate", "prompt-as-specification", "LLM-integrated-applications"]
 ---
 

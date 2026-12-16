@@ -2,7 +2,7 @@
 title: "Codex's Three-Tier Browser Architecture: Plugins, Chrome Extension, and Sandboxed Browser"
 description: "Codex implements a hierarchical browser tool system that solves a fundamental challenge in agentic systems: tool selection as a first-class problem. Rather."
 date: 2026-05-17T00:00:00+00:00
-last_modified_at: 2026-12-16T03:04:59Z
+last_modified_at: 2026-12-16T07:14:09Z
 category: architecture
 tags:
   - browser-use

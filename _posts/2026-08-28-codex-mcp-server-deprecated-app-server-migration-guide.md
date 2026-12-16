@@ -1,7 +1,7 @@
 ---
 title: "From codex mcp-server to codex app-server: Migrating Your Integrations to Codex's Native Protocol"
 date: 2026-08-28T09:00:00+00:00
-last_modified_at: 2026-12-16T03:04:59Z
+last_modified_at: 2026-12-16T07:14:09Z
 tags: ["codex-cli", "app-server", "mcp", "json-rpc", "migration", "integration", "v0.150", "deprecation"]
 ---
 

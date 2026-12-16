@@ -1,7 +1,7 @@
 ---
 title: "Malicious Skill Files and the Agent Plugins Supply Chain: What 2,826 Adversarial Skills Reveal About Your Codex CLI Plugin Security Posture"
 date: 2026-08-16T09:00:00+00:00
-last_modified_at: 2026-12-16T03:04:59Z
+last_modified_at: 2026-12-16T07:14:09Z
 tags: ["codex-cli", "agent-plugins", "security", "skill-files", "supply-chain", "MITRE-ATT&CK", "sandbox"]
 ---
 

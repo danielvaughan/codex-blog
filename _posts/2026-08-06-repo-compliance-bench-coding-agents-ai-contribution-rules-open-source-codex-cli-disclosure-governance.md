@@ -1,7 +1,7 @@
 ---
 title: "RepoComplianceBench: Why Your Coding Agent Ignores Open-Source Contribution Rules — and What Codex CLI Practitioners Can Do About It"
 date: 2026-08-06T09:00:00+00:00
-last_modified_at: 2026-12-16T03:04:59Z
+last_modified_at: 2026-12-16T07:14:09Z
 tags: ["codex-cli", "open-source", "compliance", "AGENTS.md", "contribution-rules", "RepoComplianceBench", "governance", "hooks", "disclosure"]
 ---
 
