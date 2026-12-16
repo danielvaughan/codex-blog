@@ -1,7 +1,7 @@
 ---
 title: "Coding Agents Are Guessing: What UnderSpecBench Reveals About DevOps Safety — and How Codex CLI's Approval Architecture Defends Against It"
 date: 2026-07-20T09:00:00+00:00
-last_modified_at: 2026-12-16T01:04:38Z
+last_modified_at: 2026-12-16T03:04:59Z
 tags: ["codex-cli", "underspecbench", "devops-safety", "approval-policy", "action-boundary-violations", "production-safety", "agents-md", "coding-agent-research"]
 ---
 

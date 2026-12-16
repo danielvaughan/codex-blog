@@ -3,7 +3,7 @@ title: "Computer History: OpenAI's Accessibility-Based Memory Layer for Codex â€
 parent: "Articles"
 nav_order: 1124
 date: 2026-09-04T09:00:00+00:00
-last_modified_at: 2026-12-16T01:04:38Z
+last_modified_at: 2026-12-16T03:04:59Z
 tags: ["codex-cli", "computer-history", "memory", "macos", "security", "accessibility", "prompt-injection", "skills", "enterprise"]
 ---
 

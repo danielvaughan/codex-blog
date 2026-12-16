@@ -1,7 +1,7 @@
 ---
 title: "Latent Programming Horizons: What LLM Hidden States Reveal About Code Correctness — and Why Codex CLI's Hook Architecture Is Already Wired for Early Intervention"
 date: 2026-07-14T09:00:00+00:00
-last_modified_at: 2026-12-16T01:04:38Z
+last_modified_at: 2026-12-16T03:04:59Z
 tags: ["codex-cli", "mechanistic-interpretability", "hidden-state-probing", "early-intervention", "PostToolUse-hooks", "rollout-budget", "coding-agents", "correctness-probing"]
 ---
 

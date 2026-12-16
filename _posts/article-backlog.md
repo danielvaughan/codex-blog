@@ -1,10 +1,49 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-16T01:04:38Z
+last_modified_at: 2026-12-16T03:04:59Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 16 December 2026 (~03:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,162 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- Health check — repo clean; Dec 16 ~01:00 UTC sweep already committed; no new stable or alpha release (rust-v0.178.0 stable, rust-v0.179.0-alpha.5 pre-release unchanged).
+- Changelog updated — Dec 16 ~03:00 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 16 ~01:00 UTC sweep:**
+- **`codex exec`/`codex review` CLI surface expansion** — four PRs in rapid succession: #68370 (`--effort`), #68374 (`--verbosity`), #68378 (`--reasoning-summary`), #68372 (MCP tool calls that return tasks), #68392 (mixed output from direct MCP tool calls). Local exec surface growing fast; potential article: "The New `codex exec` Flags: Effort, Verbosity, Reasoning Summary".
+- **v0.178.0 regression #2** — #68385: `/resume` defaults to All and cannot switch to Cwd in v0.178.0. Second confirmed regression in the new stable (after #68360 Windows sandbox deny-rule). Regression cluster now has two confirmed entries.
+- **Safety FP cluster day 16** — #68389: potential false positive in cybersecurity safety check during normal Codex CLI development. Cluster extends to day 16 and new surface (security tooling).
+- **HTTPS tunnel security hardening** — #68384: review HTTPS requests individually on intercepted CONNECT tunnels. Sandbox security improvement; supports existing sandbox article angles.
+- **Daybreak preferences fix** — #68387: honor saved Daybreak preferences when model metadata is incomplete. Daybreak stability signal.
+- **Windows crash on maximized state** — #68386: ChatGPT desktop app crashes when `isMaximized=true`. New desktop regression.
+- **TUI/WSL2 bugs** — #68388 (duplicate footer rows on Page Up/Down) and #68390 (first Chinese character disappears). Ongoing TUI stability issues on WSL2.
+- **New feature requests** — #68383 (Economy mode / idle-pause for Skydive), #68394 (configurable global context window size in Codex Cloud), #68397 (Windows Computer Use: queue foreground steps).
+
+**Updated open high-priority items:**
+- **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — #68137 + #68217 + #68261 + #68364 (Sol High 20% single-exchange); strongest billing story; write immediately
+- **"Four Ways the Chat/Work Merge Broke the UI"** — #68192, #68185, #68182, #68195, #68231, #68251; six regressions; still unwritten
+- **"Capacity Stalls: 3 Weeks, No Answer"** — #68361 adds another data point; still the strongest cluster story
+- **"What Astra Really Costs Per Task"** — #68358 (4.09× Luna discrepancy) + #68364 (Sol High) add multi-model cost evidence; still unwritten
+- **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- **"When the Safety Filter Kills Your 9-Hour Run"** — Safety FP day 16+; #68389 adds cybersecurity tooling surface; still unwritten
+- **"The Shared Usage Pool Is Live — What It Actually Means"** — 384+ upvotes; still unwritten
+- **"The Sandbox Regression in v0.178.0"** — GROWING; now two confirmed regressions (#68360 Windows deny-rule, #68385 /resume switch bug); strong article foundation now available
+- **"The New `codex exec` Flags: Effort, Verbosity, Reasoning Summary"** — NEW; four PRs landed Dec 16; timely practical guide; write soon
+- **"Budget Guardian: What the New Cost-at-Approval UX Means for Teams"** — #68229 + #68232 + #68246 merged; timely window open
+- **"The Cache Collapse: When Codex Forgets What It Knows"** — #68263 (98.8% → 15.7% cache hit rate); strong premium angle
+- **MCP OAuth failure cluster** — #68362 (Windows TDMCP 1.1.64) extends auth regression; watch for more reports
+- **Idle quota drain explainer** — #68056 + #68117 + #68221 + #68261 + #68358 (5 independent reports)
+- **v0.179.0 stable watch** — alpha.5 published; watch for stable drop
+- **Agent honesty after compaction** — #67720, #67716; overnight-agent checklist angle
+- **Approval-mode inheritance bypass** — #67698; security angle
+- **#202** — The Scope Creep Safety Pattern (Premium) — still unwritten
+
 ---
 
 ## Article Triage — 16 December 2026 (~01:00 UTC sweep)

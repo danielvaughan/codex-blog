@@ -2,7 +2,7 @@
 title: "Codex CLI Skills: When a 10-Word Prompt Beats a Production Artefact"
 description: "The skill ecosystem for AI coding agents has exploded. OpenAI's skills catalogue ships system-level skills like skill-creator and skill-installer bundled."
 date: 2026-04-09T06:13:00+00:00
-last_modified_at: 2026-12-16T01:04:38Z
+last_modified_at: 2026-12-16T03:04:59Z
 tags:
   - skills
   - minimalism
