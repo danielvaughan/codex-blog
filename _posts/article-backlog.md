@@ -1,10 +1,52 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-17T11:37:31Z
+last_modified_at: 2026-12-17T15:05:32Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 17 December 2026 (~15:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,163 articles, 134 premium. Substack drafts: 362.*
+
+**Done this pass:**
+- Health check — repo clean; stable unchanged (rust-v0.178.0); pre-release unchanged (rust-v0.179.0-alpha.5.1).
+- Changelog updated — Dec 17 ~15:00 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 17 ~09:30 UTC:**
+- 🔴 **Capacity crisis escalating** — #68870 (Pro throttled despite quota), #68864 (Plus: 307–369s retry loops), #68846 (Astra all tiers blocked), #68853 (severe latency across all clients), #68859 (server_overloaded while ChatGPT Web works), #68842 (HTTP 404 on /codex/responses). Seven independent reports in one sweep. Multi-model, multi-platform, now >5 days running.
+- 🔴 **Quota bidirectional failure** — #68852: Plus → Pro $100 upgrade drops quota from 27% → 0% immediately. Combined with yesterday's #68765 (Pro → Plus downgrade drops >90% → 22%), quota accounting is broken in both directions.
+- 🟠 **Guardian overhaul sprint** — 5 PRs (#68854, #68855, #68856, #68810, #68858) scoping Guardian scoring and classifier instructions per-model. Pre-stable hardening for v0.179.0.
+- 🟠 **DeepSeek gateway model mismatch** — #68873: gateway test sends `gpt-6.3-astra` when `deepseek-flash` is configured. Model routing bug in multi-model gateway path.
+- 🟡 **Safety FP day 17 (cont.)** — #68869 (cybersecurity FP on local bug fix), #68848 (crypto validation blocked). Still no fix or acknowledgement.
+
+**New high-priority article angles this sweep:**
+- **"Capacity Crisis Week: When Pro Doesn't Mean Priority"** — #68870, #68864, #68846, #68853, #68859; sufficient to write now.
+- **"The Quota System Is Broken Both Ways"** — #68852 (upgrade) + #68765 (downgrade); bidirectional failure documented; strongest billing story available.
+
+**Updated open high-priority items:**
+- 🔴 **"The Quota System Is Broken Both Ways"** — NEW this sweep; #68852+#68765+#68762; write immediately — most compelling billing story
+- 🔴 **"Capacity Crisis Week: When Pro Doesn't Mean Priority"** — NEW this sweep; #68870+cluster; write immediately
+- 🔴 **"Quota Shock After Downgrading from Pro"** — from ~07:30 sweep; #68765+#68762+#68752; still unwritten (now superseded/merged into "Both Ways" story above)
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster; write immediately
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — still unwritten; strongest long-term billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 confirmed; now multi-model; still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 17; now 7+ categories
+- 🟠 **"2.8 Million Goal Tokens and Still No Result"** — #68745; write soon
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606; write soon
+- 🟠 **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — #68689+#68688; write soon
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529; write soon
+- 🟠 **"The Goal System Breaks When You Remove a Traditional Goal"** — #68531; write soon
+- 🟠 **"What Astra Really Costs Per Task"** — now has credit-loss data (#68752+#68683) + capacity angle (#68846)
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+- 🟡 **"Codex Removed Its Session Recorder: What You Need to Know"** — #68750; write when time permits
+- 🟡 **"How Codex Is Getting Better at Bug Reports"** — #68619+#68620+#68699
+- 🟡 **v0.179.0 stable watch** — Guardian sprint near-complete; stable may be imminent
+
 ---
 
 ## Article Triage — 17 December 2026 (~07:30 UTC sweep)
