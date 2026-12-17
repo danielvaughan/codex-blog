@@ -1,7 +1,7 @@
 ---
 title: "ACM and the Agentic Context Management Thesis: Why Your Agent Should Decide When to Compress — and How to Build Lossless External Memory for Codex CLI"
 date: 2026-08-02T09:00:00+00:00
-last_modified_at: 2026-12-17T07:05:10Z
+last_modified_at: 2026-12-17T07:08:39Z
 tags: ["context-management", "compaction", "external-memory", "long-horizon", "ACM", "config.toml", "MCP", "session-management"]
 ---
 

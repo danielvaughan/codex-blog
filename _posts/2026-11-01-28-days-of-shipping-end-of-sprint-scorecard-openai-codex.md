@@ -1,7 +1,7 @@
 ---
 title: "28 Days of Shipping: The Final Scorecard"
 date: 2026-11-01T08:00:00+00:00
-last_modified_at: 2026-12-17T07:05:10Z
+last_modified_at: 2026-12-17T07:08:39Z
 parent: "Articles"
 nav_order: 1211
 tags:
