@@ -1,10 +1,51 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-16T19:05:18Z
+last_modified_at: 2026-12-17T01:05:13Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 17 December 2026 (~01:30 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,161 articles, 134 premium. Substack drafts: 361.*
+
+**Done this pass:**
+- Health check — repo clean; stable unchanged (rust-v0.178.0); pre-release unchanged (rust-v0.180.0-alpha.2); no v0.178.1 patch yet.
+- Changelog updated — Dec 17 ~01:30 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 16 ~19:00 UTC:**
+- 🔴 **Safety FP cluster (day 17)** — #68700: subagent read-only QA recovery path now triggering interruption. Cluster has expanded across six distinct surface areas over 17 days. No fix landed.
+- 🟠 **Remote Control / iOS feature cluster** — #68689 + #68688: users expect to monitor and control active Mac CLI sessions from iOS via App Server daemon; neither direction is implemented in v0.178.0. New article surface.
+- 🟠 **app-server plugin catalog performance regression** — #68694: `codex app-server` re-reads the GLOBAL plugin catalog on every tool-discovery request. New independent bug.
+- 🟠 **Audio transcription abort** — #68686: turns abort with "audio transcript provider returned an incomplete batch" across media formats. New surface.
+- 🟠 **Billing/token cluster: Astra mittel** — #68683: rapid token consumption confirmed on GPT-6.2 Astra mittel tier. Extends the billing cluster to the Astra model line.
+- 🟡 **Bug report enrichment PRs** — #68699: model request/response data now attachable to crash/hang reports; follows diagnostic logging cluster (#68619+#68620). Debuggability story strengthening.
+- 🟡 **Windows mobile↔desktop sync** — #68682 + #68681: messages sent from mobile don't appear on desktop; completed replies don't auto-scroll. Two independent Windows UX regressions.
+- 🟡 **Persistent mode scheduling** — #68697: feature request to allow explicitly requested scheduled tasks inside Persistent mode. Community seeking workarounds to the scheduling block.
+
+**New high-priority article angles this sweep:**
+- **"Safety FP Day 17: Six Surfaces, No Fix"** — full cluster summary now spanning cybersecurity dev, TB vaccines, financial code, project-name misclassification, and subagent QA recovery; strongest policy angle yet
+- **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — #68689+#68688; explains App Server daemon architecture and current iOS limitations; likely high-traffic explainer
+- **"How Codex Is Getting Better at Bug Reports"** — ties together #68619+#68620+#68699; a rare positive story about debuggability improvements in v0.178.x
+
+**Updated open high-priority items:**
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster; write immediately
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — still unwritten; strongest billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 confirmed; still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 17; now six distinct domains
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606; write soon
+- 🟠 **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — NEW this sweep; #68689+#68688
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529; write soon
+- 🟠 **"The Goal System Breaks When You Remove a Traditional Goal"** — #68531; write soon
+- 🟠 **"What Astra Really Costs Per Task"** — still unwritten; now has token-burn data from #68683
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+- 🟡 **"How Codex Is Getting Better at Bug Reports"** — NEW this sweep; #68619+#68620+#68699 tie together neatly
+- 🟡 **v0.178.1 patch watch** — startup-config (#68603), /resume Cwd (#68385), Windows sandbox (#68360) all still open
+
 ---
 
 ## Article Triage — 16 December 2026 (~19:00 UTC sweep)
