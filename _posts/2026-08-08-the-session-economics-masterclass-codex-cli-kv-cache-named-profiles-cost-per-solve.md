@@ -1,7 +1,7 @@
 ---
 title: "The Session Economics Masterclass: KV Cache Lifecycle, Named Profiles, and Cost-Per-Solve Budgeting for Codex CLI"
 date: 2026-08-08T09:00:00+00:00
-last_modified_at: 2026-12-17T10:28:55Z
+last_modified_at: 2026-12-17T11:37:31Z
 tags: ["codex-cli", "session-economics", "kv-cache", "named-profiles", "cost-per-solve", "prompt-caching", "compaction", "model-routing", "GPT-5.6"]
 ---
 

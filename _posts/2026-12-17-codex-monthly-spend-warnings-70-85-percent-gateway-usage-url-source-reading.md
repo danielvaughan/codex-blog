@@ -1,7 +1,7 @@
 ---
 title: "Codex's 70% and 85% Spend Warnings: They Belong to Gateway Providers, Not Persistent Mode"
 date: 2026-12-17T09:00:00+00:00
-last_modified_at: 2026-12-17T10:28:55Z
+last_modified_at: 2026-12-17T11:37:31Z
 tags:
   - codex-cli
   - spend-limits
@@ -32,7 +32,7 @@ It also runs only for the `ProviderUsage` snapshot source, the read of a provide
 
 ## What the transcript line looks like
 
-The used percentage is `100 - remaining_percent`, with `remaining_percent` clamped to 0-100. The code picks the highest threshold at or below it, using `rfind` over the two thresholds.[^3] A test in `status_and_layout.rs` walks a $100 limit through usage values and snapshots the transcript. Only two lines appear:[^6]
+The used percentage is `100 - remaining_percent`, with `remaining_percent` clamped to 0-100. The code picks the highest threshold at or below it, using `rfind` over the two thresholds.[^3] A test in `status_and_layout.rs` walks a \$100 limit through usage values and snapshots the transcript. Only two lines appear:[^6]
 
 ```text
 ⚠ Monthly spend is at 70% ($70.00 of $100.00 used). Run /status for details.
