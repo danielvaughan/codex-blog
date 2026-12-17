@@ -1,10 +1,54 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-17T01:05:13Z
+last_modified_at: 2026-12-17T07:05:10Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 17 December 2026 (~07:30 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,163 articles, 134 premium. Substack drafts: 362.*
+
+**Done this pass:**
+- Health check — repo clean; stable unchanged (rust-v0.178.0); new pre-release rust-v0.179.0-alpha.5.1 (02:05 UTC, empty notes, packaging patch).
+- Changelog updated — Dec 17 ~07:30 UTC sweep added to `notes/changelog-watch.md`.
+
+**Key developments since Dec 17 ~01:30 UTC:**
+- 🔵 **rust-v0.179.0-alpha.5.1** — patch build on alpha.5, published 02:05 UTC; empty release notes, likely a CI/packaging fix. No feature content.
+- 🟠 **TUI polish sprint (11 PRs in 6 hrs)** — caching (tool declarations, Cloud skills), RTL rendering, long-token highlight skip, Code Mode tool input bounds, Cloud reconnect queued-input fix, model-name normalisation. Notable: **opt-in session recorder removed** (#68750).
+- 🔴 **Billing/quota cluster: downgrade shock** — #68765 (Pro→Plus drops from >90% to 22% weekly quota immediately), #68762 (quota erodes faster than at launch), #68752 (471 credits lost on Plus/Windows with Astra attribution mismatch). Three independent reports with concrete figures in one sweep.
+- 🔴 **Safety FP cluster (day 17 cont.)** — #68747 extends cyber-security surface; now seven distinct domains over 17 days.
+- 🟠 **Goal token runaway** — #68745: 2,879,355 goal tokens consumed over nearly 8 hours without completing the defined task. First concrete token-count datapoint for goal system misfiring.
+- 🟠 **Cloud stuck turns** — #68759: Cloud thread gets stuck in ongoing turn after connection loss; no recovery path. PR #68767 (queued input reconciliation) landed same sweep — partial fix only.
+- 🟡 **CLI transparency gap** — #68761: Codex CLI does not show which commands it runs in Cloud conversations. #68742: NativeToolCall denials omit client assessment events.
+- 🟡 **Session recorder removed** — #68750: opt-in TUI session recorder gone from v0.179.0+; users relying on it need an alternative.
+
+**New high-priority article angles this sweep:**
+- **"Quota Shock After Downgrading from Pro: How Codex Trims Your Weekly Budget"** — #68765+#68762+#68752; downgrade drops quota from 90%+ to 22%; systematic erosion reports; credit-loss with attribution mismatch. Strong billing story with concrete figures; NOW SUFFICIENT TO WRITE.
+- **"2.8 Million Goal Tokens and Still No Result"** — #68745; goal system running for 8 hours, 2.8M tokens, no defined cutover delivered. First datapoint for goal token runaway; ties to the broader goals/persistent-mode cluster.
+- **"Codex Removed Its Session Recorder: What You Need to Know"** — #68750; feature removal in v0.179.0; practical note for affected users.
+
+**Updated open high-priority items:**
+- 🔴 **"Quota Shock After Downgrading from Pro"** — NEW this sweep; #68765+#68762+#68752; write immediately
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster; write immediately
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — still unwritten; strongest billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 confirmed; still unwritten
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 17; now seven distinct domains
+- 🟠 **"2.8 Million Goal Tokens and Still No Result"** — NEW this sweep; #68745; write soon
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606; write soon
+- 🟠 **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — #68689+#68688; write soon
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529; write soon
+- 🟠 **"The Goal System Breaks When You Remove a Traditional Goal"** — #68531; write soon
+- 🟠 **"What Astra Really Costs Per Task"** — now has credit-loss data from #68752+#68683
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+- 🟡 **"Codex Removed Its Session Recorder: What You Need to Know"** — NEW this sweep; #68750
+- 🟡 **"How Codex Is Getting Better at Bug Reports"** — #68619+#68620+#68699 tie together neatly
+- 🟡 **v0.179.0 stable watch** — 11 TUI PRs today + alpha.5.1 patch; v0.179.0 stable may be close
+
 ---
 
 ## Article Triage — 17 December 2026 (~01:30 UTC sweep)
