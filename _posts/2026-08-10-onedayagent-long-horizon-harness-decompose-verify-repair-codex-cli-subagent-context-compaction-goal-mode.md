@@ -1,7 +1,7 @@
 ---
 title: "OneDayAgent and the Long-Horizon Harness: Why Decompose-Verify-Repair Beats Growing a Single Session — and How to Wire It into Codex CLI"
 date: 2026-08-10T09:00:00+00:00
-last_modified_at: 2026-12-18T05:11:58Z
+last_modified_at: 2026-12-18T07:08:25Z
 tags: ["codex-cli", "long-horizon", "harness", "task-decomposition", "context-compaction", "subagent", "goal-mode", "verification", "OneDayAgent", "AgentIF-OneDay"]
 ---
 

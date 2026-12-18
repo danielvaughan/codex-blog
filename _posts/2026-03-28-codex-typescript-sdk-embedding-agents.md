@@ -2,7 +2,7 @@
 title: "The Codex TypeScript SDK: Embedding Agents in Your Own Tooling"
 description: "The Codex CLI is powerful in interactive mode, but its real leverage comes when you embed it programmatically. The Codex TypeScript SDK (@openai/codex-sdk)."
 date: 2026-03-28T09:00:00+00:00
-last_modified_at: 2026-12-18T05:11:58Z
+last_modified_at: 2026-12-18T07:08:25Z
 tags:
   - ecosystem
   - typescript-sdk

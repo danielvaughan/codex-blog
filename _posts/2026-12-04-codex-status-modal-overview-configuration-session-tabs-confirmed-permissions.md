@@ -1,7 +1,7 @@
 ---
 title: "What Codex /status Actually Reports: Three Tabs, Confirmed Permissions, and the Fields It Hides"
 date: 2026-12-04T12:00:00+00:00
-last_modified_at: 2026-12-18T05:11:58Z
+last_modified_at: 2026-12-18T07:08:25Z
 tags:
   - codex-cli
   - v0.174.0
