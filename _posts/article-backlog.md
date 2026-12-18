@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-18T11:04:31Z
+last_modified_at: 2026-12-18T11:35:22Z
 tags:
   - backlog
   - planning
@@ -90,7 +90,7 @@ tags:
 
 **Key developments since Dec 17 ~09:30 UTC:**
 - 🔴 **Capacity crisis escalating** — #68870 (Pro throttled despite quota), #68864 (Plus: 307–369s retry loops), #68846 (Astra all tiers blocked), #68853 (severe latency across all clients), #68859 (server_overloaded while ChatGPT Web works), #68842 (HTTP 404 on /codex/responses). Seven independent reports in one sweep. Multi-model, multi-platform, now >5 days running.
-- 🔴 **Quota bidirectional failure** — #68852: Plus → Pro $100 upgrade drops quota from 27% → 0% immediately. Combined with yesterday's #68765 (Pro → Plus downgrade drops >90% → 22%), quota accounting is broken in both directions.
+- 🔴 **Quota bidirectional failure** — #68852: Plus → Pro \$100 upgrade drops quota from 27% → 0% immediately. Combined with yesterday's #68765 (Pro → Plus downgrade drops >90% → 22%), quota accounting is broken in both directions.
 - 🟠 **Guardian overhaul sprint** — 5 PRs (#68854, #68855, #68856, #68810, #68858) scoping Guardian scoring and classifier instructions per-model. Pre-stable hardening for v0.179.0.
 - 🟠 **DeepSeek gateway model mismatch** — #68873: gateway test sends `gpt-6.3-astra` when `deepseek-flash` is configured. Model routing bug in multi-model gateway path.
 - 🟡 **Safety FP day 17 (cont.)** — #68869 (cybersecurity FP on local bug fix), #68848 (crypto validation blocked). Still no fix or acknowledgement.
