@@ -1,10 +1,57 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-18T19:05:33Z
+last_modified_at: 2026-12-18T23:06:09Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 18 December 2026 (~23:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,165 articles, 123 premium. Substack drafts: 365.*
+
+**Done this pass:**
+- Health check — repo clean; stable remains v0.179.0; latest alpha: rust-v0.180.0-alpha.8 (Dec 18, 22:17 UTC).
+- Changelog updated — Dec 18 ~23:00 UTC sweep written to `notes/changelog-watch.md`.
+- README article counts verified — 2,165 / 123 — no update needed.
+
+**Key developments since Dec 18 ~12:00 UTC:**
+- **rust-v0.180.0-alpha.7 + alpha.8** — Two more alpha builds shipped (17:34 and 22:17 UTC); no release notes on either. 20 PRs merged between them. 0.180 cycle is accelerating.
+- **Guardian v3 safety overhaul sprint** — Six PRs (#69232, #69233, #69234, #69235, #69238, #69245) restructure the Guardian safety reviewer in one evening session: centralised transcript tracking, actor-history replay in shadow reviews, user-intent-scoped evidence, transcript cursor forking. Largest Guardian refactor this cycle.
+- **Cyber-refusal model fallback (#69251)** — Codex now allows a one-time automatic model fallback after an eligible `cyber_policy` refusal. First tangible fix for the 18-day safety FP cluster (19 consecutive blocks documented in #69240 this same sweep). **Newsworthy.**
+- **Linux sandbox hardening** — #69225 (pin bind-mount sources with file descriptors) + #69252 (pin directories between nested writable mounts) — two independent sandbox security fixes shipped together.
+- **Plugin/workspace security** — #69247: executor-installed workspace plugin hooks are now verified before trust is granted.
+- **TUI polish** — #69257: Vim counts work in transcript select mode (`3j`, `5y`); #69206: draft text survives a completed turn.
+- **Capacity crisis (#69244)** — Cloud 403 + "Selected model is at capacity" now spans Pro and Plus simultaneously. No resolution; entering week 2.
+
+**New article angles this sweep:**
+- 🔴 **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — #69251 + #69240; 19-turn blocked session documented the same day the fix lands in alpha. Problem-to-resolution arc available NOW — write before it ships stable.
+- 🟠 **"Guardian v3: Inside Codex's Six-PR Safety Overhaul"** — #69232–#69245; technical depth piece on how Guardian tracks transcripts, scopes evidence, and runs shadow reviews. Strong for premium.
+- 🟠 **"The Linux Sandbox Gets Tighter: File Descriptor Pinning and Nested Mount Guards"** — #69225 + #69252; security-minded readers; ties into the ongoing sandbox hardening arc.
+
+**Open high-priority items (all previous + newly elevated):**
+- 🔴 **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — NEW this sweep; #69251 + #69240; write immediately while arc is fresh
+- 🔴 **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073; from ~12:00 sweep
+- 🔴 **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075; from ~12:00 sweep
+- 🔴 **"The Quota System Is Broken Both Ways"** — #68852 (upgrade) + #68765 (downgrade)
+- 🔴 **"Capacity Crisis Week: When Pro Doesn't Mean Priority"** — #68870+cluster; now #69244 adds Cloud 403 variant
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — strongest long-term billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 confirmed; now multi-model
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 18+; 7+ categories; now has fallback fix arc available
+- 🟠 **"Guardian v3: Inside Codex's Six-PR Safety Overhaul"** — NEW this sweep; premium candidate
+- 🟠 **"The Linux Sandbox Gets Tighter: File Descriptor Pinning and Nested Mount Guards"** — NEW this sweep; #69225 + #69252
+- 🟠 **"2.8 Million Goal Tokens and Still No Result"** — #68745 + fix PR #69042 in alpha
+- 🟠 **"You're Being Charged While Idle: The New Billing Anomaly"** — #69062
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606
+- 🟠 **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — #68689+#68688
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529
+- 🟠 **"What Astra Really Costs Per Task"** — #68752+#68683+capacity angle
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+
 ---
 
 ## Article Triage — 18 December 2026 (~12:00 UTC sweep)
