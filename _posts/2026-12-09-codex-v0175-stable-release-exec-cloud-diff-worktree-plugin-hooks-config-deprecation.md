@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.175.0 Stable: codex exec --cloud, Worktree-Wide /diff, Plugin Hooks, and the End of Legacy Commands"
 date: 2026-12-09T09:00:00+00:00
-last_modified_at: 2026-12-18T00:42:17Z
+last_modified_at: 2026-12-18T05:11:58Z
 tags:
   - codex-cli
   - v0.175.0

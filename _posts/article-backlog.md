@@ -1,10 +1,42 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-18T00:42:17Z
+last_modified_at: 2026-12-18T05:11:58Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 18 December 2026 (hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,163 articles, 123 premium. Substack drafts: 363.*
+
+**Done this pass:**
+- Health check — repo clean; v0.179.0 is now stable (Dec 17, 22:51 UTC); latest pre-release: rust-v0.180.0-alpha.3 (Dec 17, 21:39 UTC).
+- Changelog updated — Dec 18 v0.179.0 stable entry added to `notes/changelog-watch.md`.
+- Article written — `2026-12-18-codex-v0179-stable-sidebar-toggle-vim-copy-sandbox-retry-approval-cloud-pins.md` covers the new stable release.
+
+**Key developments since Dec 17 ~15:00 UTC:**
+- **v0.179.0 STABLE** — Released Dec 17, 22:51 UTC. Features: sidebar focus toggle (`Ctrl+X o`), Vim copy motions in transcript, Cloud task pinning, TUI file manager reveal, grouped transcript expand, MCP server autocomplete. Security fixes: unsandboxed retry now requires separate approval (#67933); read-only restrictions preserved through symlinks (#68036).
+- **v0.180.0-alpha.3** — Pre-release cut Dec 17, 21:39 UTC with empty notes. Watching for what lands in 0.180 stable.
+- **Capacity crisis** — Still no official acknowledgement; community threads continue to grow (rate limit thread: 1,069 posts, 12,910 views). No resolution since Dec ~13.
+
+**Open high-priority items (unchanged from previous sweep — still unwritten):**
+- 🔴 **"The Quota System Is Broken Both Ways"** — #68852 (upgrade) + #68765 (downgrade); bidirectional failure documented
+- 🔴 **"Capacity Crisis Week: When Pro Doesn't Mean Priority"** — #68870+cluster; server_overloaded multi-model multi-platform
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — strongest long-term billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 confirmed; now multi-model
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 18; 7+ categories
+- 🟠 **"2.8 Million Goal Tokens and Still No Result"** — #68745; write soon
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606
+- 🟠 **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — #68689+#68688
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529
+- 🟠 **"What Astra Really Costs Per Task"** — #68752+#68683+capacity angle
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+
 ---
 
 ## Article Triage — 17 December 2026 (~15:00 UTC sweep)

@@ -1,7 +1,7 @@
 ---
 title: "One Trigger, One Job? What Codex's Own Skill Creator and Skill Catalogue Code Actually Say"
 date: 2026-11-30T09:00:00+00:00
-last_modified_at: 2026-12-18T00:42:17Z
+last_modified_at: 2026-12-18T05:11:58Z
 nav_order: 2142
 tags:
   - codex-cli

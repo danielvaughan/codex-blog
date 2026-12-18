@@ -2,7 +2,7 @@
 title: "Goose by Block: MCP-Native Architecture and What Codex CLI Can Learn"
 description: "Goose — originally codename goose from Block (the company behind Square and Cash App)."
 date: 2026-04-07T08:00:00+00:00
-last_modified_at: 2026-12-18T00:42:17Z
+last_modified_at: 2026-12-18T05:11:58Z
 tags:
   - competitive-landscape
   - competitor-tools
