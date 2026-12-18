@@ -1,10 +1,51 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-18T10:23:58Z
+last_modified_at: 2026-12-18T11:04:31Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 18 December 2026 (~12:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,164 articles, 123 premium. Substack drafts: 365.*
+
+**Done this pass:**
+- Health check — repo clean; stable remains v0.179.0; latest alpha: rust-v0.180.0-alpha.5 (Dec 18, 04:19 UTC); 20 PRs merged since stable.
+- Changelog verified — Dec 18 09:30 UTC sweep already written to `notes/changelog-watch.md`.
+
+**Key developments since Dec 18 ~07:00 UTC:**
+- **App-server performance cluster** — #69071 (DB `quick_check` blocks `initialize`: 100ms budget stretches to minutes under memory pressure) + #69073 (115 runnable workers accumulate on model-refresh timeout storms). Two independent reports filed 5 minutes apart. TUI input routing refactor PRs (#69051, #69079) landed the same morning — may share a root with the app-server stall.
+- **Token budget fix shipped to alpha** — PR #69042 resolves per-turn token budget resolution (each turn now derives its budget from the active model, not a stale global default). This directly targets the Goals runaway pattern (#68745: 2.88M tokens in 8h). Expected in v0.180.0 stable or v0.179.1 patch.
+- **Web search reconnect hang** — #69075: 5/5 reconnect attempts, 20+ minutes blocked after web search completes. Affects all Pro users who use web search.
+- **Idle usage deduction** — #69062: quota consumed with no active session. New variant joining the billing trust cluster (quota wipe on upgrade/downgrade + Goals token spiral + now idle drain).
+- **Model availability gaps** — #69066 (Astra for Law missing entirely), #69065 (Video Understanding broken post-update 26.1215.22330), #69060 (selected model at capacity). Three distinct failure modes simultaneously active.
+- **Remote plugin hardening** — Three PRs (#69001, #69008, #69031) in quick succession address install atomicity, deduplication, and two-phase cache reconciliation. Plugin reliability was a known gap before the 0.180 cycle.
+
+**New article angles this sweep:**
+- 🔴 **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073; concrete new pattern with measurable impact (100ms → minutes); strong technical depth piece.
+- 🔴 **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075; reproducible, affects all Pro users who use web search; complements the capacity crisis arc.
+
+**Open high-priority items (all previous + newly elevated):**
+- 🔴 **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073; NEW this sweep
+- 🔴 **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075; NEW this sweep
+- 🔴 **"The Quota System Is Broken Both Ways"** — #68852 (upgrade) + #68765 (downgrade); bidirectional failure documented
+- 🔴 **"Capacity Crisis Week: When Pro Doesn't Mean Priority"** — #68870+cluster; server_overloaded multi-model multi-platform
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — strongest long-term billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 confirmed; now multi-model
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 18+; 7+ categories
+- 🟠 **"2.8 Million Goal Tokens and Still No Result"** — #68745 + fix PR #69042 now in alpha; good time to write (problem + fix arc available)
+- 🟠 **"You're Being Charged While Idle: The New Billing Anomaly"** — #69062; idle usage deduction; complements quota bidirectional failure
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606
+- 🟠 **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — #68689+#68688
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529
+- 🟠 **"What Astra Really Costs Per Task"** — #68752+#68683+capacity angle
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+
 ---
 
 ## Article Triage — 18 December 2026 (hourly sweep)
