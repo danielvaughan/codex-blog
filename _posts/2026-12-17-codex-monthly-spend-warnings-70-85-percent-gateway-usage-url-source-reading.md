@@ -1,7 +1,7 @@
 ---
 title: "Codex's 70% and 85% Spend Warnings: They Belong to Gateway Providers, Not Persistent Mode"
 date: 2026-12-17T09:00:00+00:00
-last_modified_at: 2026-12-19T07:08:05Z
+last_modified_at: 2026-12-19T07:09:41Z
 tags:
   - codex-cli
   - spend-limits

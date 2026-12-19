@@ -1,7 +1,7 @@
 ---
 title: "Codex Agent Plugin Hooks: Declare Them Under extensions.com.openai.hooks, Not a Top-Level hooks Key"
 date: 2026-12-18T09:00:00+00:00
-last_modified_at: 2026-12-19T07:08:05Z
+last_modified_at: 2026-12-19T07:09:41Z
 tags:
   - codex-cli
   - agent-plugins
@@ -10,6 +10,7 @@ tags:
   - security
   - trust
   - source-reading
+copy_edited: false
 ---
 
 The backlog idea was a guide to `plugin.json` hook declarations, and my own 9 December release article already described them with a `post-write` event and a top-level `"hooks"` object. I checked that against the source and it does not hold. This article replaces it with what `openai/codex` at `3acc776` (18 December 2026) actually does.
