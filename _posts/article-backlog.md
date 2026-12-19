@@ -1,10 +1,60 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-18T23:06:09Z
+last_modified_at: 2026-12-19T01:05:01Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 19 December 2026 (~01:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,165 articles, 123 premium. Substack drafts: 365.*
+
+**Done this pass:**
+- Health check — repo clean; stable remains v0.179.0; latest alpha: rust-v0.180.0-alpha.8 (Dec 18, 22:17 UTC) — no new release.
+- Changelog updated — Dec 19 ~01:00 UTC sweep written to `notes/changelog-watch.md`.
+- README article counts verified — 2,165 / 123 — no update needed.
+
+**Key developments since Dec 18 ~23:00 UTC:**
+- **TUI composer preview (#69270)** — Collapsed follow-up questions from the model are now previewed inline above the input area; small but meaningful UX improvement.
+- **Plugin reconciliation for persistent remote executors (#69268)** — Plugin reconciliation extended to always-registered remote executors, not just on-demand exec sessions. Part of the 0.180 plugin reliability arc.
+- **Test hardening (#69266)** — Sandbox, approval, and Git attribution tests stabilised; no user-facing change.
+- **Link hover fix (#69262)** — Wrapped multi-line URLs now highlight fully on hover.
+- **macOS workspace write-access failure (#69258 + #69274)** — HTTP 400 "No active workspace" on new chat open; local folder access broken in fresh sessions. Two independent reports filed within hours.
+- **Astra-to-Sol quota cascade (#69263)** — After an Astra High usage warning, GPT-6.2 Sol and GPT-6.1 also become inaccessible on iOS/Plus. Extends the quota trust cluster.
+- **Pro 500 allowance drain (#69273)** — Weekly allowance exhausted faster than expected under normal use. New variant joining the quota bidirectional failure arc.
+- **Windows installer regression (#69271)** — Fresh install fails with AppContainer access denied (0x80073CF6).
+
+**New article angles this sweep:**
+- 🔴 **"No Active Workspace: When a New macOS Chat Loses Write Access"** — #69258 + #69274; two independent same-day reports; concrete error (HTTP 400); affects everyday macOS Desktop users. Write now.
+- 🟠 **"Quota Cascade: Why an Astra Warning Silences Sol 6.2 and 6.1"** — #69263; systematic failure mode that makes the tier structure opaque; strong for the quota trust arc.
+- 🟡 **"Pro 500 Allowance Drains Faster Than Expected"** — #69273; new data point for the billing trust cluster; consider folding into the capacity crisis article rather than standalone.
+
+**Open high-priority items (all previous + newly elevated):**
+- 🔴 **"No Active Workspace: When a New macOS Chat Loses Write Access"** — NEW this sweep; #69258 + #69274; write immediately
+- 🔴 **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — #69251 + #69240; from Dec 18 ~23:00 sweep; still unwritten
+- 🔴 **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073; from ~12:00 sweep
+- 🔴 **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075; from ~12:00 sweep
+- 🔴 **"The Quota System Is Broken Both Ways"** — #68852 (upgrade) + #68765 (downgrade)
+- 🔴 **"Capacity Crisis Week: When Pro Doesn't Mean Priority"** — #68870+cluster; now #69244 adds Cloud 403 variant
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — strongest long-term billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 confirmed; now multi-model
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 18+; 7+ categories; now has fallback fix arc available
+- 🟠 **"Quota Cascade: Why an Astra Warning Silences Sol 6.2 and 6.1"** — NEW this sweep; #69263
+- 🟠 **"Guardian v3: Inside Codex's Six-PR Safety Overhaul"** — from Dec 18 ~23:00 sweep; premium candidate
+- 🟠 **"The Linux Sandbox Gets Tighter: File Descriptor Pinning and Nested Mount Guards"** — #69225 + #69252
+- 🟠 **"2.8 Million Goal Tokens and Still No Result"** — #68745 + fix PR #69042 in alpha
+- 🟠 **"You're Being Charged While Idle: The New Billing Anomaly"** — #69062
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606
+- 🟠 **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — #68689+#68688
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529
+- 🟠 **"What Astra Really Costs Per Task"** — #68752+#68683+capacity angle
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+
 ---
 
 ## Article Triage — 18 December 2026 (~23:00 UTC sweep)

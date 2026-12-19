@@ -1,7 +1,7 @@
 ---
 title: "Do Personalized Skills Help Coding Agents? Why Generic Guidance Outperforms Developer-Specific Preferences — and What It Means for Your AGENTS.md and Skill Catalog in Codex CLI"
 date: 2026-08-12T09:00:00+00:00
-last_modified_at: 2026-12-18T23:06:09Z
+last_modified_at: 2026-12-19T01:05:01Z
 tags: ["codex-cli", "AGENTS.md", "skills", "personalization", "generic-skills", "SKILL.md", "agent-plugins", "developer-preferences", "SWE-chat", "coding-agent-configuration"]
 ---
 
