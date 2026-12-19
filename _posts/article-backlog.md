@@ -1,10 +1,61 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-19T03:14:02Z
+last_modified_at: 2026-12-19T05:12:37Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 19 December 2026 (~05:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,165 articles, 123 premium. Substack drafts: 365.*
+
+**Done this pass:**
+- Health check — repo clean; stable remains v0.179.0; latest alpha: rust-v0.180.0-alpha.8 (Dec 18, 22:17 UTC) — no new release.
+- Changelog updated — Dec 19 ~05:00 UTC sweep written to `notes/changelog-watch.md`.
+
+**Key developments since Dec 19 ~03:00 UTC:**
+- **Skydive Windows crash cluster** (#69304–#69307, #69314, #69315) — Six issues in under 90 minutes covering stale process conflicts, Entra ID permission failures, keyboard shortcut registration, input injection breakage, memory write errors, and display-switch crashes. Most concentrated single-component failure cluster this cycle.
+- **macOS workspace degradation expands** (#69317) — File saving/attachment failures, workspace access loss, missing compaction, and long-conversation performance decline; extends the #69258/#69274 workspace cluster.
+- **Cyber-policy FP: CUDA debugging** (#69313) — 18+ day arc continues; CUDA inference-engine performance work now flagged.
+- **TUI scroll reveal** (#69318) — Scrolling to the top of the TUI now loads earlier messages; previously hidden.
+- **Model catalog ETag refresh** (#69310) — Per-model ETag mismatches now trigger targeted catalog refresh rather than waiting for full poll cycle.
+- **Bounded parallel plugin downloads** (#69303) — Reconciliation latency reduced for plugin-heavy workspaces.
+
+**New article angles this sweep:**
+- 🔴 **"Skydive on Windows Is Broken: Six Failures in Ninety Minutes"** — #69304 + #69305 + #69306 + #69307 + #69314 + #69315; most acute Windows Skydive cluster to date; covers stale processes, Entra ID, keyboard shortcuts, input injection, memory errors, and display-switch crashes. Write now.
+- 🟠 **"macOS Workspace Reliability at Rock Bottom: File Saves, Access Loss, and Compaction Failures"** — #69317 + #69258 + #69274; three issues forming a coherent degradation picture for macOS Desktop users; premium candidate.
+- 🟡 **"The Model Catalog Staleness Fix"** — #69310; small but useful explainer on how ETag-based catalog refresh now works; consider folding into a broader "invisible improvements" roundup.
+
+**Open high-priority items (all previous + newly elevated):**
+- 🔴 **"Skydive on Windows Is Broken: Six Failures in Ninety Minutes"** — NEW this sweep; #69304–#69307 + #69314 + #69315; write immediately
+- 🔴 **"No Active Workspace: When a New macOS Chat Loses Write Access"** — #69258 + #69274; from Dec 19 ~01:00 sweep; still unwritten
+- 🔴 **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — #69251 + #69240; from Dec 18 ~23:00 sweep; still unwritten
+- 🔴 **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073; from ~12:00 sweep
+- 🔴 **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075; from ~12:00 sweep
+- 🔴 **"The Quota System Is Broken Both Ways"** — #68852 (upgrade) + #68765 (downgrade)
+- 🔴 **"Capacity Crisis Week: When Pro Doesn't Mean Priority"** — #68870+cluster; now #69244 adds Cloud 403 variant
+- 🔴 **"The Switch-Over Defect: Controlled Reproduction on Plus — Sol High and Sol Medium Confirmed"** — #68524+cluster
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — strongest long-term billing story
+- 🔴 **"Four Ways the Chat/Work Merge Broke the UI"** — still unwritten
+- 🔴 **"Capacity Stalls: 4 Weeks, No Answer"** — Pro-200 confirmed; now multi-model
+- 🔴 **"When the Safety Filter Kills Your 9-Hour Run"** — day 18+; 7+ categories; now has fallback fix arc available; CUDA variant added
+- 🟠 **"macOS Workspace Reliability at Rock Bottom"** — NEW this sweep; #69317 + #69258 + #69274
+- 🟠 **"Usage-Limit Burn: 5 Hours Gone in 14 Minutes"** — #69287; most acute token-spiral instance; from Dec 19 ~03:00 sweep
+- 🟠 **"MCP Tool Calls Fail on Linux Desktop ChatGPT Work"** — #69291; callerSource regression; from Dec 19 ~03:00 sweep
+- 🟠 **"Quota Cascade: Why an Astra Warning Silences Sol 6.2 and 6.1"** — #69263; from Dec 19 ~01:00 sweep
+- 🟠 **"Guardian v3: Inside Codex's Six-PR Safety Overhaul"** — from Dec 18 ~23:00 sweep; premium candidate
+- 🟠 **"The Linux Sandbox Gets Tighter: File Descriptor Pinning and Nested Mount Guards"** — #69225 + #69252
+- 🟠 **"2.8 Million Goal Tokens and Still No Result"** — #68745 + fix PR #69042 in alpha
+- 🟠 **"You're Being Charged While Idle: The New Billing Anomaly"** — #69062
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606
+- 🟠 **"Remote Control From Your iPhone: What Codex iOS Can (and Can't) Do"** — #68689+#68688
+- 🟠 **"exec-server Silently Drops Output Over 1 MiB"** — #68529
+- 🟠 **"What Astra Really Costs Per Task"** — #68752+#68683+capacity angle
+- 🟠 **"Persistent Mode on Astra: 84% Request Blocked"** — still unwritten
+- 🟠 **"The Shared Usage Pool Is Live — What It Actually Means"** — still unwritten
+
 ---
 
 ## Article Triage — 19 December 2026 (~01:00 UTC sweep)
