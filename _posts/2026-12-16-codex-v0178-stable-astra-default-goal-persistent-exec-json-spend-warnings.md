@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.178.0 Stable: GPT-6.3 Astra Default, /goal and /persistent Commands, exec --json Completeness, and Spend Warnings"
 date: 2026-12-16T00:00:00+00:00
-last_modified_at: 2026-12-19T01:05:01Z
+last_modified_at: 2026-12-19T03:14:02Z
 tags:
   - codex-cli
   - v0.178.0
@@ -33,13 +33,13 @@ This is a significant nudge: if you have been leaving model selection at the pla
 
 ### /goal and /persistent commands
 
-Three new slash commands land for session control:
+Two new slash commands and a keyboard enhancement land for session control:
 
 - `/goal` followed by your task description puts the session into Goal mode — Codex works toward the stated objective autonomously.
 - `/persistent` toggles Persistent mode, keeping the session alive between turns.
 - `Tab` can now steer the current turn even while the session is sleeping (#67312, #67313, #67314, #67315).
 
-These commands provide explicit, documented entry points for the long-running session workflows that previously required workarounds or were only partially exposed through configuration.
+These provide explicit, documented entry points for the long-running session workflows that previously required workarounds or were only partially exposed through configuration.
 
 ### Windows Cloud integration via /agents
 
