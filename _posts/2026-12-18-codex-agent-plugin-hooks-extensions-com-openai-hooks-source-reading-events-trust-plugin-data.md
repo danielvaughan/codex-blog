@@ -1,7 +1,7 @@
 ---
 title: "Codex Agent Plugin Hooks: Declare Them Under extensions.com.openai.hooks, Not a Top-Level hooks Key"
 date: 2026-12-18T09:00:00+00:00
-last_modified_at: 2026-12-19T07:11:16Z
+last_modified_at: 2026-12-19T10:07:25Z
 tags:
   - codex-cli
   - agent-plugins
@@ -10,7 +10,7 @@ tags:
   - security
   - trust
   - source-reading
-copy_edited: false
+copy_edited: true
 ---
 
 The backlog idea was a guide to `plugin.json` hook declarations, and my own 9 December release article already described them with a `post-write` event and a top-level `"hooks"` object. I checked that against the source and it does not hold. This article replaces it with what `openai/codex` at `3acc776` (18 December 2026) actually does.
@@ -52,11 +52,11 @@ A handler is either `"type": "command"` or `"type": "mcp_tool"`. A command handl
 
 ## What a hook command can rely on
 
-When Codex runs a plugin's hook it sets `PLUGIN_ROOT` and `PLUGIN_DATA`, plus `CLAUDE_PLUGIN_ROOT` and `CLAUDE_PLUGIN_DATA` copies that the comment says exist for compatibility with existing plugins.[^12] The PR says Agent Plugin hooks get the same isolated data directory as the plugin's stdio MCP servers. If Codex cannot create that directory, it disables all of that plugin's hooks and reports a warning.[^13]
+When Codex runs a plugin's hook, it sets `PLUGIN_ROOT` and `PLUGIN_DATA`, plus `CLAUDE_PLUGIN_ROOT` and `CLAUDE_PLUGIN_DATA` aliases, which the comment says exist for compatibility with existing plugins.[^12] The PR says Agent Plugin hooks get the same isolated data directory as the plugin's stdio MCP servers. If Codex cannot create that directory, it disables all of that plugin's hooks and reports a warning.[^13]
 
 ## Trust: declared does not mean running
 
-A hook does not run until it is trusted. Discovery gives each hook a status of `Trusted`, `Modified`, `Untrusted` or `Managed`, from comparing a hash of the declaration against the stored approval for that hook.[^14] For plugin hooks, the approval also records a hash of the plugin's contents, and each execution re-hashes the bundle. If it changed, the run fails with "plugin contents changed; hook approval required".[^15]
+A hook does not run until it is trusted. Discovery gives each hook a status of `Trusted`, `Modified`, `Untrusted` or `Managed`, by comparing a hash of the declaration against the stored approval for that hook.[^14] For plugin hooks, the approval also records a hash of the plugin's contents, and each execution re-hashes the bundle. If it changed, the run fails with "plugin contents changed; hook approval required".[^15]
 
 So editing a script inside an approved plugin invalidates the approval, not just editing the declaration. The content hash covers bundle files but skips `__pycache__`, `.venv`, `.pyc` and `.egg-info`. The source comment says it detects source changes, not tampering inside those runtime artifacts.[^16]
 

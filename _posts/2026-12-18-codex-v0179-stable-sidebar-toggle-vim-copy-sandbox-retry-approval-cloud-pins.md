@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.179.0 Stable: Sidebar Toggle, Vim Copy Motions, Separate Approval for Unsandboxed Retries, and Cloud Pins"
 date: 2026-12-18T01:00:00+00:00
-last_modified_at: 2026-12-19T07:11:16Z
+last_modified_at: 2026-12-19T10:07:25Z
 tags:
   - codex-cli
   - v0.179.0
@@ -10,7 +10,7 @@ tags:
   - sandbox
   - vim
   - cloud
-copy_edited: false
+copy_edited: true
 ---
 
 **Release date:** 17 December 2026, 22:51 UTC

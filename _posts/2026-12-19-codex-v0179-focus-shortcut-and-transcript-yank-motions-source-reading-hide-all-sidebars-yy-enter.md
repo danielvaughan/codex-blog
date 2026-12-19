@@ -1,7 +1,7 @@
 ---
 title: "Codex v0.179.0 Focus Shortcut and Transcript Yank Motions: What Three Pull Requests Actually Do"
 date: 2026-12-19T09:00:00+00:00
-last_modified_at: 2026-12-19T07:11:16Z
+last_modified_at: 2026-12-19T10:07:25Z
 tags:
   - codex-cli
   - v0.179.0
@@ -10,7 +10,7 @@ tags:
   - keybindings
   - transcript
   - source-reading
-copy_edited: false
+copy_edited: true
 ---
 
 The [v0.179.0 release notes](https://github.com/openai/codex/releases/tag/rust-v0.179.0) list three terminal UI changes in one line each: a shortcut to hide both sidebars (#68006), Vim-style yank motions in transcript select mode (#67780), and `Enter` to open links there (#67667). This article reads those three pull requests and the code at the release tag (`def35dcf1e`) to say what each one does. It supplements the [release summary](2026-12-18-codex-v0179-stable-sidebar-toggle-vim-copy-sandbox-retry-approval-cloud-pins.md); it does not repeat it.

@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.178.0 Stable: GPT-6.3 Astra Default, /goal and /persistent Commands, exec --json Completeness, and Spend Warnings"
 date: 2026-12-16T00:00:00+00:00
-last_modified_at: 2026-12-19T07:11:16Z
+last_modified_at: 2026-12-19T10:07:25Z
 tags:
   - codex-cli
   - v0.178.0
@@ -11,7 +11,7 @@ tags:
   - persistent-mode
   - codex-exec
   - billing
-copy_edited: false
+copy_edited: true
 ---
 
 **Release date:** 15 December 2026, 22:13 UTC
