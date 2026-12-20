@@ -2,7 +2,7 @@
 title: "Codex Through the Glass: Email as a Codex Interface"
 description: "Email is the most universal interface — and the most underestimated one for AI agents. How to build an email-driven Codex harness for async business workflows."
 date: 2026-06-12T20:06:00+00:00
-last_modified_at: 2026-12-20T07:07:58Z
+last_modified_at: 2026-12-20T10:05:31Z
 series: "Codex Through the Glass"
 series_order: 7
 tags:

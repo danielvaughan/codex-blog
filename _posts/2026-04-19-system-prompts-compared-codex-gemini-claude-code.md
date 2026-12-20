@@ -1,7 +1,7 @@
 ---
 title: "The DNA of Coding Agents: Codex CLI vs Gemini CLI vs Claude Code vs Pi — System Prompts Compared"
 date: 2026-04-19T00:00:00+00:00
-last_modified_at: 2026-12-20T07:07:58Z
+last_modified_at: 2026-12-20T10:05:31Z
 tags:
   - codex-cli
   - gemini-cli

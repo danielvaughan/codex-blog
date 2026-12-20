@@ -1,7 +1,7 @@
 ---
 title: "6,202 Model Calls, 35 Turns: What One Tool-Heavy Astra Session Actually Cost"
 date: 2026-12-20T07:00:00+00:00
-last_modified_at: 2026-12-20T07:07:58Z
+last_modified_at: 2026-12-20T10:05:31Z
 tags:
   - codex-cli
   - astra
@@ -46,7 +46,7 @@ Together these three reports, plus #69466, describe a pattern on v0.179.0 stable
 
 None of the four reports includes OpenAI's response or a confirmed root cause.
 
-## VS Code adds a fourth data point
+## VS Code adds a fifth data point
 
 A fifth report, #69474 (21:24 UTC, 19 December), describes a VS Code Codex session entering a read-only tool-call loop — the agent was calling read-only tools repeatedly with no productive output — and consuming 65 percentage points of the 5-hour allowance before the user manually stopped it.[^5] This is distinct from the Windows desktop Astra session in #69466 but illustrates the same underlying pattern: internal tool-call iteration that the user cannot observe or interrupt in time.
 
@@ -54,7 +54,7 @@ A fifth report, #69474 (21:24 UTC, 19 December), describes a VS Code Codex sessi
 
 The reports establish data points but do not establish cause:
 
-- Whether 6,202 calls on 35 turns is a Astra-specific behaviour, a v0.179.0 regression, a Windows platform issue, or the expected result of a genuinely complex tool-using session.
+- Whether 6,202 calls on 35 turns is an Astra-specific behaviour, a v0.179.0 regression, a Windows platform issue, or the expected result of a genuinely complex tool-using session.
 - Whether the December 19 allowance inflection is a server-side billing change, a client-side change in how calls are batched or counted, a change in Astra's internal orchestration, or something else.
 - Whether a v0.179.1 patch would address any of these.
 
