@@ -1,10 +1,62 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-19T10:26:51Z
+last_modified_at: 2026-12-20T01:06:56Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 20 December 2026 (~01:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,165 articles, 123 premium. Substack drafts: 365.*
+
+**Done this pass:**
+- Health check — repo clean; stable remains v0.179.0; latest alpha: rust-v0.180.0-alpha.8 (Dec 18, 22:17 UTC) — no new release.
+- Changelog updated — Dec 20 ~01:00 UTC sweep written to `notes/changelog-watch.md`.
+- 2 PRs merged overnight (#69471, #69475); 42+ new issues filed since Dec 19 17:00 UTC.
+
+**Key developments since Dec 19 ~17:00 UTC:**
+- **Dec 19 billing inflection confirmed** (#69458, #69464) — Two independent reports name December 19 as the day Plus 5-hour allowances started draining at a materially higher rate under comparable usage. Combined with the cold-start 10× drain quantified at 07:54 UTC yesterday (#69340), v0.179.0 is now the named regression build for the billing trust cluster.
+- **Astra 6,202-call session** (#69466) — A single tool-heavy Astra 6.3 session on Windows desktop logged 6,202 model calls across 35 turns (~177 calls/turn). The most extreme over-billing evidence in the entire Astra cycle.
+- **VS Code quota loop** (#69474) — VS Code Codex entered a read-only tool-call loop and consumed 65 percentage points of the 5-hour allowance with no productive output; first VS Code-specific quantified quota loss.
+- **Skydive Windows cluster at 12+ issues** — Three more Skydive Windows issues overnight (#69491, #69482, #69465), expanding to task-persistence, freeze-on-relaunch, and input-injection failure modes.
+- **macOS OOM crash** (#69459) — 127 GB application memory allocated on a 16 GB Intel Mac, leading to system crash. Likely shares root cause with the node_repl TCP socket leak (#69337) from Dec 19.
+- **Code Mode panic** (#69496) — Mid-turn auto-compaction can orphan a pending `notify()` callback and trigger `error_or_panic` in long Code Mode sessions.
+- **MCP + TUI polish merged** — #69475 (MCP thread connection reuse) and #69471 (TUI working-row pin during streaming) are the only PRs merged overnight.
+
+**New article angles this sweep:**
+- 🔴 **"Dec 19 Was the Day Codex Plus Allowances Started Draining Faster"** — #69458 + #69464 + #69340; write before Dec 21
+- 🔴 **"6,202 Model Calls, 35 Turns: The True Cost of a Tool-Heavy Astra Session"** — #69466; write immediately
+- 🟠 **"VS Code + Codex: A Read-Only Loop That Burned 65% of My Quota"** — #69474
+- 🟠 **"PyTorch in the macOS Sandbox: Why sysctl Is the Problem"** — #69472
+- 🟡 **"The Case for Concurrency Metering: What If Codex Charged Per Agent, Not Per Hour?"** — #69488; premium candidate
+
+**Open high-priority items (all previous + newly elevated):**
+- 🔴 **"Dec 19 Was the Day Codex Plus Allowances Started Draining Faster"** — NEW this sweep; #69458 + #69464 + #69340; write before Dec 21
+- 🔴 **"6,202 Model Calls, 35 Turns: The True Cost of a Tool-Heavy Astra Session"** — NEW this sweep; #69466; write immediately
+- 🔴 **"Skydive on Windows Is Broken: Six Failures in Ninety Minutes"** — from Dec 19 ~05:00; #69304–#69307 + #69314 + #69315; now 12+ issues; still unwritten
+- 🔴 **"No Active Workspace: When a New macOS Chat Loses Write Access"** — #69258 + #69274; still unwritten
+- 🔴 **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — #69251 + #69240; still unwritten
+- 🔴 **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073; still unwritten
+- 🔴 **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075; still unwritten
+- 🔴 **"The Quota System Is Broken Both Ways"** — #68852 + #68765
+- 🔴 **"Capacity Crisis Week: When Pro Doesn't Mean Priority"** — #68870+cluster
+- 🔴 **"The Hidden Cost of the Chat/Work Merge: 51% Fewer Tokens"** — still unwritten
+- 🔴 **"The Cold-Start Tax: Codex Is Draining Your Allowance Before You Type a Word"** — #69340; still unwritten
+- 🟠 **"VS Code + Codex: A Read-Only Loop That Burned 65% of My Quota"** — NEW this sweep; #69474
+- 🟠 **"macOS Workspace Reliability at Rock Bottom"** — #69317 + #69258 + #69274
+- 🟠 **"Usage-Limit Burn: 5 Hours Gone in 14 Minutes"** — #69287
+- 🟠 **"MCP Tool Calls Fail on Linux Desktop ChatGPT Work"** — #69291
+- 🟠 **"Guardian v3: Inside Codex's Six-PR Safety Overhaul"** — premium candidate
+- 🟠 **"PyTorch in the macOS Sandbox: Why sysctl Is the Problem"** — NEW this sweep; #69472
+- 🟠 **"2.8 Million Goal Tokens and Still No Result"** — #68745 + fix PR #69042
+- 🟠 **"You're Being Charged While Idle: The New Billing Anomaly"** — #69062
+- 🟠 **"CLI 0.178.0 Ignores Your Default Model on Startup"** — #68603+#68605+#68606
+- 🟠 **"What Astra Really Costs Per Task"** — #68752+#68683+capacity angle; now #69466 adds 6,202-call data point
+- 🟡 **"The Case for Concurrency Metering"** — NEW this sweep; #69488; premium candidate
+- 🟡 **"Your Codex CLI 2026 in Numbers"** — time-pressured; before Dec 25
+
 ---
 
 ## Article Triage — 19 December 2026 (~05:00 UTC sweep)

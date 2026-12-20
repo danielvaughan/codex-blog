@@ -1,7 +1,7 @@
 ---
 title: "Why Review Alone Can't Scale: The Three-Layer Supervision Playbook"
 date: 2026-10-21T10:00:00+00:00
-last_modified_at: 2026-12-19T10:26:51Z
+last_modified_at: 2026-12-20T01:06:56Z
 parent: "Articles"
 nav_order: 1195
 tags:

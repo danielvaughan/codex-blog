@@ -1,7 +1,7 @@
 ---
 title: "Self-Evolving Coding Agents: Taxonomy, Signals, and What Codex CLI Can Do Today"
 date: 2026-08-27T09:00:00+00:00
-last_modified_at: 2026-12-19T10:26:51Z
+last_modified_at: 2026-12-20T01:06:56Z
 tags: ["codex-cli", "self-evolving-agents", "memory", "skills", "AGENTS.md", "hooks", "arXiv", "agent-evolution", "SWE-bench"]
 ---
 
