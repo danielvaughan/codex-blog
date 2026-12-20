@@ -1,7 +1,7 @@
 ---
 title: "Active-SWE: Why Your Coding Agent Waits for Bug Reports — and How to Build a Proactive Discovery Workflow in Codex CLI"
 date: 2026-08-07T09:00:00+00:00
-last_modified_at: 2026-12-20T01:06:56Z
+last_modified_at: 2026-12-20T05:21:40Z
 tags: ["active-swe", "proactive-bug-fixing", "codex-cli", "benchmark", "code-review", "code-quality", "AGENTS.md", "security-scanning"]
 ---
 

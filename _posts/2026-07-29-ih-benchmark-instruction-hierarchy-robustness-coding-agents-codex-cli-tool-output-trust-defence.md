@@ -1,7 +1,7 @@
 ---
 title: "IH-Benchmark and the Instruction Hierarchy Gap: Why Your Codex CLI Agent Obeys Rogue Tool Outputs More Than You Think"
 date: 2026-07-29T09:00:00+00:00
-last_modified_at: 2026-12-20T01:06:56Z
+last_modified_at: 2026-12-20T05:21:40Z
 tags: ["codex-cli", "instruction-hierarchy", "security", "tool-output-trust", "IH-Benchmark", "prompt-injection", "AGENTS.md", "hooks"]
 ---
 

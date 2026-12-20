@@ -1,7 +1,7 @@
 ---
 title: "AgenTag and Open-World Agent Attribution: Why PR Descriptions Reveal More Than Code Diffs — and What It Means for Codex CLI Commit Governance"
 date: 2026-08-13T09:00:00+00:00
-last_modified_at: 2026-12-20T01:06:56Z
+last_modified_at: 2026-12-20T05:21:40Z
 tags: ["codex-cli", "agent-attribution", "behavioural-fingerprints", "commit-messages", "pull-requests", "governance", "AgenTag", "contrastive-learning", "open-world-recognition", "Co-Authored-By"]
 ---
 

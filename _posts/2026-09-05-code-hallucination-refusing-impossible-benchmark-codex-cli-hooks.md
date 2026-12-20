@@ -3,7 +3,7 @@ title: "Refusing the Impossible: What the Code Hallucination Benchmark Reveals â
 parent: "Articles"
 nav_order: 1127
 date: 2026-09-05T09:00:00+00:00
-last_modified_at: 2026-12-20T01:06:56Z
+last_modified_at: 2026-12-20T05:21:40Z
 tags: ["codex-cli", "code-hallucination", "supply-chain", "PostToolUse", "AGENTS.md", "security", "LLM-evaluation", "package-safety"]
 ---
 

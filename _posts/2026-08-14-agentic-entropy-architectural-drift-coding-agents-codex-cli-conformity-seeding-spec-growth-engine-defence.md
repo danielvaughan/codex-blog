@@ -1,7 +1,7 @@
 ---
 title: "Agentic Entropy and Architectural Drift: Why Your Coding Agent's Passing Tests Hide Structural Decay — and How Codex CLI's Layered Defences Fight Back"
 date: 2026-08-14T09:00:00+00:00
-last_modified_at: 2026-12-20T01:06:56Z
+last_modified_at: 2026-12-20T05:21:40Z
 tags: ["codex-cli", "agentic-entropy", "architectural-drift", "conformity-seeding", "spec-growth-engine", "AGENTS.md", "PostToolUse", "code-review", "software-architecture"]
 ---
 

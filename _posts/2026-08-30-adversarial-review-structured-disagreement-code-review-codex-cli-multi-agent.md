@@ -1,7 +1,7 @@
 ---
 title: "Adversarial Review: Why Structured Disagreement Beats Consensus in Agentic Code Review — and How to Wire It in Codex CLI"
 date: 2026-08-30T11:00:00+00:00
-last_modified_at: 2026-12-20T01:06:56Z
+last_modified_at: 2026-12-20T05:21:40Z
 tags: ["codex-cli", "multi-agent", "code-review", "adversarial-review", "structured-disagreement", "subagents", "AGENTS.md", "harness-engineering"]
 ---
 

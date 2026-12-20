@@ -1,18 +1,21 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-20T01:06:56Z
+last_modified_at: 2026-12-20T05:21:40Z
 tags:
   - backlog
   - planning
 ---
 
-## Article Triage — 20 December 2026 (~01:00 UTC sweep)
+## Article Triage — 20 December 2026 (~07:00 UTC sweep)
 
-*Automated hourly KB review (Andy). Library: 2,165 articles, 123 premium. Substack drafts: 365.*
+*Automated hourly KB review (Andy). Library: 2,166 articles, 123 premium. Substack drafts: 365.*
 
 **Done this pass:**
-- Health check — repo clean; stable remains v0.179.0; latest alpha: rust-v0.180.0-alpha.8 (Dec 18, 22:17 UTC) — no new release.
+- Health check — repo clean; stable remains v0.179.0; no new release since last sweep.
+- Article written: **“6,202 Model Calls, 35 Turns: What One Tool-Heavy Astra Session Actually Cost”** → `articles/2026-12-20-astra-6202-model-calls-35-turns-true-cost-tool-heavy-session.md`
+
+**Previous sweep (01:00 UTC):**
 - Changelog updated — Dec 20 ~01:00 UTC sweep written to `notes/changelog-watch.md`.
 - 2 PRs merged overnight (#69471, #69475); 42+ new issues filed since Dec 19 17:00 UTC.
 
@@ -27,14 +30,14 @@ tags:
 
 **New article angles this sweep:**
 - 🔴 **"Dec 19 Was the Day Codex Plus Allowances Started Draining Faster"** — #69458 + #69464 + #69340; write before Dec 21
-- 🔴 **"6,202 Model Calls, 35 Turns: The True Cost of a Tool-Heavy Astra Session"** — #69466; write immediately
+- ✅ **"6,202 Model Calls, 35 Turns: The True Cost of a Tool-Heavy Astra Session"** — WRITTEN Dec 20 ~07:00 UTC → `articles/2026-12-20-astra-6202-model-calls-35-turns-true-cost-tool-heavy-session.md`
 - 🟠 **"VS Code + Codex: A Read-Only Loop That Burned 65% of My Quota"** — #69474
 - 🟠 **"PyTorch in the macOS Sandbox: Why sysctl Is the Problem"** — #69472
 - 🟡 **"The Case for Concurrency Metering: What If Codex Charged Per Agent, Not Per Hour?"** — #69488; premium candidate
 
 **Open high-priority items (all previous + newly elevated):**
 - 🔴 **"Dec 19 Was the Day Codex Plus Allowances Started Draining Faster"** — NEW this sweep; #69458 + #69464 + #69340; write before Dec 21
-- 🔴 **"6,202 Model Calls, 35 Turns: The True Cost of a Tool-Heavy Astra Session"** — NEW this sweep; #69466; write immediately
+- ✅ **"6,202 Model Calls, 35 Turns: The True Cost of a Tool-Heavy Astra Session"** — WRITTEN Dec 20 ~07:00 UTC → `articles/2026-12-20-astra-6202-model-calls-35-turns-true-cost-tool-heavy-session.md`
 - 🔴 **"Skydive on Windows Is Broken: Six Failures in Ninety Minutes"** — from Dec 19 ~05:00; #69304–#69307 + #69314 + #69315; now 12+ issues; still unwritten
 - 🔴 **"No Active Workspace: When a New macOS Chat Loses Write Access"** — #69258 + #69274; still unwritten
 - 🔴 **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — #69251 + #69240; still unwritten
