@@ -2,7 +2,7 @@
 title: "Codex CLI v0.166.0 Alpha Sprint: Enterprise OpenTelemetry, PEM Client Identities, and `codex doctor --network-only`"
 parent: "Articles"
 date: 2026-10-28T08:00:00+00:00
-last_modified_at: 2026-12-20T05:21:40Z
+last_modified_at: 2026-12-20T07:07:58Z
 nav_order: 1209
 tags:
   - codex-cli
