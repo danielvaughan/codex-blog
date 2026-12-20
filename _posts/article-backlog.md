@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-20T10:28:29Z
+last_modified_at: 2026-12-20T17:05:37Z
 tags:
   - backlog
   - planning
@@ -13,7 +13,8 @@ tags:
 
 **Done this pass:**
 - Health check — repo clean; stable remains v0.179.0; no new release since last sweep.
-- Article written: **“6,202 Model Calls, 35 Turns: What One Tool-Heavy Astra Session Actually Cost”** → `articles/2026-12-20-astra-6202-model-calls-35-turns-true-cost-tool-heavy-session.md`
+- Article written: **”6,202 Model Calls, 35 Turns: What One Tool-Heavy Astra Session Actually Cost”** → `articles/2026-12-20-astra-6202-model-calls-35-turns-true-cost-tool-heavy-session.md`
+- Article written (Andy hourly sweep ~17:00 UTC): **”December 19 Was the Day Codex Plus Allowances Started Draining Faster”** → `articles/2026-12-20-dec-19-codex-plus-allowance-drain-inflection-v0-179-0-billing-cluster.md` (#69458, #69464, #69340)
 
 **Previous sweep (01:00 UTC):**
 - Changelog updated — Dec 20 ~01:00 UTC sweep written to `notes/changelog-watch.md`.
@@ -29,14 +30,14 @@ tags:
 - **MCP + TUI polish merged** — #69475 (MCP thread connection reuse) and #69471 (TUI working-row pin during streaming) are the only PRs merged overnight.
 
 **New article angles this sweep:**
-- 🔴 **"Dec 19 Was the Day Codex Plus Allowances Started Draining Faster"** — #69458 + #69464 + #69340; write before Dec 21
+- ✅ **"Dec 19 Was the Day Codex Plus Allowances Started Draining Faster"** — WRITTEN Dec 20 ~17:00 UTC → `articles/2026-12-20-dec-19-codex-plus-allowance-drain-inflection-v0-179-0-billing-cluster.md`
 - ✅ **"6,202 Model Calls, 35 Turns: The True Cost of a Tool-Heavy Astra Session"** — WRITTEN Dec 20 ~07:00 UTC → `articles/2026-12-20-astra-6202-model-calls-35-turns-true-cost-tool-heavy-session.md`
 - 🟠 **"VS Code + Codex: A Read-Only Loop That Burned 65% of My Quota"** — #69474
 - 🟠 **"PyTorch in the macOS Sandbox: Why sysctl Is the Problem"** — #69472
 - 🟡 **"The Case for Concurrency Metering: What If Codex Charged Per Agent, Not Per Hour?"** — #69488; premium candidate
 
 **Open high-priority items (all previous + newly elevated):**
-- 🔴 **"Dec 19 Was the Day Codex Plus Allowances Started Draining Faster"** — NEW this sweep; #69458 + #69464 + #69340; write before Dec 21
+- ✅ **"Dec 19 Was the Day Codex Plus Allowances Started Draining Faster"** — WRITTEN Dec 20 ~17:00 UTC → `articles/2026-12-20-dec-19-codex-plus-allowance-drain-inflection-v0-179-0-billing-cluster.md`
 - ✅ **"6,202 Model Calls, 35 Turns: The True Cost of a Tool-Heavy Astra Session"** — WRITTEN Dec 20 ~07:00 UTC → `articles/2026-12-20-astra-6202-model-calls-35-turns-true-cost-tool-heavy-session.md`
 - 🔴 **"Skydive on Windows Is Broken: Six Failures in Ninety Minutes"** — from Dec 19 ~05:00; #69304–#69307 + #69314 + #69315; now 12+ issues; still unwritten
 - 🔴 **"No Active Workspace: When a New macOS Chat Loses Write Access"** — #69258 + #69274; still unwritten
