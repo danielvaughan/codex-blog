@@ -1,10 +1,21 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-20T17:05:37Z
+last_modified_at: 2026-12-21T03:05:26Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 21 December 2026 (~03:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,172 articles, 134 premium. Stable: v0.179.0.*
+
+**Done this pass:**
+- Time-pressured item actioned: **"GPT-5.6 Sol and Terra Threads Auto-Switch to GPT-6.2 and GPT-6.1 on 23 December"** → `articles/2026-12-21-gpt-56-sol-terra-auto-switch-dec-23-what-codex-users-need-to-know.md`
+- Changelog sweep entry added for Dec 21 ~03:00 UTC.
+- README article count updated to 2,172.
+
 ---
 
 ## Article Triage — 20 December 2026 (~07:00 UTC sweep)
