@@ -1,7 +1,7 @@
 ---
 title: "GPT-5.6 Sol and Terra Threads Auto-Switch to GPT-6.2 and GPT-6.1 on 23 December — No Confirmation Prompt"
 date: 2026-12-21T03:00:00+00:00
-last_modified_at: 2026-12-21T09:08:15Z
+last_modified_at: 2026-12-21T10:08:28Z
 tags:
   - codex-cli
   - gpt-5.6
@@ -70,7 +70,7 @@ If your usage or billing is sensitive to model tier, treat Wednesday 23 December
 
 The Dec 23 auto-switch arrives in the middle of an already noisy billing period. The v0.179.0 stable release, shipped 17 December, is associated with a cluster of allowance-drain reports (#69340, #69458, #69464, #69529, #69640) that describe allowance consumption at materially higher rates than expected. Those reports cover GPT-6.3 Astra and do not name GPT-5.6 as a variable. The auto-switch from GPT-5.6 to GPT-6.2/6.1 adds a second variable to the billing environment in the same week.
 
-If your allowance consumption increases noticeably from Thursday 26 December onward, disentangling the Dec 23 model switch from the ongoing v0.179.0 billing regression will require isolating the two effects: check whether the increase began exactly on 23 December (suggesting the model switch) or whether it was already present before (suggesting the v0.179.0 regression).
+If your allowance consumption increases noticeably from Saturday 26 December onward, disentangling the Dec 23 model switch from the ongoing v0.179.0 billing regression will require isolating the two effects: check whether the increase began exactly on 23 December (suggesting the model switch) or whether it was already present before (suggesting the v0.179.0 regression).
 
 ---
 
