@@ -1,0 +1,90 @@
+---
+title: "Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again"
+date: 2026-12-21T21:30:00+00:00
+last_modified_at: 2026-12-21T23:06:40Z
+tags:
+  - codex-cli
+  - safety
+  - false-positive
+  - daybreak
+  - cyber-policy
+  - guardian
+  - cryptography
+  - ml-dsa
+  - v0.179.0
+  - community-report
+  - trust
+copy_edited: true
+---
+
+Between 19:16 and 20:20 UTC on 21 December 2026, four independent GitHub issues were filed in rapid succession, all describing the same pattern: legitimate cryptography or security work being blocked by Codex's safety filter.[^1] Four unrelated reporters, four separate sessions, four blocked tasks — all within 64 minutes. The clustering is not coincidental. It suggests a model or content-policy change was deployed during the evening of 21 December that widened the false-positive net for security and cryptographic work.
+
+**Scope.** This article is based on the four issues as summarised in the 21 December ~21:00 UTC changelog sweep and the community signals noted therein. The issues were not read directly. The 64-minute window and the common pattern across all four reports are as recorded; the inference that a policy or model change is responsible is my interpretation, not a confirmed root cause.
+
+## The four reports
+
+| Issue | Filed (UTC) | Description |
+|-------|-------------|-------------|
+| #69905 | 19:16 | "Repeated False Cybersecurity Blocks on Legitimate Codex Development Work" |
+| #69914 | 19:53 | "safety false positive: Codex refuses changes to NIST-standardised ML-DSA parameter sets during pre-prod" |
+| #69921 | 20:09 | "Repeated suspected false-positive cybersecurity refusals in Codex CLI with approved Daybreak Blue account" |
+| #69923 | 20:20 | "False positive cybersecurity safety blocks in Codex" |
+
+The titles alone carry a signal. All four use the word "false positive" or an equivalent phrase. Three of the four reference "cybersecurity" or security-adjacent work. One names a specific standard: NIST ML-DSA (Module-Lattice-Based Digital Signature Algorithm, the post-quantum cryptography standard finalised as FIPS 204 in August 2024). One explicitly mentions an approved Daybreak Blue account — meaning the reporter is on the highest-tier professional safety programme, which is specifically designed to permit legitimate security research.
+
+That last detail is significant. Daybreak Blue is OpenAI's approved-researcher programme for security work. A Daybreak Blue account holder receiving false positives is not a user who has not opted into the right programme — it is a user who has completed the approval process and is still being blocked. If the safety filter is firing on Daybreak Blue sessions, the expansion of the false-positive boundary is not being bounded by the approval tier.
+
+## Why the 64-minute window matters
+
+Security and cryptography issues have been arriving in the Codex tracker since late November. The Daybreak FP cluster — which this publication has tracked across multiple weekly summaries — has been accumulating for 21 days as of this writing.[^2] Individual issues arrive on individual days. What is unusual about the 19:16–20:20 UTC window on 21 December is the density: four independent reports in 64 minutes, from reporters who cannot plausibly have coordinated.
+
+The base rate before this evening was roughly one to two FP reports per day across the tracked Codex/ChatGPT GitHub repositories. Four in one hour represents a significant departure from that baseline. Three explanations exist:
+
+**Coincidence.** Four users who had been accumulating frustration all chose to file at the same time. Unlikely, but not impossible.
+
+**Demand effect.** A popular post, forum thread, or social media discussion encouraged affected users to file issues. No such trigger is visible in the changelog sweep, but it cannot be ruled out.
+
+**Model or policy change deployed.** A server-side update — a classifier retrain, a content-policy adjustment, a Guardian threshold change — widened the false-positive boundary specifically for security and cryptographic work. The 19:00 UTC window would be a plausible deployment time for a Sunday-evening server push. This interpretation is consistent with the type of work being blocked (ML-DSA parameter editing, general security work) and the account tier being affected (Daybreak Blue).
+
+The third interpretation has the most explanatory power. It is consistent with the timing, the subject matter, and the Daybreak Blue detail.
+
+## What ML-DSA parameter sets are, and why blocking them is a false positive
+
+Issue #69914 is the most precisely described of the four: the reporter was making changes to NIST-standardised ML-DSA parameter sets during pre-production development. ML-DSA (FIPS 204) is a post-quantum digital signature algorithm. Its parameter sets — `ML-DSA-44`, `ML-DSA-65`, and `ML-DSA-87` — define the security level, key size, and signature size of the scheme. Editing ML-DSA parameter sets is routine cryptographic engineering work: developers implementing post-quantum cryptography libraries regularly need to adjust, test, and validate parameter configurations.
+
+There is nothing dual-use about editing parameter sets in a known, NIST-standardised algorithm. The algorithm is public, the parameters are published in a federal standard, and the work of implementing the algorithm correctly is the entire point of post-quantum cryptography engineering. A safety filter that blocks this work is not catching dangerous activity — it is blocking the implementation of a government-mandated cryptographic standard.
+
+The fact that this specific work is triggering the filter suggests the classifier has learned to treat any interaction with cryptographic parameters as a security risk signal, without distinguishing between attack tooling and standards-compliant implementation work. This is the definitional false-positive failure mode.
+
+## The Daybreak Blue escalation
+
+The Daybreak programme exists specifically to handle this problem. The idea is straightforward: users doing legitimate security research accept terms of service that permit a wider range of prompts, and in exchange, the classifier grants them more latitude. Daybreak Blue is the highest tier of that programme.
+
+If Daybreak Blue accounts are receiving false positives — as issue #69921 reports — there are two possible explanations. Either the Daybreak Blue approval status is not being checked correctly against the classifier, or the classifier is now firing on work that is outside even the Daybreak Blue permitted scope. The first would be a configuration or integration bug. The second would mean the false-positive boundary has expanded beyond what the Daybreak programme was designed to cover.
+
+The cyber-refusal one-time fallback fix (PR #69251), which allows Codex to automatically retry on a different model after a `cyber_policy` refusal, was merged into the v0.180.0 alpha stream on 18 December.[^3] That fix has not yet reached v0.179.0 stable. The four reporters filing issues on 21 December evening are on the stable track — they receive no benefit from the alpha mitigation. For stable users, the Daybreak FP cluster remains fully unmitigated.
+
+## The state of the cluster
+
+The 21 December evening burst brings the total number of distinct false-positive domains documented in the December cluster to at least twelve: C++ firmware development, defensive security testing, PR reviews after long context, Ruby compiler review, CUDA debugging, CI/CD pipeline integration, Apache Airflow orchestration testing, academic cipher analysis (Voynich manuscript), local C++ correctness audits, general security work, Daybreak Blue professional sessions, and now NIST ML-DSA post-quantum cryptography implementation.
+
+The range of affected domains matters. This is not a cluster that can be explained by a single edge-case prompt pattern. The domains span research, production development, enterprise DevOps, and academic work. The common thread is not the specific work — it is that the work involves security concepts, cryptographic primitives, or infrastructure that the classifier associates with risk.
+
+The Guardian v3 safety overhaul, merged across six PRs on 18 December evening (#69232–#69245), centralises transcript tracking and replays actor history in shadow reviews.[^4] It is possible — not confirmed — that the v3 architecture's expanded evidence collection is producing more classifier triggers on sessions with accumulated security-adjacent context, even when that context is entirely legitimate. The evening of 21 December may represent the first visible mass effect of a Guardian v3 classifier threshold applied to the stable track.
+
+## Practical guidance
+
+**If you are on a Daybreak Blue account and are receiving blocks:** Document the specific prompts and session context, and file a report on the OpenAI Developer Community forum in addition to GitHub. Daybreak Blue blocks that arrive after a session accumulates security-adjacent context (as opposed to blocks on a fresh session) are the most valuable data points for narrowing the false-positive root cause.
+
+**If you are implementing NIST PQC algorithms:** Consider splitting your sessions — work on the implementation structure in one session and the parameter-level configuration in a separate session with a minimal context window. This is an unsatisfying workaround, but it reduces the probability of the classifier firing on accumulated context.
+
+**If you are on the stable track (v0.179.0):** The cyber-refusal fallback fix that provides one automatic retry is in v0.180.0 alpha only. Rolling back to v0.178.0 does not help — the FP cluster was present before that release. The only stable-track mitigation currently available is session splitting and prompt reformulation. Watch for v0.180.0 stable as the fix delivery vehicle.
+
+**For CI/CD pipelines touching security or cryptographic code:** Consider adding a Codex session health check before high-stakes automated runs. A lightweight probe session that tests for classifier sensitivity before launching a production run is cheap insurance during an active FP cluster.
+
+---
+
+[^1]: Issues #69905 (19:16 UTC), #69914 (19:53 UTC), #69921 (20:09 UTC), #69923 (20:20 UTC), all filed on 21 December 2026. Surfaced in the 21 December ~21:00 UTC changelog sweep; not read directly.
+[^2]: "Weekly KB Update: 15–21 December 2026", `notes/2026-12-21-weekly-kb-update.md`. The Daybreak FP cluster was first documented in the November 30 weekly update and has been tracked continuously since.
+[^3]: "Cyber-Refusal Fallback: How Codex Escapes the Safety Filter on the Next Try" (2026-12-21), `articles/2026-12-21-cyber-refusal-fallback-codex-escapes-safety-filter-69251-69240.md`.
+[^4]: Guardian v3 PRs #69232–#69245, merged 18 December 2026 into the v0.180.0 alpha stream. Noted in the 21 December weekly KB update under "v0.180.0 Alpha Cycle."

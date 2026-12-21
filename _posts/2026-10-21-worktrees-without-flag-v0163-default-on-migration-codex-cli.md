@@ -3,7 +3,7 @@ title: "Worktrees Without the Flag: Migrating to v0.163.0's Default-On Managed W
 parent: "Articles"
 nav_order: 1200
 date: 2026-10-21T13:00:00+00:00
-last_modified_at: 2026-12-21T21:04:38Z
+last_modified_at: 2026-12-21T23:06:40Z
 tags:
   - codex-cli
   - v0.163.0
