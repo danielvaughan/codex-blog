@@ -1,7 +1,7 @@
 ---
 title: "Cross-Agent Context Transfer: Why Interop Is the Next Bottleneck for Coding Agents"
 date: 2026-07-27T09:00:00+00:00
-last_modified_at: 2026-12-21T15:09:45Z
+last_modified_at: 2026-12-21T21:04:38Z
 tags: ["codex-cli", "claude-code", "context-transfer", "MCP", "A2A", "agent-interoperability", "session-bridging", "multi-agent"]
 ---
 

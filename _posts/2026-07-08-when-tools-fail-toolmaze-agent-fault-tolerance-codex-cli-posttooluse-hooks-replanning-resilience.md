@@ -1,7 +1,7 @@
 ---
 title: "When Tools Fail: What TOOLMAZE Reveals About the Replanning Deficit in LLM Agents — and How to Wire Fault Tolerance into Codex CLI"
 date: 2026-07-08T09:00:00+00:00
-last_modified_at: 2026-12-21T15:09:45Z
+last_modified_at: 2026-12-21T21:04:38Z
 tags: ["codex-cli", "tool-failure", "fault-tolerance", "TOOLMAZE", "replanning", "PostToolUse", "hooks", "agent-resilience", "ToolBench-X"]
 ---
 

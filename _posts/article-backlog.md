@@ -1,10 +1,27 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-21T15:09:45Z
+last_modified_at: 2026-12-21T21:04:38Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 21 December 2026 (~21:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,180 articles, 123 premium. Stable: v0.179.0. Latest pre-release: alpha.19 (20:57 UTC).*
+
+**Done this pass:**
+- Changelog updated: alpha.18 (18:02 UTC) and alpha.19 (20:57 UTC) noted; safety FP cluster (4 reports, 2 h) flagged as high-significance signal; fs/copy truncation bug (#69913) logged; Daybreak model fallback change (PR #69916) noted; Windows/macOS/iOS clusters updated → `notes/changelog-watch.md`.
+- No new articles written; repo otherwise clean.
+
+**Remaining items / watch list:**
+- 🔴 Safety false positive cluster (4 reports in 2 h, #69905 / #69914 / #69921 / #69923) — likely article opportunity: "Why Codex Is Blocking Legitimate Security Work (And What You Can Do About It)". Hold for one more sweep to confirm pattern holds.
+- 🟡 fs/copy silent truncation bug (#69913) — data-loss risk; watch for fix PR.
+- 🟡 Dec 23 auto-switch article (Sol/Terra → 6.2 Sol/6.1 Terra) — still unwritten; 2 days remaining.
+- 🟡 Monitor for OpenAI response to #69755 (Luna substitution).
+- 🟡 v0.180.0 stable — alphas shipping every ~2 h; likely imminent.
+
 ---
 
 ## Article Triage — 21 December 2026 (~19:00 UTC sweep)
