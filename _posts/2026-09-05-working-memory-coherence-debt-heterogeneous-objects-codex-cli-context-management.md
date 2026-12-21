@@ -3,7 +3,7 @@ title: "Working Memory Is Not a Token Count: Coherence Debt, Heterogeneous Memor
 parent: "Articles"
 nav_order: 1130
 date: 2026-09-05T09:00:00+00:00
-last_modified_at: 2026-12-21T13:04:30Z
+last_modified_at: 2026-12-21T15:09:45Z
 tags: ["codex-cli", "context-management", "working-memory", "coherence-debt", "memory-management", "agent-architecture", "research"]
 ---
 

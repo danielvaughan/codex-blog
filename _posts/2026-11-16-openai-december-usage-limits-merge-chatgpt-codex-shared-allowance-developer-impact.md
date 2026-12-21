@@ -1,7 +1,7 @@
 ---
 title: "OpenAI's December Quota Merger: What Happens When Your Chat and Code Share the Same Allowance"
 date: 2026-11-16T16:00:00+00:00
-last_modified_at: 2026-12-21T13:04:30Z
+last_modified_at: 2026-12-21T15:09:45Z
 parent: "Articles"
 nav_order: 2112
 tags:

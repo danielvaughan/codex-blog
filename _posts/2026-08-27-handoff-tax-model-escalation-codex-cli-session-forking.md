@@ -1,7 +1,7 @@
 ---
 title: "The Handoff Tax: Why Mid-Session Model Escalation Costs More Than Starting Fresh in Codex CLI"
 date: 2026-08-27T09:00:00+00:00
-last_modified_at: 2026-12-21T13:04:30Z
+last_modified_at: 2026-12-21T15:09:45Z
 tags: ["codex-cli", "model-routing", "escalation", "named-profiles", "cost-optimisation", "session-management", "arXiv"]
 ---
 

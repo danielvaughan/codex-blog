@@ -1,7 +1,7 @@
 ---
 title: "Outcome-First Prompting: How GPT-5.6 Sol's Lean-Prompt Philosophy Reshapes Your Codex CLI Strategy"
 date: 2026-07-26T09:00:00+00:00
-last_modified_at: 2026-12-21T13:04:30Z
+last_modified_at: 2026-12-21T15:09:45Z
 tags: ["codex-cli", "gpt-5.6", "prompting", "agents-md", "system-prompts", "cost-optimisation", "outcome-first"]
 ---
 

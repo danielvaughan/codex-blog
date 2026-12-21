@@ -1,10 +1,29 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-21T13:04:30Z
+last_modified_at: 2026-12-21T15:09:45Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 21 December 2026 (~19:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,180 articles, 123 premium. Stable: v0.179.0.*
+
+**Done this pass:**
+- Article written: **"The Luna Substitution: How Model Fingerprinting Caught GPT-6.3 Astra Serving GPT-5.6 Luna to Pro Subscribers"** → `articles/2026-12-21-luna-substitution-model-fingerprinting-astra-serving-luna-69755.md` (#69755)
+- Substack draft written to `substack-drafts/2026-12-21-luna-substitution-model-fingerprinting-astra-serving-luna-69755.md`
+- Article written: **"Three Ways Your Codex Quota Can Destroy Itself (And None of Them Are You Typing)"** → `articles/2026-12-21-three-ways-codex-quota-destroys-itself-69340-69778-69755.md` (#69340 + #69778 + #69755)
+- Substack draft written to `substack-drafts/2026-12-21-three-ways-codex-quota-destroys-itself-69340-69778-69755.md`
+- Article written: **"8.59x Reasoning Variance: Why Identical Prompts Can Cost 9x More Tomorrow"** → `articles/2026-12-21-reasoning-variance-859x-identical-prompts-cost-69758.md` (#69758)
+- Substack draft written to `substack-drafts/2026-12-21-reasoning-variance-859x-identical-prompts-cost-69758.md`
+- README counts updated: articles 2,177 → 2,180; substack-drafts 378 → 381.
+
+**Remaining items:**
+- 🟡 Watch for Christmas period items (Dec 22–26): v0.179.1 patch, GPT-5.6 Sol/Terra retirement (Dec 23), Skydive Windows registry fix.
+- 🟡 Monitor for OpenAI response to #69755 (Luna substitution) — expected before Dec 23 auto-switch.
+
 ---
 
 ## Article Triage — 21 December 2026 (~17:00 UTC sweep)
