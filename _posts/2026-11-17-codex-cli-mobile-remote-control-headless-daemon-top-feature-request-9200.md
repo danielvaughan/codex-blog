@@ -1,7 +1,7 @@
 ---
 title: "The Feature Codex Users Want Most: Remote Control from Your Phone"
 date: 2026-11-17T10:00:00+00:00
-last_modified_at: 2026-12-21T11:09:09Z
+last_modified_at: 2026-12-21T11:36:43Z
 tags:
   - codex-cli
   - mobile

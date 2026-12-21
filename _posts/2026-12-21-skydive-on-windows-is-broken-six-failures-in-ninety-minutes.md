@@ -1,7 +1,7 @@
 ---
 title: "Skydive on Windows Is Broken: Six Failures in Ninety Minutes"
 date: 2026-12-21T12:00:00+00:00
-last_modified_at: 2026-12-21T11:09:09Z
+last_modified_at: 2026-12-21T11:36:43Z
 tags:
   - skydive
   - windows
@@ -30,7 +30,7 @@ The symptoms match a named-pipe conflict: the new process tried to open a settin
 
 ## Issue #69305: input injection unconfirmed
 
-The second issue describes Skydive successfully launching and connecting but failing to deliver clicks and keystrokes reliably.[^3] Actions return `input_delivery_unconfirmed`. Attempted clicks sometimes triggered a context menu instead of activating the intended control. The reporter is on a `$100 subscription plan` and noted the problem as intermittent — not a complete failure but frequent enough to disrupt agent operation.
+The second issue describes Skydive successfully launching and connecting but failing to deliver clicks and keystrokes reliably.[^3] Actions return `input_delivery_unconfirmed`. Attempted clicks sometimes triggered a context menu instead of activating the intended control. The reporter is on a `\$100 subscription plan` and noted the problem as intermittent — not a complete failure but frequent enough to disrupt agent operation.
 
 `input_delivery_unconfirmed` is a Skydive status code for the case where the input injection call returned without an error but the expected UI state change did not occur within the confirmation window. On Windows, input injection via `SendInput` or the UI Automation `Invoke` pattern is subject to process focus requirements, UAC desktop switching, and application-level input filtering (common in games and some IDEs). Without UIAccess privilege the injecting process cannot send input to elevated processes or to processes on the secure desktop. The issue does not describe the target application — only that the behaviour was intermittent — so a definitive root cause is not available from the report alone.
 
@@ -89,7 +89,7 @@ For the multi-monitor crash loop (#69315): clear Skydive's local state by removi
 
 [^1]: Issues #69304–#69307 and #69314–#69315 were filed on 18–19 December 2026 against the openai/codex GitHub repository and were surfaced in the December 19 morning changelog sweep.
 [^2]: Issue #69304: "Skydive closed its settings connection on launch while an older Skydive.exe is still running." Filed by an unnamed reporter on Windows 11 x64 build 26300.
-[^3]: Issue #69305: "Skydive on Windows fails to deliver clicks and keystrokes." Filed by a $100-plan subscriber on Windows (version not collected).
+[^3]: Issue #69305: "Skydive on Windows fails to deliver clicks and keystrokes." Filed by a \$100-plan subscriber on Windows (version not collected).
 [^4]: Issue #69306: "Skydive fails to initialize task storage with inherited Full Control for a registered Microsoft Entra ID work account." Noted as potentially related to #69243 and #56996.
 [^5]: Issue #69307: "Skydive setup gets stuck at Ctrl+Shift+Space even though the taskbar fallback works." Filed on Windows 11 build 26300.10251, ChatGPT desktop 26.1215.40051.
 [^6]: Issue #69314: "Skydive.exe application error: memory could not be written." Filed on Windows 10 Pro 22H2 build 19045.6466.
