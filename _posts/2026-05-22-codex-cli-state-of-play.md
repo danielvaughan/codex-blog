@@ -2,7 +2,7 @@
 title: "Codex CLI State of Play — May 2026"
 description: "OpenAIs Codex CLI has matured rapidly in 2026. The ecosystem now boasts 280+ community tools across 20 categories, a maturing Python SDK, and enterprise."
 date: 2026-05-22T00:00:00+00:00
-last_modified_at: 2026-12-21T07:16:56Z
+last_modified_at: 2026-12-21T09:08:15Z
 type: Technical Article
 timestamp: 2026-05-22T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-22-codex-cli-state-of-play"

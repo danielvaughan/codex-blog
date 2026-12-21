@@ -1,10 +1,29 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-21T07:16:56Z
+last_modified_at: 2026-12-21T09:08:15Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 21 December 2026 (~13:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,174 articles, 123 premium. Stable: v0.179.0.*
+
+**Done this pass:**
+- Article written: **"No Active Workspace: When a New macOS Chat Loses Write Access"** → `articles/2026-12-21-no-active-workspace-macos-new-chats-lose-write-access-69258-69274.md` (#69258 + #69274)
+- Substack draft written to `substack-drafts/2026-12-21-no-active-workspace-macos-new-chats-lose-write-access-69258-69274.md`
+- Substack drafts written for two previously undrawn articles:
+  - `substack-drafts/2026-12-21-codex-cold-start-tax-allowance-drain-before-first-prompt-69340.md`
+  - `substack-drafts/2026-12-21-gpt-56-sol-terra-auto-switch-dec-23-what-codex-users-need-to-know.md`
+- README counts corrected: articles 2,175 → 2,174; premium 134 → 123; substack-drafts 372 → 375.
+
+**Remaining 🔴 unwritten (highest priority for next pass):**
+- **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — #69251 + #69240
+- **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073
+- **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075
+
 ---
 
 ## Article Triage — 21 December 2026 (~12:00 UTC sweep)

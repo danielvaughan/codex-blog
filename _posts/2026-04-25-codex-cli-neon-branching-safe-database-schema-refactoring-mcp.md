@@ -6,7 +6,7 @@ timestamp: 2026-04-25T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-25-codex-cli-neon-branching-safe-database-schema-refactoring-mcp"
 tags: ["codex-cli", "neon", "database", "mcp", "schema-migration", "branching", "drizzle", "postgres"]
 date: 2026-04-25T09:00:00+00:00
-last_modified_at: 2026-12-21T07:16:56Z
+last_modified_at: 2026-12-21T09:08:15Z
 ---
 # Safe Database Schema Refactoring with Codex CLI and Neon Branching
 
