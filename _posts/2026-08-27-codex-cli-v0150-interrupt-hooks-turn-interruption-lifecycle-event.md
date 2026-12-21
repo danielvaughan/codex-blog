@@ -1,7 +1,7 @@
 ---
 title: "Interrupt Hooks in Codex CLI v0.150.0: Handling Ctrl-C as a First-Class Lifecycle Event"
 date: 2026-08-27T09:00:00+00:00
-last_modified_at: 2026-12-21T11:36:43Z
+last_modified_at: 2026-12-21T13:04:30Z
 tags: ["codex-cli", "hooks", "v0.150.0", "lifecycle", "interruption", "telemetry", "multi-agent"]
 ---
 

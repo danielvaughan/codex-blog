@@ -6,7 +6,7 @@ timestamp: 2026-04-28T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-28-codex-cli-shell-environment-policy-subprocess-secrets-defence"
 tags: ["codex-cli", "security", "configuration", "environment-variables", "shell-environment-policy", "secrets", "subprocess", "enterprise"]
 date: 2026-04-28T09:00:00+00:00
-last_modified_at: 2026-12-21T11:36:43Z
+last_modified_at: 2026-12-21T13:04:30Z
 ---
 # Codex CLI Shell Environment Policy: Controlling What Your Agent's Subprocesses Can See
 

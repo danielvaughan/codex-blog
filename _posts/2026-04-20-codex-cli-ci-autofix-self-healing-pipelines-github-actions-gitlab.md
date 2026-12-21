@@ -6,7 +6,7 @@ timestamp: 2026-04-20T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-20-codex-cli-ci-autofix-self-healing-pipelines-github-actions-gitlab"
 tags: ["codex-cli", "codex-exec", "ci-cd", "github-actions", "gitlab-ci", "autofix", "self-healing", "codex-action", "security-remediation"]
 date: 2026-04-20T09:00:00+00:00
-last_modified_at: 2026-12-21T11:36:43Z
+last_modified_at: 2026-12-21T13:04:30Z
 ---
 # Automated CI Failure Recovery with Codex CLI: Self-Healing Pipelines from GitHub Actions to GitLab CI
 

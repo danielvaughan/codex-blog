@@ -1,10 +1,28 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-21T11:36:43Z
+last_modified_at: 2026-12-21T13:04:30Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 21 December 2026 (~17:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,177 articles, 123 premium. Stable: v0.179.0.*
+
+**Done this pass:**
+- Repo clean and up to date. No new commits needed.
+- Counts verified: articles 2,177 (matches README), substack-drafts 378 (matches README).
+- All 8 today's articles have matching Substack drafts — no gaps found.
+- Recovered three unwritten items from changelog-watch.md (~09:30 UTC entry) that were not captured by the 15:00 UTC sweep.
+
+**Remaining 🔴 unwritten (highest priority for next pass):**
+- 🔴 **"The Luna Substitution: How Model Fingerprinting Caught GPT-6.3 Astra Serving GPT-5.6 Luna to Pro Subscribers"** — #69755 + forum thread ("€200/month for GPT-6 Astra — why does the dashboard show Luna activity?") + Dec 23 GPT-5.6 retirement context. 99.7% fingerprint confidence; unattended HPC run burned ~180,000 core-hours on the wrong model. **Publish before Dec 23.** Compound billing-trust crisis when paired with the Dec 23 auto-switch story.
+- 🔴 **"Three Ways Your Codex Quota Can Destroy Itself (And None of Them Are You Typing)"** — Cold-start drain (#69340, article exists) + idle quota reset to 0% after 72h+ (#69778) + Luna substitution (#69755). Editorial unifier for the December billing cluster. Strong Substack candidate.
+- 🟠 **"8.59× Reasoning Variance: Why Identical Prompts Can Cost 9× More Tomorrow"** — #69758; non-deterministic reasoning token consumption confirmed at 8.59× ratio on identical inputs across fresh chats. Pairs with cold-start drain (#69340) and 6,202-call session (#69466).
+- 🟡 Watch for Christmas period items (Dec 22–26): v0.179.1 patch, GPT-5.6 Sol/Terra retirement (Dec 23), Skydive Windows registry fix.
+
 ---
 
 ## Article Triage — 21 December 2026 (~15:00 UTC sweep)
