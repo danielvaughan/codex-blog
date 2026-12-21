@@ -1,10 +1,29 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-21T10:24:14Z
+last_modified_at: 2026-12-21T11:09:09Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 21 December 2026 (~15:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,177 articles, 123 premium. Stable: v0.179.0.*
+
+**Done this pass:**
+- Article written: **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** → `articles/2026-12-21-cyber-refusal-fallback-codex-escapes-safety-filter-69251-69240.md` (#69251 + #69240)
+- Substack draft written to `substack-drafts/2026-12-21-cyber-refusal-fallback-codex-escapes-safety-filter-69251-69240.md`
+- Article written: **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** → `articles/2026-12-21-app-server-cold-start-codex-stalls-at-hello-69071-69073.md` (#69071 + #69073)
+- Substack draft written to `substack-drafts/2026-12-21-app-server-cold-start-codex-stalls-at-hello-69071-69073.md`
+- Article written: **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** → `articles/2026-12-21-web-search-tax-codex-20-minutes-reconnect-69075.md` (#69075)
+- Substack draft written to `substack-drafts/2026-12-21-web-search-tax-codex-20-minutes-reconnect-69075.md`
+- README counts updated: articles 2,174 → 2,177; substack-drafts 375 → 378.
+
+**Remaining 🔴 unwritten (highest priority for next pass):**
+- None identified from the December 18–21 sweep window. All backlog items from the 13:00 UTC pass are now complete.
+- Watch for new issues from the Christmas period (Dec 22–26): v0.179.1 patch, GPT-5.6 Sol/Terra auto-switch (Dec 23), Skydive Windows registry fix.
+
 ---
 
 ## Article Triage — 21 December 2026 (~13:00 UTC sweep)

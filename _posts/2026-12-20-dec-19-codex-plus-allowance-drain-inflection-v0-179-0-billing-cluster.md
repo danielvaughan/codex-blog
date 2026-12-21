@@ -1,7 +1,7 @@
 ---
 title: "December 19 Was the Day Codex Plus Allowances Started Draining Faster"
 date: 2026-12-20T17:00:00+00:00
-last_modified_at: 2026-12-21T10:24:14Z
+last_modified_at: 2026-12-21T11:09:09Z
 tags:
   - codex-cli
   - billing
