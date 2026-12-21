@@ -1,10 +1,27 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-21T03:12:20Z
+last_modified_at: 2026-12-21T05:14:30Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 21 December 2026 (~10:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,172 articles, 134 premium. Stable: v0.179.0.*
+
+**Done this pass:**
+- Article written: **"The Cold-Start Tax: Codex Is Draining Your Allowance Before You Type a Word"** → `articles/2026-12-21-codex-cold-start-tax-allowance-drain-before-first-prompt-69340.md` (#69340)
+- Repo clean; README counts confirmed accurate (2,172 / 134); no new stable release since v0.179.0.
+
+**Remaining 🔴 unwritten (highest priority for next pass):**
+- **"Skydive on Windows Is Broken: Six Failures in Ninety Minutes"** — #69304–#69307 + #69314 + #69315; 12+ issues; write immediately
+- **"No Active Workspace: When a New macOS Chat Loses Write Access"** — #69258 + #69274
+- **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — #69251 + #69240
+- **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073
+- **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075
+
 ---
 
 ## Article Triage — 21 December 2026 (~03:00 UTC sweep)
