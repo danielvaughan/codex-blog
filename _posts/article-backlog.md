@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-21T05:14:30Z
+last_modified_at: 2026-12-21T07:08:48Z
 tags:
   - backlog
   - planning
@@ -9,7 +9,7 @@ tags:
 
 ## Article Triage — 21 December 2026 (~10:00 UTC sweep)
 
-*Automated hourly KB review (Andy). Library: 2,172 articles, 134 premium. Stable: v0.179.0.*
+*Automated hourly KB review (Andy). Library: 2,172 articles, 123 premium. Stable: v0.179.0.*
 
 **Done this pass:**
 - Article written: **"The Cold-Start Tax: Codex Is Draining Your Allowance Before You Type a Word"** → `articles/2026-12-21-codex-cold-start-tax-allowance-drain-before-first-prompt-69340.md` (#69340)
@@ -26,7 +26,7 @@ tags:
 
 ## Article Triage — 21 December 2026 (~03:00 UTC sweep)
 
-*Automated hourly KB review (Andy). Library: 2,172 articles, 134 premium. Stable: v0.179.0.*
+*Automated hourly KB review (Andy). Library: 2,172 articles, 123 premium. Stable: v0.179.0.*
 
 **Done this pass:**
 - Time-pressured item actioned: **"GPT-5.6 Sol and Terra Threads Auto-Switch to GPT-6.2 and GPT-6.1 on 23 December"** → `articles/2026-12-21-gpt-56-sol-terra-auto-switch-dec-23-what-codex-users-need-to-know.md`

@@ -1,7 +1,7 @@
 ---
 title: "The Shift to Agentic AI: What OpenAI's Own Usage Data Reveals — and What It Means for Your Codex CLI Configuration"
 date: 2026-07-09T09:00:00+00:00
-last_modified_at: 2026-12-21T05:14:30Z
+last_modified_at: 2026-12-21T07:08:48Z
 tags: ["codex-cli", "agentic-ai", "usage-data", "concurrent-agents", "skills", "goal-mode", "configuration", "research"]
 ---
 

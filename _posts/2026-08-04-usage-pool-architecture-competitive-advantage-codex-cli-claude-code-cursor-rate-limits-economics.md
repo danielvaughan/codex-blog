@@ -1,7 +1,7 @@
 ---
 title: "Usage Pool Architecture as Competitive Advantage: Why Rate Limits Matter More Than Benchmarks for Daily Coding Agent Productivity"
 date: 2026-08-04T09:00:00+00:00
-last_modified_at: 2026-12-21T05:14:30Z
+last_modified_at: 2026-12-21T07:08:48Z
 tags: ["codex-cli", "usage-economics", "rate-limits", "claude-code", "cursor", "pricing", "developer-productivity", "credit-pools"]
 ---
 
