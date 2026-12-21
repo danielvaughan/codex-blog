@@ -1,7 +1,7 @@
 ---
 title: "The Cold-Start Tax: Codex Is Draining Your Allowance Before You Type a Word"
 date: 2026-12-21T10:00:00+00:00
-last_modified_at: 2026-12-21T07:08:48Z
+last_modified_at: 2026-12-21T07:10:20Z
 tags:
   - codex-cli
   - billing

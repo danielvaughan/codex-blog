@@ -1,7 +1,7 @@
 ---
 title: "Cross-Benchmark Generalization in Agentic RL: Why Training on Office Tasks Makes Coding Agents Better — and What It Means for Codex CLI Model Selection"
 date: 2026-08-10T09:00:00+00:00
-last_modified_at: 2026-12-21T07:08:48Z
+last_modified_at: 2026-12-21T07:10:20Z
 tags: ["codex-cli", "agentic-rl", "cross-benchmark", "generalization", "model-selection", "long-horizon", "transfer-learning", "named-profiles"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Which Model Actually Answered? How Codex Builds Its Model List and Reports a Rerouted Turn"
 date: 2026-11-26T09:00:00+00:00
-last_modified_at: 2026-12-21T07:08:48Z
+last_modified_at: 2026-12-21T07:10:20Z
 tags:
   - codex-cli
   - models

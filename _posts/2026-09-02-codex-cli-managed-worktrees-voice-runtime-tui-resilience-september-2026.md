@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1095
 title: "Codex CLI, 2 September 2026: Managed Worktrees, Cross-Platform Voice Runtime, and TUI Resilience"
 date: 2026-09-02T18:00:00+00:00
-last_modified_at: 2026-12-21T07:08:48Z
+last_modified_at: 2026-12-21T07:10:20Z
 tags: ["codex-cli", "worktrees", "multi-agent", "voice", "tui", "release", "v0.153"]
 ---
 
