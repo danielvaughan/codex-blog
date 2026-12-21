@@ -1,10 +1,27 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-21T07:10:20Z
+last_modified_at: 2026-12-21T07:16:56Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 21 December 2026 (~12:00 UTC sweep)
+
+*Automated hourly KB review (Andy). Library: 2,173 articles, 123 premium. Stable: v0.179.0.*
+
+**Done this pass:**
+- Article written: **"Skydive on Windows Is Broken: Six Failures in Ninety Minutes"** → `articles/2026-12-21-skydive-on-windows-is-broken-six-failures-in-ninety-minutes.md` (#69304–#69307, #69314, #69315)
+- Substack draft written to `substack-drafts/2026-12-21-skydive-on-windows-is-broken-six-failures-in-ninety-minutes.md`
+- README article count updated: 2,172 → 2,173.
+
+**Remaining 🔴 unwritten (highest priority for next pass):**
+- **"No Active Workspace: When a New macOS Chat Loses Write Access"** — #69258 + #69274
+- **"Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"** — #69251 + #69240
+- **"App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"** — #69071 + #69073
+- **"The Web Search Tax: Why Codex Takes 20 Minutes to Recover"** — #69075
+
 ---
 
 ## Article Triage — 21 December 2026 (~10:00 UTC sweep)
