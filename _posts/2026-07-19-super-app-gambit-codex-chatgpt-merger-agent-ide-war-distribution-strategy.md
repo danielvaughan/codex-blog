@@ -1,7 +1,7 @@
 ---
 title: "The Super App Gambit: What Codex's Absorption into ChatGPT Means for the Agent IDE War"
 date: 2026-07-19T09:00:00+00:00
-last_modified_at: 2026-12-22T17:07:22Z
+last_modified_at: 2026-12-22T19:06:23Z
 tags: ["codex-cli", "chatgpt", "super-app", "distribution", "claude-code", "cursor", "copilot", "strategy", "agent-ide"]
 ---
 

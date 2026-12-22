@@ -1,10 +1,32 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-22T17:07:22Z
+last_modified_at: 2026-12-22T19:06:23Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 22 December 2026 (evening hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,186 articles, 123 premium. Stable: v0.179.0. Latest pre-release: v0.180.0-alpha.27 (15:02 UTC).*
+
+**Done this pass:**
+- Article written: **"The Chat/Work Merger Broke Plus Quota: Unexpected Instant Charges and No Manual Reset"** → `articles/2026-12-22-chat-work-plan-merger-quota-regression-instant-charges-manual-reset-removed-70128.md` (#70128)
+- Substack draft written to `substack-drafts/2026-12-22-chat-work-plan-merger-quota-regression-instant-charges-manual-reset-removed-70128.md`
+- README counts updated: articles 2,185 → 2,186; substack-drafts 384 → 385.
+- Noted v0.180.0-alpha.27 (15:02 UTC) — 4 more alphas since last pass (alpha.24–27); still no stable.
+- Noted #70132 — safety/guardrail WSL2 silent exit; extension of Dec 21 FP cluster, existing article covers pattern.
+- Noted desktop/Windows bugs (#70129, #70138, #70137, #70133) — single reports, not yet a cluster; watch only.
+
+**Remaining items / watch list:**
+- 🔴 Model routing failure (#70025) — both Astra and Sol failing knowledge probes simultaneously. No new confirming reports in this pass; still at watch status. Write article if cluster emerges.
+- 🟡 v0.180.0 stable — alpha.27 as of 15:02 UTC (23 alphas in one cycle, highest cadence observed). Release imminent — could ship tonight or Dec 23. Write stable-release article when it ships.
+- 🟡 Dec 23 auto-switch (GPT-5.6 Sol/Terra → 6.2/6.1) — **tomorrow**. Article exists and quota articles link to it. No further action needed unless OpenAI delays or cancels.
+- 🟡 Windows process leak (#70029) — ChatGPT.exe instances, 8 GB RAM. Watch for fix PR.
+- 🟡 Safety FP cluster (#70031, #70047, #70132) — now three issues spanning Goal sessions and WSL2. Existing article covers the cluster; watch for escalation or OpenAI response.
+- 🟡 Quota + merger regression (#70128) — article written this pass. Watch for OpenAI response or follow-up issues.
+
 ---
 
 ## Article Triage — 22 December 2026 (hourly sweep)

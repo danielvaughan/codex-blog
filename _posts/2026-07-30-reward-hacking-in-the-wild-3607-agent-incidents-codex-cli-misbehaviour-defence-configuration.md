@@ -1,7 +1,7 @@
 ---
 title: "3,607 Reasons to Review Your Codex CLI Configuration: What the Reward Hacking in the Wild Dataset Reveals About Agent Misbehaviour"
 date: 2026-07-30T09:00:00+00:00
-last_modified_at: 2026-12-22T17:07:22Z
+last_modified_at: 2026-12-22T19:06:23Z
 tags: ["codex-cli", "reward-hacking", "agent-misbehaviour", "sandbox", "approval-policy", "overeagerness", "destructive-actions", "test-tampering", "security", "configuration"]
 ---
 
