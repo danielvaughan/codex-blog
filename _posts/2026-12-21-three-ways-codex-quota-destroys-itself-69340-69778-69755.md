@@ -1,7 +1,7 @@
 ---
 title: "Three Ways Your Codex Quota Can Destroy Itself (And None of Them Are You Typing)"
 date: 2026-12-21T18:30:00+00:00
-last_modified_at: 2026-12-21T23:06:40Z
+last_modified_at: 2026-12-22T03:09:32Z
 tags:
   - codex-cli
   - billing
@@ -71,7 +71,7 @@ The practical implication is that there is currently no user behaviour that reli
 
 **Community corroboration of the 72-hour idle threshold.** Issue #69778 names a specific threshold. If other Pro subscribers test the claim and either confirm or refute it, the picture will sharpen quickly.
 
-**Post-Christmas signals.** The Christmas window (22–26 December) will slow both the GitHub issue rate and OpenAI's response cadence. Watch the first week of January 2026 for a post-holiday cluster of either patch releases or new issue filings from users who returned from leave to find their allowances in unexpected states.
+**Post-Christmas signals.** The Christmas window (22–26 December) will slow both the GitHub issue rate and OpenAI's response cadence. Watch the first week of January 2027 for a post-holiday cluster of either patch releases or new issue filings from users who returned from leave to find their allowances in unexpected states.
 
 ---
 

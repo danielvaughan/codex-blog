@@ -1,7 +1,7 @@
 ---
 title: "The December Limits Maths: How the Community Built an Analytical Case Against OpenAI's Quota Merger"
 date: 2026-11-17T14:00:00+00:00
-last_modified_at: 2026-12-21T23:06:40Z
+last_modified_at: 2026-12-22T03:09:32Z
 parent: "Articles"
 nav_order: 2118
 tags:

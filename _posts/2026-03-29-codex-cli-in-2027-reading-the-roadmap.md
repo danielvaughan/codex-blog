@@ -2,7 +2,7 @@
 title: "Codex CLI in 2027: Reading the Roadmap"
 description: "OpenAI does not publish a product roadmap for Codex CLI. What it does publish — obsessively, in sub-weekly releases — is a changelog."
 date: 2026-03-29T09:00:00+00:00
-last_modified_at: 2026-12-21T23:06:40Z
+last_modified_at: 2026-12-22T03:09:32Z
 tags:
   - opinion
   - product-direction
