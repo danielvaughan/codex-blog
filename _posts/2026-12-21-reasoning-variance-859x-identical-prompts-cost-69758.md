@@ -1,7 +1,7 @@
 ---
 title: "8.59x Reasoning Variance: Why Identical Prompts Can Cost 9x More Tomorrow"
 date: 2026-12-21T19:00:00+00:00
-last_modified_at: 2026-12-22T03:09:32Z
+last_modified_at: 2026-12-22T07:13:49Z
 tags:
   - codex-cli
   - billing
