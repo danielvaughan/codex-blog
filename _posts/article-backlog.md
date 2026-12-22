@@ -1,10 +1,31 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-22T10:27:54Z
+last_modified_at: 2026-12-22T17:07:22Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 22 December 2026 (hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,185 articles, 123 premium. Stable: v0.179.0. Latest pre-release: v0.180.0-alpha.23 (07:21 UTC).*
+
+**Done this pass:**
+- Article written: **"History and Notes in Daybreak: Persistent Context Outside the Token Budget, Coming in v0.180.0"** → `articles/2026-12-22-history-notes-daybreak-persistent-context-outside-token-budget-v0180.md` (PRs #70013, #70026, #70036)
+- Substack draft written to `substack-drafts/2026-12-22-history-notes-daybreak-persistent-context-outside-token-budget-v0180.md`
+- Article written: **"Your Codex Quota Can Now Jump Up as Well as Down — And Nobody Knows Why"** → `articles/2026-12-22-quota-bidirectional-chaos-allowance-jumping-up-and-down-70044-70024.md` (#70044, #70024)
+- Substack draft written to `substack-drafts/2026-12-22-quota-bidirectional-chaos-allowance-jumping-up-and-down-70044-70024.md`
+- README counts updated: articles 2,183 → 2,185; substack-drafts 382 → 384.
+- Confirmed existing articles cover: safety FP cluster, fs/copy truncation, Skydive on Windows, Luna substitution, quota drain, Dec 23 auto-switch.
+
+**Remaining items / watch list:**
+- 🔴 Model routing failure (#70025) — both Astra and Sol failing knowledge probes simultaneously; likely needs article once more reports confirm.
+- 🟡 v0.180.0 stable — alpha.23 as of 07:21 UTC; release imminent (today or Dec 23). Write stable-release article when it ships.
+- 🟡 Dec 23 auto-switch (GPT-5.6 Sol/Terra → 6.2/6.1) — article exists; quota chaos article links to it.
+- 🟡 Windows process leak (#70029) — ChatGPT.exe instances, 8 GB RAM. Watch for fix PR.
+- 🟡 Safety FP cluster in Goal sessions (#70031 + #70047) — continuation of Dec 21 cluster. Existing article covers cluster; watch for escalation.
+
 ---
 
 ## Article Triage — 21 December 2026 (~21:00 UTC sweep)

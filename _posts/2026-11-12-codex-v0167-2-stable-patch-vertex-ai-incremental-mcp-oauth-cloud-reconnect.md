@@ -3,7 +3,7 @@ title: "Codex CLI v0.167.2: Vertex AI Incremental Streaming, MCP OAuth Cancellat
 parent: "Articles"
 nav_order: 1229
 date: 2026-11-12T09:00:00+00:00
-last_modified_at: 2026-12-22T10:27:54Z
+last_modified_at: 2026-12-22T17:07:22Z
 tags: ["codex-cli", "release", "vertex-ai", "google-cloud", "mcp", "oauth", "cloud", "reliability", "streaming", "windows"]
 copy_edited: true
 rating: 3.6

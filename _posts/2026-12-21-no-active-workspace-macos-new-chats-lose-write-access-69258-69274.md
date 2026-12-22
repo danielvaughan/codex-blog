@@ -1,7 +1,7 @@
 ---
 title: "No Active Workspace: When a New macOS Chat Loses Write Access"
 date: 2026-12-21T13:00:00+00:00
-last_modified_at: 2026-12-22T10:27:54Z
+last_modified_at: 2026-12-22T17:07:22Z
 tags:
   - codex-cli
   - macos
