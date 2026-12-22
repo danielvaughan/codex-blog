@@ -1,16 +1,17 @@
 ---
 title: "Codex /goal Controls: What Pause, Resume, Edit and Clear Do to a Running Goal, Read from the Source"
 date: 2026-12-22T09:00:00+00:00
-last_modified_at: 2026-12-22T07:13:49Z
+last_modified_at: 2026-12-22T10:07:47Z
 tags:
   - codex-cli
   - goals
   - slash-commands
   - long-running-tasks
   - source-reading
+copy_edited: true
 ---
 
-The backlog idea for this article asked what `/goal pause` and `/goal clear` do, how a goal is steered mid-run, and how goals interact with guardian policies and Cloud sessions. I could answer only the first part from source. I found nothing in the goal code about Tab steering, guardian policies or Cloud sessions, so I dropped those. What the code does show is a careful set of rules for what happens when you change a goal while Codex is working on it. I read `openai/codex` at commit `432bb83` (`main`, 22 December 2026) in a local sparse checkout: `codex-rs/tui` (slash dispatch and `app/thread_goal_actions.rs`), `codex-rs/ext/goal` and its templates. I did not run Codex, did not read the documentation site, and did not read the test suite closely, so every behaviour below is read from code, not observed. The [15 December article](https://danielvaughan.com/codex-resources/articles/2026-12-15-codex-goal-and-persistent-mode-source-reading-what-a-goal-continues-and-when-it-stops/) covers what a goal feeds the model and how it stops by itself; this one covers what you can do to it.
+The backlog idea for this article asked what `/goal pause` and `/goal clear` do, how a goal is steered mid-run, and how goals interact with Guardian policies and Cloud sessions. I could answer only the first part from source. I found nothing in the goal code about Tab steering, Guardian policies or Cloud sessions, so I dropped those. What the code does show is a careful set of rules for what happens when you change a goal while Codex is working on it. I read `openai/codex` at commit `432bb83` (`main`, 22 December 2026) in a local sparse checkout: `codex-rs/tui` (slash dispatch and `app/thread_goal_actions.rs`), `codex-rs/ext/goal` and its templates. I did not run Codex, did not read the documentation site, and did not read the test suite closely, so every behaviour below is read from code, not observed. The [15 December article](https://danielvaughan.com/codex-resources/articles/2026-12-15-codex-goal-and-persistent-mode-source-reading-what-a-goal-continues-and-when-it-stops/) covers what a goal feeds the model and how it stops by itself; this one covers what you can do to it.
 
 ## The four control words
 
@@ -80,7 +81,7 @@ I can state these from the code; I have not run them.
 
 ## What I could not source
 
-- Mid-run steering with Tab, and any interaction with guardian policies. Neither appears in the goal code I read.
+- Mid-run steering with Tab, and any interaction with Guardian policies. Neither appears in the goal code I read.
 - How `/goal pause` and `/goal clear` behave in Cloud sessions. I did not find Cloud-specific handling in these files, and the 15 December article's `exec --cloud` reading does not cover goals.
 - Whether `pause` interrupts a running turn. I found no interrupt on this path, but I did not read the app-server or core turn loop.
 - Which release first shipped each control word, and the documentation page for `/goal`.
