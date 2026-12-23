@@ -1,7 +1,7 @@
 ---
 title: "Your Codex Quota Can Now Jump Up as Well as Down — And Nobody Knows Why"
 date: 2026-12-22T11:00:00+00:00
-last_modified_at: 2026-12-23T10:07:17Z
+last_modified_at: 2026-12-23T10:29:01Z
 tags:
   - codex-cli
   - quota
