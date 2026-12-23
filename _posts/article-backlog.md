@@ -1,10 +1,29 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-23T03:11:38Z
+last_modified_at: 2026-12-23T05:12:51Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 23 December 2026 (hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,189 articles, 134 premium. Stable: v0.180.0 (shipped 01:47 UTC today). Latest pre-release: v0.181.0-alpha.4 (03:08 UTC).*
+
+**Done this pass:**
+- Article written: **"Codex CLI v0.180.0 Stable: exec --effort, Automatic Approval Review, and Live MCP Task Progress"** → `articles/2026-12-23-codex-v0180-stable-exec-effort-auto-approval-review-mcp-task-progress.md`
+- Substack draft written to `substack-drafts/2026-12-23-codex-v0180-stable-exec-effort-auto-approval-review-mcp-task-progress.md`
+- README counts updated: articles 2,188 → 2,189; substack-drafts 385 → 386.
+- Confirmed Dec 23 auto-switch article exists (`articles/2026-12-21-gpt-56-sol-terra-auto-switch-dec-23-what-codex-users-need-to-know.md`) — no update needed.
+
+**Remaining items / watch list:**
+- 🟡 v0.181.0 cycle — alpha.4 as of 03:08 UTC. Watch for feature clustering before writing article.
+- 🟡 Dec 23 auto-switch (GPT-5.6 Sol/Terra → 6.2/6.1) — **today**. Article exists. Watch for community reports of unexpected behaviour, pricing surprises, or OpenAI rollback.
+- 🟡 Windows process leak (#70029) — ChatGPT.exe instances, 8 GB RAM. Watch for fix PR.
+- 🟡 Safety FP cluster (#70031, #70047, #70132) — three issues spanning Goal sessions and WSL2. Existing article covers pattern; watch for escalation or OpenAI response.
+- 🔴 Model routing failure (#70025) — both Astra and Sol failing knowledge probes. No cluster confirmed; watch only.
+
 ---
 
 ## Article Triage — 22 December 2026 (evening hourly sweep)
