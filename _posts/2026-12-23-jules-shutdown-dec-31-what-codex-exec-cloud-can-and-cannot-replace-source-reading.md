@@ -1,7 +1,7 @@
 ---
 title: "Jules Shuts Down on 31 December: What `codex exec --cloud` Can and Cannot Take Over, Read from the Source"
 date: 2026-12-23T09:00:00+00:00
-last_modified_at: 2026-12-23T07:07:56Z
+last_modified_at: 2026-12-23T10:07:17Z
 tags:
   - codex-cli
   - codex-exec
@@ -34,7 +34,7 @@ One consequence of those dates, if they are right: new Jules tasks have not been
 
 ## What `codex exec --cloud` does, as of today's source
 
-The two flags are `--cloud` ("Open the session on Codex Cloud") and `--env ENV_ID` ("Use this saved Cloud environment when starting a thread with --cloud").[^3] `--env` without `--cloud` fails with "--env requires --cloud", and an empty id fails with "--env requires a saved environment ID".[^3]
+The two flags are `--cloud` ("Open the session on Codex Cloud") and `--env ENV_ID` ("Use this saved Cloud environment when starting a thread with --cloud").[^3] `--env` without `--cloud` fails with "--env requires --cloud", and an empty ID fails with "--env requires a saved environment ID".[^3]
 
 `--cloud` refuses, before any thread exists, local provider, profile, permission and worktree options: `--oss`, `--sandbox`, `--auto-review`, `--dangerously-bypass-approvals-and-sandbox`, hook-trust bypass, `--worktree` and `--add-dir` all fail with "--cloud cannot apply local provider, profile, permission, or worktree options".[^3] A `-c` override is allowed only for `model`, `forced_login_method`, `forced_chatgpt_workspace_id`, `cli_auth_credentials_store`, `features.tui_multi_backend` and `tui.*` keys.[^3] So a Jules-replacement script cannot carry over a local sandbox policy; the run's permissions are not set from your command line.
 
@@ -43,7 +43,7 @@ This is a change from my reading of 9 December in one place. On resume or fork, 
 ## Two behaviours that matter for unattended jobs
 
 - **A thread that needs a human stops the job.** If the Cloud thread is waiting, `exec` errors with "Cloud thread <id> is waiting for approval or user input. Open it in an interactive client to continue."[^5] Jules-style fire-and-forget tasks must carry enough information in the prompt, or they will fail rather than hang.
-- **Retrying is not safe by default.** If submitting the turn fails after the thread exists, the error says "Check Cloud thread <id> (message <id>) before retrying submission".[^6] Record the thread id and look at the thread before re-running.
+- **Retrying is not safe by default.** If submitting the turn fails after the thread exists, the error says "Check Cloud thread <id> (message <id>) before retrying submission".[^6] Record the thread ID and look at the thread before re-running.
 
 For resume, a UUID is required: the code errors with "remote resume requires a thread UUID".[^6] Details of the exit codes and resume shape are in the earlier article.[^4]
 
