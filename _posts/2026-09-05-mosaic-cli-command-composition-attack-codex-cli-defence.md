@@ -1,7 +1,7 @@
 ---
 title: "MOSAIC's 96.59% Attack Rate: How CLI Command Composition Exploits Bypass Every Instruction-Layer Defence in Codex CLI"
 date: 2026-09-05T09:00:00+00:00
-last_modified_at: 2026-12-23T10:29:01Z
+last_modified_at: 2026-12-23T11:08:43Z
 parent: "Articles"
 nav_order: 1132
 tags: ["security", "codex-cli", "prompt-injection", "sandbox", "hooks", "attack-surface", "supply-chain"]

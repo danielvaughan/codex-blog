@@ -2,7 +2,7 @@
 title: "Codex CLI's Security Triple Play: Guardian Auto-Review, OTEL Hook Metrics, and MITM Pattern Matching"
 description: "Three PRs merged on April 16, 2026 significantly strengthen Codex CLI's enterprise security and observability story. Together, they form a coherent security."
 date: 2026-04-17T00:00:00+00:00
-last_modified_at: 2026-12-23T10:29:01Z
+last_modified_at: 2026-12-23T11:08:43Z
 toc: true
 tags: [codex-cli, security, guardian, observability, hooks, enterprise]
 type: Technical Article

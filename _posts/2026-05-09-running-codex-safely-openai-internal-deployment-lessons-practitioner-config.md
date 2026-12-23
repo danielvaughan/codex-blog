@@ -6,7 +6,7 @@ timestamp: 2026-05-09T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-09-running-codex-safely-openai-internal-deployment-lessons-practitioner-config"
 tags: ["codex-cli", "security", "governance", "permissions", "sandbox", "enterprise", "configuration", "openai"]
 date: 2026-05-09T09:00:00+00:00
-last_modified_at: 2026-12-23T10:29:01Z
+last_modified_at: 2026-12-23T11:08:43Z
 ---
 # Running Codex Safely: What OpenAI's Internal Deployment Reveals and How to Mirror It in Your Own Config
 

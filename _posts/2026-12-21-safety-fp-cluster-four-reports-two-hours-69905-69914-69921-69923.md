@@ -1,7 +1,7 @@
 ---
 title: "Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again"
 date: 2026-12-21T21:30:00+00:00
-last_modified_at: 2026-12-23T10:29:01Z
+last_modified_at: 2026-12-23T11:08:43Z
 tags:
   - codex-cli
   - safety
@@ -12,23 +12,26 @@ tags:
   - cryptography
   - ml-dsa
   - v0.179.0
+  - v0.180.0
   - community-report
   - trust
 copy_edited: true
+updated: 2026-12-23
 ---
 
 Between 19:16 and 20:20 UTC on 21 December 2026, four independent GitHub issues were filed in rapid succession, all describing the same pattern: legitimate cryptography or security work being blocked by Codex's safety filter.[^1] Four unrelated reporters, four separate sessions, four blocked tasks — all within 64 minutes. The clustering is not coincidental. It suggests a model or content-policy change was deployed during the evening of 21 December that widened the false-positive net for security and cryptographic work.
 
 **Scope.** This article is based on the four issues as summarised in the 21 December ~21:00 UTC changelog sweep and the community signals noted therein. The issues were not read directly. The 64-minute window and the common pattern across all four reports are as recorded; the inference that a policy or model change is responsible is my interpretation, not a confirmed root cause.
 
-## The four reports
+## The four reports (now five — see 23 December update)
 
 | Issue | Filed (UTC) | Description |
 |-------|-------------|-------------|
-| #69905 | 19:16 | "Repeated False Cybersecurity Blocks on Legitimate Codex Development Work" |
-| #69914 | 19:53 | "safety false positive: Codex refuses changes to NIST-standardised ML-DSA parameter sets during pre-prod" |
-| #69921 | 20:09 | "Repeated suspected false-positive cybersecurity refusals in Codex CLI with approved Daybreak Blue account" |
-| #69923 | 20:20 | "False positive cybersecurity safety blocks in Codex" |
+| #69905 | 19:16, 21 Dec | "Repeated False Cybersecurity Blocks on Legitimate Codex Development Work" |
+| #69914 | 19:53, 21 Dec | "safety false positive: Codex refuses changes to NIST-standardised ML-DSA parameter sets during pre-prod" |
+| #69921 | 20:09, 21 Dec | "Repeated suspected false-positive cybersecurity refusals in Codex CLI with approved Daybreak Blue account" |
+| #69923 | 20:20, 21 Dec | "False positive cybersecurity safety blocks in Codex" |
+| #70262 | 22 Dec | "Safety false positive: video player crash debugging and Split View rendering lag flagged as cybersecurity" |
 
 The titles alone carry a signal. All four use the word "false positive" or an equivalent phrase. Three of the four reference "cybersecurity" or security-adjacent work. One names a specific standard: NIST ML-DSA (Module-Lattice-Based Digital Signature Algorithm, the post-quantum cryptography standard finalised as FIPS 204 in August 2024). One explicitly mentions an approved Daybreak Blue account — meaning the reporter is on the highest-tier professional safety programme, which is specifically designed to permit legitimate security research.
 
@@ -62,7 +65,7 @@ The Daybreak programme exists specifically to handle this problem. The idea is s
 
 If Daybreak Blue accounts are receiving false positives — as issue #69921 reports — there are two possible explanations. Either the Daybreak Blue approval status is not being checked correctly against the classifier, or the classifier is now firing on work that is outside even the Daybreak Blue permitted scope. The first would be a configuration or integration bug. The second would mean the false-positive boundary has expanded beyond what the Daybreak programme was designed to cover.
 
-The cyber-refusal one-time fallback fix (PR #69251), which allows Codex to automatically retry on a different model after a `cyber_policy` refusal, was merged into the v0.180.0 alpha stream on 18 December.[^3] That fix has not yet reached v0.179.0 stable. The four reporters filing issues on 21 December evening are on the stable track — they receive no benefit from the alpha mitigation. For stable users, the Daybreak FP cluster remains fully unmitigated.
+The cyber-refusal one-time fallback fix (PR #69251), which allows Codex to automatically retry on a different model after a `cyber_policy` refusal, was merged into the v0.180.0 alpha stream on 18 December.[^3] At the time of original writing, that fix had not yet reached v0.179.0 stable. **v0.180.0 shipped as stable on 23 December 2026**, bringing the fix to all stable-track users. The four reporters filing issues on 21 December evening were on the stable track and had no benefit from the alpha mitigation at the time of filing; upgrading to v0.180.0 now delivers the one-retry fallback.
 
 ## The state of the cluster
 
@@ -78,9 +81,19 @@ The Guardian v3 safety overhaul, merged across six PRs on 18 December evening (#
 
 **If you are implementing NIST PQC algorithms:** Consider splitting your sessions — work on the implementation structure in one session and the parameter-level configuration in a separate session with a minimal context window. This is an unsatisfying workaround, but it reduces the probability of the classifier firing on accumulated context.
 
-**If you are on the stable track (v0.179.0):** The cyber-refusal fallback fix that provides one automatic retry is in v0.180.0 alpha only. Rolling back to v0.178.0 does not help — the FP cluster was present before that release. The only stable-track mitigation currently available is session splitting and prompt reformulation. Watch for v0.180.0 stable as the fix delivery vehicle.
+**If you are on the stable track:** Upgrade to v0.180.0 (`npm install -g @openai/codex@0.180.0`), which shipped on 23 December 2026 and includes the cyber-refusal one-retry fallback (PR #69251). This does not eliminate false positives — it means Codex automatically retries on a different model after the first `cyber_policy` block rather than halting. Rolling back to v0.178.0 does not help — the FP cluster predates that release. For sessions that still hit the classifier after the retry, session splitting and prompt reformulation remain the only further mitigations.
 
 **For CI/CD pipelines touching security or cryptographic code:** Consider adding a Codex session health check before high-stakes automated runs. A lightweight probe session that tests for classifier sensitivity before launching a production run is cheap insurance during an active FP cluster.
+
+## Update — 23 December 2026
+
+Two developments since original publication:
+
+**Fifth issue filed.** Issue #70262, filed on 22 December, extends the cluster to five issues across two days. The reporter — a macOS developer — describes Codex flagging **video player crash debugging and Split View rendering lag as cybersecurity work** and refusing to continue. Neither task has any security relevance. This is the most accessible example yet: a video player crash is something any developer can immediately understand as routine debugging, not a threat. If the safety classifier is reaching this conclusion, the false-positive boundary has expanded well beyond cryptography and security tooling.[^5]
+
+**v0.180.0 stable ships.** Codex CLI v0.180.0 became stable on 23 December 2026. The cyber-refusal one-retry fallback (PR #69251) is now on the stable track. Install with `npm install -g @openai/codex@0.180.0`. As noted in the guidance above, this provides one automatic retry rather than a full fix — the classifier is still firing; the CLI recovers more gracefully.
+
+No maintainer response has been filed on any of the five issues as of 23 December. With the OpenAI holiday shutdown now in effect, the earliest realistic acknowledgement is January 6–7, 2027.
 
 ---
 
@@ -88,3 +101,4 @@ The Guardian v3 safety overhaul, merged across six PRs on 18 December evening (#
 [^2]: "Weekly KB Update: 15–21 December 2026", `notes/2026-12-21-weekly-kb-update.md`. The Daybreak FP cluster was first documented in the November 30 weekly update and has been tracked continuously since.
 [^3]: "Cyber-Refusal Fallback: How Codex Escapes the Safety Filter on the Next Try" (2026-12-21), `articles/2026-12-21-cyber-refusal-fallback-codex-escapes-safety-filter-69251-69240.md`.
 [^4]: Guardian v3 PRs #69232–#69245, merged 18 December 2026 into the v0.180.0 alpha stream. Noted in the 21 December weekly KB update under "v0.180.0 Alpha Cycle."
+[^5]: Issue #70262, filed 22 December 2026. Surfaced in the 23 December daily Reddit sentiment report; not read directly.

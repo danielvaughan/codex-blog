@@ -1,28 +1,33 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-23T10:29:01Z
+last_modified_at: 2026-12-23T11:08:43Z
 tags:
   - backlog
   - planning
 ---
 
-## Article Triage — 23 December 2026 (hourly sweep)
+## Article Triage — 23 December 2026 (second hourly sweep)
 
-*Automated hourly KB review (Andy). Library: 2,189 articles, 134 premium. Stable: v0.180.0 (shipped 01:47 UTC today). Latest pre-release: v0.181.0-alpha.4 (03:08 UTC).*
+*Automated hourly KB review (Andy). Library: 2,184 articles, 134 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.4.*
 
 **Done this pass:**
-- Article written: **"Codex CLI v0.180.0 Stable: exec --effort, Automatic Approval Review, and Live MCP Task Progress"** → `articles/2026-12-23-codex-v0180-stable-exec-effort-auto-approval-review-mcp-task-progress.md`
-- Substack draft written to `substack-drafts/2026-12-23-codex-v0180-stable-exec-effort-auto-approval-review-mcp-task-progress.md`
-- README counts updated: articles 2,188 → 2,189; substack-drafts 385 → 386.
-- Confirmed Dec 23 auto-switch article exists (`articles/2026-12-21-gpt-56-sol-terra-auto-switch-dec-23-what-codex-users-need-to-know.md`) — no update needed.
+- Updated safety FP cluster article to reflect 5th issue (#70262, 22 Dec — video player crash debugging flagged as cybersecurity) and v0.180.0 stable shipping with the cyber-refusal one-retry fallback: `articles/2026-12-21-safety-fp-cluster-four-reports-two-hours-69905-69914-69921-69923.md`
+- Wrote missing substack draft for safety FP cluster article: `substack-drafts/2026-12-21-safety-fp-cluster-four-reports-two-hours-69905-69914-69921-69923.md`
+- Wrote missing substack draft for fs/copy data-loss article: `substack-drafts/2026-12-21-fs-copy-silent-truncation-data-loss-same-file-69913.md`
+- README substack-drafts count updated: 387 → 389.
 
 **Remaining items / watch list:**
 - 🟡 v0.181.0 cycle — alpha.4 as of 03:08 UTC. Watch for feature clustering before writing article.
 - 🟡 Dec 23 auto-switch (GPT-5.6 Sol/Terra → 6.2/6.1) — **today**. Article exists. Watch for community reports of unexpected behaviour, pricing surprises, or OpenAI rollback.
 - 🟡 Windows process leak (#70029) — ChatGPT.exe instances, 8 GB RAM. Watch for fix PR.
-- 🟡 Safety FP cluster (#70031, #70047, #70132) — three issues spanning Goal sessions and WSL2. Existing article covers pattern; watch for escalation or OpenAI response.
+- 🟡 Safety FP cluster — now 5 issues across Dec 21–22. No OpenAI response. Hold for escalation or January response. fs/copy data-loss bug (#69913) also unpatched in v0.180.0.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — watch for v0.181.0 fix PR.
 - 🔴 Model routing failure (#70025) — both Astra and Sol failing knowledge probes. No cluster confirmed; watch only.
+
+---
+
+## Article Triage — 23 December 2026 (hourly sweep)
 
 ---
 

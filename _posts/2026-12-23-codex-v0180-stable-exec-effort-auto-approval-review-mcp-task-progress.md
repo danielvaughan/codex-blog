@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.180.0 Stable: exec --effort, Automatic Approval Review, and Live MCP Task Progress"
 date: 2026-12-23T01:47:00+00:00
-last_modified_at: 2026-12-23T10:29:01Z
+last_modified_at: 2026-12-23T11:08:43Z
 tags:
   - codex-cli
   - v0.180.0
