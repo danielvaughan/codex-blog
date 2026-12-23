@@ -1,7 +1,7 @@
 ---
 title: "Coding Agents Are Guessing: What UnderSpecBench Reveals About Action-Boundary Violations — and How Codex CLI's Approval Architecture Defends Against Them"
 date: 2026-07-05T09:00:00+00:00
-last_modified_at: 2026-12-23T11:08:43Z
+last_modified_at: 2026-12-23T19:07:26Z
 tags: ["codex-cli", "underspecification", "action-boundary", "approval-policy", "sandbox", "hooks", "safety", "DevOps", "UnderSpecBench"]
 ---
 

@@ -1,10 +1,30 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-23T11:08:43Z
+last_modified_at: 2026-12-23T19:07:26Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 23 December 2026 (evening hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,189 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.6 (06:26 UTC).*
+
+**Done this pass:**
+- Dec 23 auto-switch watch item resolved: community reaction confirmed. Article written: **"GPT-5.6 Switch Day: Community Reports Early Removal, Degraded Local Work Quality, and Usage Limit Deterioration"** → `articles/2026-12-23-gpt-56-sol-terra-switch-day-community-reaction-early-removal-usage-limits-deteriorating.md`
+- Substack draft written: `substack-drafts/2026-12-23-gpt-56-sol-terra-switch-day-community-reaction-early-removal-usage-limits-deteriorating.md`
+- Key finding: GPT-5.6 Sol was removed from model picker on ~Dec 2, three weeks earlier than the stated Dec 23 deadline. New community threads: "End of productive local work/codex tasks", "Codex usage limits deteriorating".
+- README counts updated: articles 2,188 → 2,189; substack-drafts 389 → 390.
+
+**Remaining items / watch list:**
+- 🟡 v0.181.0 cycle — alpha.6 as of 06:26 UTC. Christmas-week pace slowing. Watch for feature clustering before writing article.
+- 🟡 Windows process leak (#70029) — ChatGPT.exe instances, 8 GB RAM. Watch for fix PR.
+- 🟡 Safety FP cluster — 5 issues across Dec 21–22. No OpenAI response. Hold for escalation or January response. fs/copy data-loss bug (#69913) also unpatched in v0.180.0.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — watch for v0.181.0 fix PR.
+- 🟡 "Codex usage limits deteriorating" (forum) + "End of productive local work" (forum) — monitor for issue cluster or further escalation.
+- 🔴 Model routing failure (#70025, #70265) — both Astra and Sol failing knowledge probes, confirmed day 2. No hotfix; watch for v0.181.0 PR.
+
 ---
 
 ## Article Triage — 23 December 2026 (second hourly sweep)
