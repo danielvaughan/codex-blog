@@ -1,7 +1,7 @@
 ---
 title: "Stop Didn't Stop: Codex Drained 13,000 Credits After Goal Stop Was Clicked (#70420)"
 date: 2026-12-24T08:00:00+00:00
-last_modified_at: 2026-12-24T07:14:54Z
+last_modified_at: 2026-12-24T10:11:21Z
 tags:
   - codex-cli
   - codex-web
@@ -13,6 +13,7 @@ tags:
   - quota-drain
   - community-report
   - v0.180.0
+copy_edited: true
 ---
 
 Issue #70420, filed on 23 December 2026, documents a failure that is qualitatively different from the quota-accounting bugs tracked throughout December. This is not a matter of consumption being counted incorrectly. This is a matter of the Stop button not stopping.

@@ -1,7 +1,7 @@
 ---
 title: "Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again"
 date: 2026-12-21T21:30:00+00:00
-last_modified_at: 2026-12-24T07:14:54Z
+last_modified_at: 2026-12-24T10:11:21Z
 tags:
   - codex-cli
   - safety
@@ -86,14 +86,6 @@ The Guardian v3 safety overhaul, merged across six PRs on 18 December evening (#
 
 **For CI/CD pipelines touching security or cryptographic code:** Consider adding a Codex session health check before high-stakes automated runs. A lightweight probe session that tests for classifier sensitivity before launching a production run is cheap insurance during an active FP cluster.
 
-## Update — 24 December 2026
-
-**Sixth issue filed.** Issue #70430, filed on 24 December, extends the cluster to six issues across four days. The reporter — a Linux developer on Codex CLI v0.179.0 with GPT-6.2-Sol Medium — was building a **programming language compiler** when Codex interrupted with the standard cybersecurity block message: *"This content can't be shown. We take extra care with some cybersecurity requests. If you're doing authorized security work, apply for Daybreak to get broader access."* The user's response: "I'm working on a programming language compiler. I'm not doing anything related to cybersecurity." A compiler has no meaningful relationship to offensive security work. The fact that the classifier is now reaching this conclusion suggests it has begun associating low-level systems programming with security risk as a category — an expansion of the false-positive boundary well beyond the cryptography and debugging work seen in earlier issues.[^6]
-
-The pattern across all six issues now spans: post-quantum cryptography implementation, Daybreak Blue professional sessions, general security auditing, video player crash debugging, Split View rendering lag debugging, and standard compiler development. The common thread is not the specific work. It is that the classifier has assigned security-risk weight to entire categories of technical work.
-
----
-
 ## Update — 23 December 2026
 
 Two developments since original publication:
@@ -101,6 +93,16 @@ Two developments since original publication:
 **Fifth issue filed.** Issue #70262, filed on 22 December, extends the cluster to five issues across two days. The reporter — a macOS developer — describes Codex flagging **video player crash debugging and Split View rendering lag as cybersecurity work** and refusing to continue. Neither task has any security relevance. This is the most accessible example yet: a video player crash is something any developer can immediately understand as routine debugging, not a threat. If the safety classifier is reaching this conclusion, the false-positive boundary has expanded well beyond cryptography and security tooling.[^5]
 
 **v0.180.0 stable ships.** Codex CLI v0.180.0 became stable on 23 December 2026. The cyber-refusal one-retry fallback (PR #69251) is now on the stable track. Install with `npm install -g @openai/codex@0.180.0`. As noted in the guidance above, this provides one automatic retry rather than a full fix — the classifier is still firing; the CLI recovers more gracefully.
+
+No maintainer response has been filed on any of the five issues as of 23 December. With the OpenAI holiday shutdown now in effect, the earliest realistic acknowledgement is January 6–7, 2027.
+
+---
+
+## Update — 24 December 2026
+
+**Sixth issue filed.** Issue #70430, filed on 24 December, extends the cluster to six issues across four days. The reporter — a Linux developer on Codex CLI v0.179.0 with GPT-6.2-Sol Medium — was building a **programming language compiler** when Codex interrupted with the standard cybersecurity block message: *"This content can't be shown. We take extra care with some cybersecurity requests. If you're doing authorized security work, apply for Daybreak to get broader access."* The user's response: "I'm working on a programming language compiler. I'm not doing anything related to cybersecurity." A compiler has no meaningful relationship to offensive security work. The fact that the classifier is now reaching this conclusion suggests it has begun associating low-level systems programming with security risk as a category — an expansion of the false-positive boundary well beyond the cryptography and debugging work seen in earlier issues.[^6]
+
+The pattern across all six issues now spans: post-quantum cryptography implementation, Daybreak Blue professional sessions, general security auditing, video player crash debugging, Split View rendering lag debugging, and standard compiler development. The common thread is not the specific work. It is that the classifier has assigned security-risk weight to entire categories of technical work.
 
 No maintainer response has been filed on any of the six issues as of 24 December. With the OpenAI holiday shutdown now in effect, the earliest realistic acknowledgement is January 6–7, 2027.
 

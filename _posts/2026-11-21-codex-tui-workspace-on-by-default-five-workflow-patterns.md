@@ -1,7 +1,7 @@
 ---
 title: "Codex TUI Workspace Is Now On by Default: Five Workflow Patterns It Unlocks"
 date: 2026-11-21T08:00:00+00:00
-last_modified_at: 2026-12-24T07:14:54Z
+last_modified_at: 2026-12-24T10:11:21Z
 tags:
   - codex-cli
   - v0.171.0

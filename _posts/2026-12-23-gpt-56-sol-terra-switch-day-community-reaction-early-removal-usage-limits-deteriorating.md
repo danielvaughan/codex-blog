@@ -1,7 +1,7 @@
 ---
 title: "GPT-5.6 Switch Day: Community Reports Early Removal, Degraded Local Work Quality, and Usage Limit Deterioration"
 date: 2026-12-23T19:00:00+00:00
-last_modified_at: 2026-12-24T07:14:54Z
+last_modified_at: 2026-12-24T10:11:21Z
 tags:
   - codex-cli
   - gpt-5.6
@@ -11,7 +11,7 @@ tags:
   - community-report
   - quota
   - v0.180.0
-copy_edited: false
+copy_edited: true
 ---
 
 23 December is the day OpenAI promised that existing GPT-5.6 Sol and Terra threads would auto-advance to GPT-6.2 Sol and GPT-6.1 Terra respectively.[^1] The switch has arrived — and so has community feedback. This article documents what users are reporting on switch day, including one significant deviation from the original announcement.
