@@ -1,7 +1,7 @@
 ---
 title: "Three Ways Your Codex Quota Can Destroy Itself (And None of Them Are You Typing)"
 date: 2026-12-21T18:30:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - billing
@@ -16,6 +16,7 @@ tags:
   - billing-cluster
 copy_edited: true
 ---
+# Three Ways Your Codex Quota Can Destroy Itself (And None of Them Are You Typing)
 
 The December 2026 billing cluster has accumulated seven distinct GitHub issues and one community forum thread since 19 December. Most of them describe quota depleting faster than expected. But within that cluster, three failure modes stand out because they do not require the user to be doing anything at all. Your Codex Pro allowance can be destroyed before you type a prompt, while you are away from your desk, or while the model you are paying for is substituted for a cheaper one without your knowledge.
 

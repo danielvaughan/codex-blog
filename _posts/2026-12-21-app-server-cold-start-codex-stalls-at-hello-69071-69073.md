@@ -1,7 +1,7 @@
 ---
 title: "App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"
 date: 2026-12-21T14:30:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - app-server
@@ -14,6 +14,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# App-Server Cold Start: When Your AI Dev Tool Stalls at Hello
 
 Two GitHub issues filed five minutes apart on the morning of December 18 2026 describe a failure in the same Codex subsystem from two different angles.[^1] Issue #69071 reports that the app-server `initialize` handler blocks on a state database `quick_check` call; a step that is budgeted 100 milliseconds overruns to minutes when the server is under memory pressure. Issue #69073 reports that an idle Linux app-server accumulates 115 runnable workers during repeated model refresh timeout storms, without releasing them. The two issues together outline a cold-start reliability problem that is distinct from the billing drain cluster reported in the same week but that intersects with it in ways that matter for understanding the December 2026 regression period.
 

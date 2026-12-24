@@ -1,7 +1,7 @@
 ---
 title: "December 19 Was the Day Codex Plus Allowances Started Draining Faster"
 date: 2026-12-20T17:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - billing
@@ -13,6 +13,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# December 19 Was the Day Codex Plus Allowances Started Draining Faster
 
 Two independent reports filed on the evening of 19 December 2026 name that date as the point at which Codex Plus 5-hour allowances began draining at a materially higher rate under comparable usage.[^1][^2] A third report, surfaced the same morning, quantified a cold-start drain at approximately ten times the expected rate.[^3] None of the three reports received an OpenAI response or a confirmed root cause.
 

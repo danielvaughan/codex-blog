@@ -1,7 +1,7 @@
 ---
 title: "Codex Reasoning Summaries: What the /config Picker Sets, What None Actually Does, and the Default You Did Not Choose"
 date: 2026-12-05T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - v0.174.0
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Codex Reasoning Summaries: What the /config Picker Sets, What None Actually Does, and the Default You Did Not Choose
 
 Codex CLI v0.174.0 lets you choose Auto, Concise, Detailed or None for reasoning summaries under **Sessions** in `/config`, and says OpenAI models default to Auto in the terminal.[^1] The picker is small, but the behaviour behind it is more specific than the four labels suggest. This article reads four pull requests and the request-building code to say what each choice changes on the wire, what applies to new chats only, and where the default came from. Nothing here was run; claims come from the release notes, the pull requests and the source at `openai/codex` commit `443bf28`.[^2]
 

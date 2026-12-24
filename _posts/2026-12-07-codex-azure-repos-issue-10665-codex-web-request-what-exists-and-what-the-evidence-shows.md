@@ -1,7 +1,7 @@
 ---
 title: "Azure Repos in Codex: What Issue #10665 Asks For, What 38 Comments Show, and Where the Gap Actually Sits"
 date: 2026-12-07T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - codex-web
@@ -13,6 +13,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Azure Repos in Codex: What Issue #10665 Asks For, What 38 Comments Show, and Where the Gap Actually Sits
 
 The Azure request with the most reactions in the Codex tracker is not about the CLI. Issue #10665, "Native Azure DevOps (Azure Repos) Integration for Codex", names its variant as "Web", carries the labels `enhancement`, `codex-web` and `azure`, and has 94 "+1" reactions and 38 comments as of 7 December 2026.[^1] That matters for anyone planning around it: the integration being asked for is a hosted-product feature, and the open-source repository can tell you only what is absent from it. This article sets out what the issue requests, what its comments add, and what I could and could not establish. I did not run Codex, and I did not read OpenAI's documentation.[^2]
 

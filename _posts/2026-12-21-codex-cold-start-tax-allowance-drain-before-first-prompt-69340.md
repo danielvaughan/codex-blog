@@ -1,7 +1,7 @@
 ---
 title: "The Cold-Start Tax: Codex Is Draining Your Allowance Before You Type a Word"
 date: 2026-12-21T10:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - billing
@@ -14,6 +14,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# The Cold-Start Tax: Codex Is Draining Your Allowance Before You Type a Word
 
 GitHub issue #69340, surfaced in the December 19 morning changelog sweep, describes a billing anomaly that is distinct from every other report in the December 2026 allowance cluster: the Codex Plus 5-hour allowance drains at approximately ten times the expected rate from the moment the application launches, before the user has submitted a single prompt.[^1] This article examines what that claim means, what it does not mean, and how it fits into the wider December billing picture.
 

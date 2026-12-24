@@ -1,7 +1,7 @@
 ---
 title: "Skydive on Windows Is Broken: Six Failures in Ninety Minutes"
 date: 2026-12-21T12:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - skydive
   - windows
@@ -13,6 +13,7 @@ tags:
   - multi-monitor
 copy_edited: true
 ---
+# Skydive on Windows Is Broken: Six Failures in Ninety Minutes
 
 Between 18 and 19 December 2026, six distinct Skydive-on-Windows bug reports were filed against the Codex repository in quick succession: #69304, #69305, #69306, #69307, #69314, and #69315.[^1] They arrived within what appears to be a single ninety-minute filing window and cover stale process conflict, input injection failure, Entra ID storage breakage, keyboard shortcut registration stall, a memory write error, and a multi-monitor crash loop. No single issue is a duplicate of another. Taken together they constitute the most concentrated single-component failure cluster reported against Codex in the December 2026 release cycle.
 

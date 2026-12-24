@@ -1,7 +1,7 @@
 ---
 title: "Why a Faster Server Does Not Make Codex Faster: The 2.5% Shell-Execution Finding"
 date: 2026-11-26T08:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - infrastructure
@@ -18,6 +18,7 @@ accuracy: 4
 substack: 4
 copy_edited: true
 ---
+# Why a Faster Server Does Not Make Codex Faster: The 2.5% Shell-Execution Finding
 
 A recent controlled experiment compared Codex CLI performance on two Azure instance types: a standard AMD VM and a Microsoft Cobalt 200 ARM chip. The Cobalt 200 is genuinely faster at running shell commands — by a factor of 1.61 to 2.87 depending on the workload. The build time for a Codex agent session was unchanged.
 

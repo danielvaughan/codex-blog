@@ -1,7 +1,7 @@
 ---
 title: "6,202 Model Calls, 35 Turns: What One Tool-Heavy Astra Session Actually Cost"
 date: 2026-12-20T07:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - astra
@@ -13,6 +13,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# 6,202 Model Calls, 35 Turns: What One Tool-Heavy Astra Session Actually Cost
 
 A user running Windows desktop Codex with GPT-6.3 Astra logged 6,202 model calls across 35 turns in a single tool-heavy session.[^1] That is roughly 177 model calls per visible turn. This article explains what the report says, what it does not say, and what it means alongside the December 19 billing cluster.
 

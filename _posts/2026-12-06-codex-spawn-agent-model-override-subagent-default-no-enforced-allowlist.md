@@ -1,7 +1,7 @@
 ---
 title: "Who Picks the Subagent's Model in Codex? The Spawn Call Beats Your Configured Default, and Nothing Enforces an Allowlist"
 date: 2026-12-06T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - subagents
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Who Picks the Subagent's Model in Codex? The Spawn Call Beats Your Configured Default, and Nothing Enforces an Allowlist
 
 A user on a ChatGPT Plus plan reports that a parent session on one model, with three read-only subagents requested at high reasoning, ended up with all three subagents on a larger model, and that the five-hour allowance ran out in about four minutes.[^1] The report is one person's, the maintainers had not replied when I read it, and the quota charges cannot be reconstructed from outside.[^1] What can be checked is the code path that decides a subagent's model. This article reads that path in the `openai/codex` source at commit `4a7cc49` and says what it does and does not let you control. Nothing was run; I did not reproduce the incident, and I make no claim about why the parent model chose what it chose.[^2]
 

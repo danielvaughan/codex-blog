@@ -1,7 +1,7 @@
 ---
 title: "Agent Command Center vs T3 Code: A Terminal Task List and a Multi-Agent Control Plane Solve Different Problems"
 date: 2026-12-09T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - agent-command-center
@@ -13,6 +13,7 @@ tags:
   - comparison
 copy_edited: true
 ---
+# Agent Command Center vs T3 Code: A Terminal Task List and a Multi-Agent Control Plane Solve Different Problems
 
 Two tools now answer the question "how do I keep an eye on several coding agents at once?" Codex CLI has a first-party **Agent Command Center** inside the terminal UI. **T3 Code** is an open-source, MIT-licensed control plane that sits above several agents, Codex among them. They are easy to put in the same box. The primary sources show that they are not the same kind of thing, and the choice between them is mostly a choice about scope.
 

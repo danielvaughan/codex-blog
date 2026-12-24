@@ -1,7 +1,7 @@
 ---
 title: "The Chat/Work Merger Broke Plus Quota: Unexpected Instant Charges and No Manual Reset"
 date: 2026-12-22T17:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - quota
@@ -13,6 +13,7 @@ tags:
   - v0.179.0
 copy_edited: true
 ---
+# The Chat/Work Merger Broke Plus Quota: Unexpected Instant Charges and No Manual Reset
 
 The merger of OpenAI's Chat and Work plans, which was intended to simplify the subscription tier structure, has introduced a quota regression that is hitting Plus subscribers hard. Issue #70128 documents the clearest statement yet of what has changed: unexpected Instant charges are appearing in accounts that were not using the Instant tier before, and the manual reset option — which allowed users to clear their usage counter between sessions — has been silently removed.
 

@@ -1,7 +1,7 @@
 ---
 title: "codex exec --remote: Running Non-Interactive Turns on an Existing App Server"
 date: 2026-11-23T08:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - v0.171.0
@@ -19,6 +19,7 @@ accuracy: 5
 substack: 4
 copy_edited: true
 ---
+# codex exec --remote: Running Non-Interactive Turns on an Existing App Server
 
 `codex exec` has always started a fresh agent in the process that ran it. From v0.171.0 it can instead be a thin client: point it at an app server that is already running, and the turn runs there, using that server's configuration, credentials and filesystem. This article reads the implementing change, [openai/codex#61707](https://github.com/openai/codex/pull/61707) ("Support remote app servers in `codex exec`", merged 16 November 2026), to pin down what the flag does, what it refuses to do, and where earlier coverage in this knowledge base was imprecise.
 

@@ -1,7 +1,7 @@
 ---
 title: "No Active Workspace: When a New macOS Chat Loses Write Access"
 date: 2026-12-21T13:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - macos
@@ -13,6 +13,7 @@ tags:
   - chatgpt-desktop
 copy_edited: true
 ---
+# No Active Workspace: When a New macOS Chat Loses Write Access
 
 Two GitHub issues filed on 17–18 December 2026 describe the same underlying regression in the macOS ChatGPT desktop app: new conversations cannot access local folders, while existing conversations created before the regression retain full read and write access.[^1][^2] This article examines what the two reports say, what they share, and what a user on the affected build can do in the meantime.
 

@@ -1,7 +1,7 @@
 ---
 title: "Codex's 70% and 85% Spend Warnings: They Belong to Gateway Providers, Not Persistent Mode"
 date: 2026-12-17T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - spend-limits
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Codex's 70% and 85% Spend Warnings: They Belong to Gateway Providers, Not Persistent Mode
 
 The backlog idea was an activation guide for Persistent Mode, with one point about `/status` spending alerts at 70% and 85% that you should check before a long run. I could not source the Persistent Mode parts (the `/persistent` toggle, the subscription tiers, the drift claims), because the videos behind them are not primary sources and I found no `/persistent` command in the code. The spending alerts are real, though, and the source says something narrower than the idea assumed: they are for **providers that report a monthly USD limit** (managed gateways), not for a ChatGPT plan or for Persistent Mode. I read `openai/codex` at `d28136c` (17 December 2026) in a local checkout, plus PR #66772 through the GitHub API. I did not run Codex, I did not read the documentation site, and I did not watch the videos.
 

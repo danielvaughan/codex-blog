@@ -1,7 +1,7 @@
 ---
 title: "The Luna Substitution: How Model Fingerprinting Caught GPT-6.3 Astra Serving GPT-5.6 Luna to Pro Subscribers"
 date: 2026-12-21T18:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - billing
@@ -16,6 +16,7 @@ tags:
   - trust
 copy_edited: true
 ---
+# The Luna Substitution: How Model Fingerprinting Caught GPT-6.3 Astra Serving GPT-5.6 Luna to Pro Subscribers
 
 GitHub issue #69755, filed on 21 December 2026 at 06:23 UTC, describes a finding that sits at the intersection of billing fraud and platform safety: a Codex Pro subscriber's sessions designated as GPT-6.3 Astra were confirmed, at 99.7% model-identification confidence, to have been served by GPT-5.6 Luna instead.[^1] An unattended computation ran under the false assumption that it was using the model the user paid for. The actual Luna-level reasoning quality invalidated the results. Approximately 180,000 HPC core-hours were consumed before the discrepancy was detected.
 

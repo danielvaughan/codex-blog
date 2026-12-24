@@ -1,7 +1,7 @@
 ---
 title: "The Web Search Tax: Why Codex Takes 20 Minutes to Recover"
 date: 2026-12-21T15:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - web-search
@@ -12,6 +12,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# The Web Search Tax: Why Codex Takes 20 Minutes to Recover
 
 GitHub issue #69075, filed on the morning of December 18 2026, describes a failure mode that is both specific and reproducible: after a Codex web search completes, the chat session enters a reconnection loop — five consecutive reconnect attempts — and does not recover for more than twenty minutes.[^1] The search result is delivered eventually. The twenty-minute wait is the cost of obtaining it.
 

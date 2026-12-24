@@ -1,7 +1,7 @@
 ---
 title: "The Agentic Operations Layer: What Microsoft Ignite 2026 Signals for Enterprise AI"
 date: 2026-11-18T00:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - microsoft-ignite
   - enterprise
@@ -20,6 +20,7 @@ accuracy: 5
 substack: 4
 copy_edited: true
 ---
+# The Agentic Operations Layer: What Microsoft Ignite 2026 Signals for Enterprise AI
 
 The clearest signal from Microsoft Ignite 2026 came not from a product announcement but from a framing shift: "Frontier models are commoditised — the fight is over the agentic operations layer."
 

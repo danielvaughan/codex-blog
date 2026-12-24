@@ -1,7 +1,7 @@
 ---
 title: "History and Notes in Daybreak: Persistent Context Outside the Token Budget, Coming in v0.180.0"
 date: 2026-12-22T10:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - v0.180.0
@@ -14,6 +14,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# History and Notes in Daybreak: Persistent Context Outside the Token Budget, Coming in v0.180.0
 
 Three pull requests merged into the Codex CLI main branch on 22 December 2026 add History and Notes as independently configurable settings inside Daybreak, the AI-assisted mode that handles long-running and autonomous tasks.[^1] The change is significant because, until now, persistent context in Daybreak has been tied to the token-budget controls — compact or trim the context window and you lose the Notes the model was relying on. That coupling is being broken.
 

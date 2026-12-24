@@ -1,7 +1,7 @@
 ---
 title: "8.59x Reasoning Variance: Why Identical Prompts Can Cost 9x More Tomorrow"
 date: 2026-12-21T19:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - billing
@@ -13,6 +13,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# 8.59x Reasoning Variance: Why Identical Prompts Can Cost 9x More Tomorrow
 
 GitHub issue #69758, filed on 21 December 2026 at 06:41 UTC, describes a finding that makes Codex Pro allowance budgeting structurally impossible for heavy users of GPT-6.3 Astra Max: the same three prompts, run in two separate fresh chats on the same day, consumed 8.59 times as many reasoning tokens in one chat as in the other.[^1] The prompts were identical. The chats were fresh (no prior context). The model tier was the same. The only variable was the session.
 

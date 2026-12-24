@@ -1,7 +1,7 @@
 ---
 title: "Codex Command Center: Vim Navigation and Visible-Row Cloud Subscriptions, What Two Pull Requests Change"
 date: 2026-12-14T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - command-center
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Codex Command Center: Vim Navigation and Visible-Row Cloud Subscriptions, What Two Pull Requests Change
 
 The backlog idea for this article was a tour of the Agent Command Center that leaned on `features.tui_workspace`, a comparison with Claude Code's tabs and a `/status` walkthrough. I found no source for those parts, so I dropped them. What I could read in full are two recent pull requests that change how the Command Center behaves: #67365 (12 December 2026), which decides which Cloud tasks the Command Center subscribes to, and #67617 (13 December 2026), which adds Vim motions for moving in and out of it.[^1][^2] I read their diffs through the GitHub API. The local checkout of `openai/codex` held only commit metadata, so I did not read the files at `main`, I did not run anything, and I did not read the documentation site. For what the Command Center is, see the earlier [Command Center versus T3 Code article](2026-12-09-codex-agent-command-center-vs-t3-code-first-party-tui-vs-multi-agent-control-plane.md).
 

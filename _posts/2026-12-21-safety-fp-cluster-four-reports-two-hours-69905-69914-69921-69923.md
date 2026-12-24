@@ -1,7 +1,7 @@
 ---
 title: "Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again"
 date: 2026-12-21T21:30:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - safety
@@ -18,6 +18,7 @@ tags:
 copy_edited: true
 updated: 2026-12-24
 ---
+# Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again
 
 Between 19:16 and 20:20 UTC on 21 December 2026, four independent GitHub issues were filed in rapid succession, all describing the same pattern: legitimate cryptography or security work being blocked by Codex's safety filter.[^1] Four unrelated reporters, four separate sessions, four blocked tasks — all within 64 minutes. The clustering is not coincidental. It suggests a model or content-policy change was deployed during the evening of 21 December that widened the false-positive net for security and cryptographic work.
 

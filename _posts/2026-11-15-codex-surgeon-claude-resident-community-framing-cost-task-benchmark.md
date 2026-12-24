@@ -1,7 +1,7 @@
 ---
 title: '"Codex Surgeon, Claude Resident": How the Developer Community Settled Its Most-Debated Question'
 date: 2026-11-15T10:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 parent: "Articles"
 nav_order: 1235
 tags:
@@ -22,6 +22,7 @@ originality: 5
 accuracy: 4
 substack: 5
 ---
+# "Codex Surgeon, Claude Resident": How the Developer Community Settled Its Most-Debated Question
 
 The comparison keeps coming up. Codex CLI versus Claude Code. Fast versus careful. Terminal-native versus plan-faithful. Every thread in r/vibecoding, r/ChatGPTCoding, and the GitHub issue tracker eventually circles back to it. The community has been trying to find the right frame for months.
 

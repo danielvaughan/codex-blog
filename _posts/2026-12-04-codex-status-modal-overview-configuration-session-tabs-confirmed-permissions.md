@@ -1,7 +1,7 @@
 ---
 title: "What Codex /status Actually Reports: Three Tabs, Confirmed Permissions, and the Fields It Hides"
 date: 2026-12-04T12:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - v0.174.0
@@ -13,6 +13,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# What Codex /status Actually Reports: Three Tabs, Confirmed Permissions, and the Fields It Hides
 
 Codex CLI v0.174.0 changed `/status` from a card written into your scrollback into a tabbed modal. The release note says it "opens a tabbed report with live usage, rate limits, and the active chat's confirmed permissions."[^1] This article reads the code behind that sentence to say what the three tabs hold, why "confirmed" matters, and where `/status` stops. Nothing here was run; every claim comes from the pull requests and the source at `openai/codex` commit `a83c6dd`.[^2]
 

@@ -1,7 +1,7 @@
 ---
 title: "GPT-5.6 Sol and Terra Threads Auto-Switch to GPT-6.2 and GPT-6.1 on 23 December — No Confirmation Prompt"
 date: 2026-12-21T03:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - gpt-5.6
@@ -14,6 +14,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# GPT-5.6 Sol and Terra Threads Auto-Switch to GPT-6.2 and GPT-6.1 on 23 December — No Confirmation Prompt
 
 From 23 December 2026, any existing Codex or ChatGPT thread that was running on GPT-5.6 Sol or GPT-5.6 Terra will switch to GPT-6.2 Sol or GPT-6.1 Terra respectively on the user's next message, with no in-app confirmation prompt.[^1] This article explains what the change covers, what it does not cover, and what you should do before Wednesday.
 

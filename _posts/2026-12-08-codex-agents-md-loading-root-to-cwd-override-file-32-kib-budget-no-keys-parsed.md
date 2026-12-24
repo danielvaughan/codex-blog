@@ -1,7 +1,7 @@
 ---
 title: "What Codex Actually Does With Your AGENTS.md: Root-to-Directory Concatenation, an Override File, a 32 KiB Budget, and No Keys to Parse"
 date: 2026-12-08T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - agents-md
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# What Codex Actually Does With Your AGENTS.md: Root-to-Directory Concatenation, an Override File, a 32 KiB Budget, and No Keys to Parse
 
 A backlog idea for this article described AGENTS.md as a file whose "specific keys the Codex runtime reads" include `allowed-tools`, `disallowed-tools` and `trusted-commands`. I could not find that in the source. The loader I read treats each file as text: it finds files, reads bytes, and joins them into the model's instructions.[^1] A code search of `openai/codex` for `trusted-commands` and for `disallowed-tools` returned zero results when I ran it.[^2] So this article reads the loader itself, in `openai/codex` at commit `44bad110a3`, and says what it does, what you can tune, and what it leaves to the model. Nothing was run, and I did not read the OpenAI documentation site.[^3]
 

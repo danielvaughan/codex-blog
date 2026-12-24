@@ -3,7 +3,7 @@ title: "The Git Bash Trap: How Codex CLI Silently Picks the Wrong Shell on Windo
 parent: "Articles"
 nav_order: 1232
 date: 2026-11-13T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - windows
@@ -21,6 +21,7 @@ originality: 4
 accuracy: 3
 substack: 4
 ---
+# The Git Bash Trap: How Codex CLI Silently Picks the Wrong Shell on Windows
 
 There is a category of software bug more damaging than a crash: the kind that silently does the wrong thing and lets you discover the consequences hours later. GitHub issue #60793, filed against Codex CLI on Windows, describes exactly this pattern.
 

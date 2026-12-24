@@ -1,7 +1,7 @@
 ---
 title: "Jules Shuts Down on 31 December: What `codex exec --cloud` Can and Cannot Take Over, Read from the Source"
 date: 2026-12-23T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - codex-exec
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Jules Shuts Down on 31 December: What `codex exec --cloud` Can and Cannot Take Over, Read from the Source
 
 Google's Jules coding agent is going away on 31 December 2026, and anyone with scripts around it has eight days.[^1] The backlog idea for this article was a one-to-one migration guide to Codex CLI. I could source the Codex half well and the Jules half only partly, and several claims in the idea did not survive. This is what holds up.
 

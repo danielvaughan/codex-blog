@@ -1,7 +1,7 @@
 ---
 title: "The Compaction Spiral: How Codex CLI Can Burn Your Entire Pro Quota Before Lunch"
 date: 2026-11-14T08:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 parent: "Articles"
 nav_order: 1234
 tags:
@@ -22,6 +22,7 @@ originality: 5
 accuracy: 4
 substack: 5
 ---
+# The Compaction Spiral: How Codex CLI Can Burn Your Entire Pro Quota Before Lunch
 
 A fresh Codex CLI session. Two prompts in. Context already at 79%. By the time you notice something is wrong, your weekly Pro allowance — \$200 worth — is gone.
 

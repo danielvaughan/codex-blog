@@ -1,7 +1,7 @@
 ---
 title: "The Seven-Day Safety Wall: How Codex's Cybersecurity Filter Is Blocking Legitimate Developer Work"
 date: 2026-11-27T10:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - safety
@@ -18,6 +18,7 @@ accuracy: 4
 substack: 5
 rating: 4.8
 ---
+# The Seven-Day Safety Wall: How Codex's Cybersecurity Filter Is Blocking Legitimate Developer Work
 
 Somewhere between November 20 and November 27, 2026, a Codex filter began refusing to help a prominent open-source maintainer do his job. Over seven days, across twenty separate chat sessions, sixty-three individual turns were blocked with the message "this content can't be shown." The maintainer is Denis Pushkarev, the author of `core-js`, one of the most downloaded JavaScript packages in history. The work that triggered the blocks was maintaining a polyfill library — not writing exploits, not researching vulnerabilities, not anything that the word "cybersecurity" might plausibly cover.
 

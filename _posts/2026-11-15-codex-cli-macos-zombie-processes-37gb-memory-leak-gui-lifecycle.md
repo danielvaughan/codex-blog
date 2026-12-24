@@ -1,7 +1,7 @@
 ---
 title: "1,300 Zombies: The macOS Memory Crisis Inside Codex CLI"
 date: 2026-11-15T10:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 parent: "Articles"
 nav_order: 1236
 copy_edited: true
@@ -20,7 +20,7 @@ originality: 4
 accuracy: 4
 substack: 5
 ---
-
+# 1,300 Zombies: The macOS Memory Crisis Inside Codex CLI
 
 You open Codex CLI, work for a few hours, and your Mac slows to a crawl. Activity Monitor reveals something unexpected: 1,300+ child processes in zombie state and host memory consumption at 37 GB. Your machine is not running out of RAM from the task you gave Codex — it is running out of RAM because Codex is not cleaning up after itself.
 

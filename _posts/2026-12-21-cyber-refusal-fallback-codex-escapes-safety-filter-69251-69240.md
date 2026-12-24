@@ -1,7 +1,7 @@
 ---
 title: "Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"
 date: 2026-12-21T14:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - safety
@@ -15,6 +15,7 @@ tags:
   - community-report
 copy_edited: true
 ---
+# Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter
 
 PR #69251, merged into the v0.180.0 alpha stream on 18 December 2026, introduces the first concrete engineering response to the Daybreak false-positive arc: when a `cyber_policy` refusal fires, Codex can now automatically fall back to an alternative model for one retry, without requiring the user to intervene.[^1] The fix is in alpha only. As of 21 December, users on v0.179.0 stable remain fully exposed to the same FP pattern that has accumulated 21-plus days of community reports.
 

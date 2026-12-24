@@ -1,7 +1,7 @@
 ---
 title: "Codex /goal Controls: What Pause, Resume, Edit and Clear Do to a Running Goal, Read from the Source"
 date: 2026-12-22T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - goals
@@ -10,6 +10,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Codex /goal Controls: What Pause, Resume, Edit and Clear Do to a Running Goal, Read from the Source
 
 The backlog idea for this article asked what `/goal pause` and `/goal clear` do, how a goal is steered mid-run, and how goals interact with Guardian policies and Cloud sessions. I could answer only the first part from source. I found nothing in the goal code about Tab steering, Guardian policies or Cloud sessions, so I dropped those. What the code does show is a careful set of rules for what happens when you change a goal while Codex is working on it. I read `openai/codex` at commit `432bb83` (`main`, 22 December 2026) in a local sparse checkout: `codex-rs/tui` (slash dispatch and `app/thread_goal_actions.rs`), `codex-rs/ext/goal` and its templates. I did not run Codex, did not read the documentation site, and did not read the test suite closely, so every behaviour below is read from code, not observed. The [15 December article](https://danielvaughan.com/codex-resources/articles/2026-12-15-codex-goal-and-persistent-mode-source-reading-what-a-goal-continues-and-when-it-stops/) covers what a goal feeds the model and how it stops by itself; this one covers what you can do to it.
 

@@ -1,7 +1,7 @@
 ---
 title: "Your Codex Quota Can Now Jump Up as Well as Down — And Nobody Knows Why"
 date: 2026-12-22T11:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - quota
@@ -13,6 +13,7 @@ tags:
   - model-routing
 copy_edited: true
 ---
+# Your Codex Quota Can Now Jump Up as Well as Down — And Nobody Knows Why
 
 For several weeks, Codex users have been filing issues about allowance draining faster than expected. Cold-start quota consumption (#69340), idle resets to zero (#69778), and unexplained depletion during long sessions have all been documented. On 22 December 2026, a new dimension was added: the allowance is now moving in both directions without explanation. One user's quota jumped from 14 % to 49 % between sessions with no corresponding top-up event.[^1] At the same time, users who have migrated to Sol 6.2 are reporting that it burns through quota faster than Astra 6.3 did.[^2]
 

@@ -1,7 +1,7 @@
 ---
 title: "codex exec --effort, --verbosity and --reasoning-summary in v0.180.0: A Source Reading (Cloud Rejects Two of Them, It Does Not Ignore Them)"
 date: 2026-12-24T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - codex-exec
@@ -15,6 +15,7 @@ tags:
   - v0.180.0
 copy_edited: true
 ---
+# codex exec --effort, --verbosity and --reasoning-summary in v0.180.0: A Source Reading (Cloud Rejects Two of Them, It Does Not Ignore Them)
 
 `codex exec` and `codex review` take three per-run settings for how the model reasons and writes: `--effort`, `--verbosity` and `--reasoning-summary`. Reading the `rust-v0.180.0` source shows that the three do not behave alike, and that the backlog idea behind this article had one detail wrong. The two local-only flags are not "silently ignored" in `codex exec --cloud`. The code rejects them with an error.[^1]
 

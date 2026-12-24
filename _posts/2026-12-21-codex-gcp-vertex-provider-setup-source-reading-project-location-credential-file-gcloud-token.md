@@ -1,7 +1,7 @@
 ---
 title: "Codex on Vertex AI: How the GCP Provider Finds Your Project, Gets a Token, and Validates Setup"
 date: 2026-12-21T07:30:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - gcp
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Codex on Vertex AI: How the GCP Provider Finds Your Project, Gets a Token, and Validates Setup
 
 The built-in `gcp` provider routes Codex through Vertex AI. The [October announcement article](2026-10-23-gcp-vertex-ai-provider-codex-cli-alpha11-1.md) covered the first version: set `model_provider = "gcp"`, export a project, log in with `gcloud`. The code has since gained config keys, a credential-file override and a setup validator. This article reads that code to answer three practical questions: where the project and location come from, how a token is obtained and refreshed, and what Codex checks before it saves a setup.
 

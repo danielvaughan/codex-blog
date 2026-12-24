@@ -1,7 +1,7 @@
 ---
 title: "Codex Plugin Mentions in Cloud Sessions: Which Installed Plugins Show Up, and What Gets Sent"
 date: 2026-12-20T07:30:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - plugins
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Codex Plugin Mentions in Cloud Sessions: Which Installed Plugins Show Up, and What Gets Sent
 
 Since v0.177.0 you can type `@` or `$` in a Cloud session and get your installed plugins as suggestions. The release article for that version [described the feature in a sentence](2026-12-11-codex-v0177-stable-plugin-search-conversation-switching-vim-counts-otel-gateway.md). This article reads the code behind it: which plugins are eligible, how Cloud differs from a local session, and what the composer submits when you pick one.
 

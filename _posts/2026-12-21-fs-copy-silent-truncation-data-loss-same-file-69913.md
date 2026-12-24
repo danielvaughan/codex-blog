@@ -1,7 +1,7 @@
 ---
 title: "Silent Data Loss: The fs/copy Truncation Bug When Source and Destination Are the Same File"
 date: 2026-12-21T22:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - app-server
@@ -13,6 +13,7 @@ tags:
   - agentic-workflows
 copy_edited: true
 ---
+# Silent Data Loss: The fs/copy Truncation Bug When Source and Destination Are the Same File
 
 GitHub issue #69913, filed on 21 December 2026, documents a data-loss bug in Codex's `app-server fs/copy` operation: when the source and destination paths in an `fs/copy` call both resolve to the same file, the operation silently truncates the file rather than refusing the request or producing an error.[^1] The file's content is destroyed with no warning, no error message, and no recovery path from within Codex.
 

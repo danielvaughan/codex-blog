@@ -1,7 +1,7 @@
 ---
 title: "Codex --approve-for-me: What the Flag Expands To, and How It Carries Into exec, resume and fork"
 date: 2026-12-16T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - approve-for-me
@@ -12,6 +12,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Codex --approve-for-me: What the Flag Expands To, and How It Carries Into exec, resume and fork
 
 The backlog idea for this article was an upgrade playbook for the removals in v0.175.0, with one section on why `--approve-for-me` "carry-over" was removed and what that does to scripts. I could not source the removal claims (that `codex cloud` and `codex apply` are gone, that `-c` is deprecated, that carry-over changed), so I left the playbook alone. What I could read is how the flag behaves today: what it expands to, and how it interacts with `exec`, `resume` and `fork`, which is the question a script author needs answered. I read `openai/codex` at `c618b10` (15 December 2026) in a local checkout, mostly `utils/cli`, `cli/src/main.rs` and its tests, and `tui/src/lib.rs`. I did not run Codex, I did not read the documentation site, and I did not check which release changed what.
 

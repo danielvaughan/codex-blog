@@ -1,7 +1,7 @@
 ---
 title: "Codex /goal and Persistent Mode: What the Source Says a Goal Does, and the Four Ways It Stops"
 date: 2026-12-15T09:00:00+00:00
-last_modified_at: 2026-12-24T10:26:51Z
+last_modified_at: 2026-12-24T11:38:52Z
 tags:
   - codex-cli
   - goals
@@ -11,6 +11,7 @@ tags:
   - source-reading
 copy_edited: true
 ---
+# Codex /goal and Persistent Mode: What the Source Says a Goal Does, and the Four Ways It Stops
 
 The backlog idea for this article was a review of one creator's overnight Persistent Mode test, with a `max_steps` ceiling and a `done_signal` marker in `AGENTS.md` as the proposed fix. I could not source the video's findings (the 61-minute server errors, the 3x billing multiple, the 29.3% figure from the system card), and I found neither `max_steps` nor `done_signal` anywhere in the `openai/codex` source. I dropped those parts. What the source does show is how `/goal`, the feature that makes long unattended runs possible, works: what it persists, what it feeds the model on each automatic continuation, and the conditions that stop it. I read `openai/codex` at `6b5312b` (15 December 2026) in a local checkout. I did not run Codex, I did not read the documentation site, and I did not watch the video.
 
