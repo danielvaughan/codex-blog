@@ -1,7 +1,7 @@
 ---
 title: "When Does Restricting Your Agent's Tool Surface Actually Help? What the execute_code Ablation Means for Codex CLI Cost Control"
 date: 2026-07-15T09:00:00+00:00
-last_modified_at: 2026-12-24T10:11:21Z
+last_modified_at: 2026-12-24T10:26:51Z
 tags: ["codex-cli", "tool-surface", "MCP", "cost-optimisation", "execute_code", "config.toml", "enabled_tools", "ablation-study"]
 ---
 
