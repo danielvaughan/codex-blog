@@ -1,10 +1,41 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-23T19:07:26Z
+last_modified_at: 2026-12-24T01:07:16Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 24 December 2026 (hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,190 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.13 (23:41 UTC, 23 Dec).*
+
+**Done this pass:**
+- Article written: **"Stop Didn't Stop: Codex Drained 13,000 Credits After Goal Stop Was Clicked (#70420)"** → `articles/2026-12-24-stop-goal-stop-credit-drain-cancellation-failure-70420.md`
+- Substack draft written: `substack-drafts/2026-12-24-stop-goal-stop-credit-drain-cancellation-failure-70420.md`
+- Safety FP article updated: `articles/2026-12-21-safety-fp-cluster-four-reports-two-hours-69905-69914-69921-69923.md` — #70430 (compiler dev flagged as cybersecurity, 24 Dec) added as 6th cluster issue.
+- README article count updated: 2,189 → 2,190; substack-drafts 390 → 391.
+
+**Key findings this pass:**
+- **Stop/Goal Stop cancellation failure (#70420)** — Severe. Pro 20x user unable to halt Codex/Work session via Stop or Goal Stop; 13,000 purchased credits + full weekly allowance drained with no usable output. Server-side cancellation semantics broken. Support acknowledged but no root cause. Holiday period: fix unlikely before January 2027.
+- **Safety FP cluster now 6 issues (#70430)** — Compiler development (programming language compiler, v0.179.0, Linux) flagged as cybersecurity on 24 Dec. Cluster now spans: PQC cryptography, Daybreak Blue sessions, general security work, video player debugging, rendering lag debugging, compiler development. No OpenAI response on any of the six.
+- **GH_TOKEN injected in restricted Codex Cloud workload (#70418, 23 Dec)** — Security boundary issue. Zero secrets/variables configured; GH_TOKEN appeared in environment preflight. Labels: auth, bug, codex-web, sandbox. Watch for clarification.
+- **Plus Luna Low allowance spike (#70426, 24 Dec)** — Dec 20 rollout caused consumption per session to jump from ~6% to 41–67% of five-hour allowance. Extends the Dec 20 billing inflection cluster. Automated duplicate flags point to #70128, #70375, #70408.
+- **Unified ChatGPT experience regression (#70434, 24 Dec)** — File-transfer failures in unified experience. Single report; watch only.
+- **TUI/WSL2 Page Up rendering corruption in v0.180.0 (#70427, 24 Dec)** — Idle footer wraps on Page Up in persistent mode. Single report; watch only.
+- **v0.181.0-alpha.13** as of 23:41 UTC 23 Dec. Christmas week — pace expected to slow. 10 alphas in one day (alpha.4–13) is a high cadence; watch for clustering before writing stable-release article. No stable yet.
+
+**Remaining watch list:**
+- 🔴 Stop/Goal Stop cancellation failure (#70420) — open, no fix. Do not dismiss as billing question; this is server-side cancellation architecture. Flag for January engineering triage.
+- 🟡 Safety FP cluster (6 issues, #69905–#70430) — no OpenAI response. Holiday hold. Earliest acknowledgement January 6–7, 2027.
+- 🟡 v0.181.0 cycle — alpha.13 as of 23 Dec. Write stable-release article when v0.181.0 ships.
+- 🟡 Windows process leak (#70029) — ChatGPT.exe instances, 8 GB RAM. Watch for fix PR.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — watch for v0.181.0 fix PR.
+- 🟡 Model routing failure (#70025, #70265) — Astra and Sol failing knowledge probes. No hotfix in v0.180.0; watch for v0.181.0.
+- 🟡 GH_TOKEN in restricted Codex Cloud workload (#70418) — watch for clarification or CVE.
+- 🟡 Usage limits deteriorating (community thread) — no official OpenAI response; now supported by #70426 Luna Low spike data. Hold for January.
+
 ---
 
 ## Article Triage — 23 December 2026 (evening hourly sweep)

@@ -1,7 +1,7 @@
 ---
 title: "Codex's OpenTelemetry Gateway Exporter: What `exporter = \"gateway\"` Requires, and What the Backlog Idea Got Wrong"
 date: 2026-12-13T09:00:00+00:00
-last_modified_at: 2026-12-23T19:07:26Z
+last_modified_at: 2026-12-24T01:07:16Z
 tags:
   - codex-cli
   - opentelemetry

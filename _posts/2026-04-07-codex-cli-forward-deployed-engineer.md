@@ -2,7 +2,7 @@
 title: "How to Be a Codex CLI Forward Deployed Engineer"
 description: "The forward deployed engineer (FDE) has become the most sought-after role in AI-native companies. Job postings for the position grew 800–1,000% through."
 date: 2026-04-07T08:00:00+00:00
-last_modified_at: 2026-12-23T19:07:26Z
+last_modified_at: 2026-12-24T01:07:16Z
 tags:
   - workflow-patterns
   - team-workflow

@@ -1,7 +1,7 @@
 ---
 title: "History and Notes in Daybreak: Persistent Context Outside the Token Budget, Coming in v0.180.0"
 date: 2026-12-22T10:00:00+00:00
-last_modified_at: 2026-12-23T19:07:26Z
+last_modified_at: 2026-12-24T01:07:16Z
 tags:
   - codex-cli
   - v0.180.0

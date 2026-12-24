@@ -2,7 +2,7 @@
 title: "The Three-Tier Agent Orchestration Landscape: In-Process, Local and Cloud"
 description: "Running a single coding agent is yesterday's problem. The 2026 challenge is orchestrating fleets of them — choosing the right coordination model for each."
 date: 2026-04-09T00:13:00+00:00
-last_modified_at: 2026-12-23T19:07:26Z
+last_modified_at: 2026-12-24T01:07:16Z
 tags:
   - three-tier-orchestration
   - addy-osmani

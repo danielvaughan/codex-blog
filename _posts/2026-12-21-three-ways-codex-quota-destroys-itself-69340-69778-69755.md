@@ -1,7 +1,7 @@
 ---
 title: "Three Ways Your Codex Quota Can Destroy Itself (And None of Them Are You Typing)"
 date: 2026-12-21T18:30:00+00:00
-last_modified_at: 2026-12-23T19:07:26Z
+last_modified_at: 2026-12-24T01:07:16Z
 tags:
   - codex-cli
   - billing
