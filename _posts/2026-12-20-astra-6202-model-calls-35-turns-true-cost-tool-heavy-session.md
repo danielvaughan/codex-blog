@@ -1,7 +1,7 @@
 ---
 title: "6,202 Model Calls, 35 Turns: What One Tool-Heavy Astra Session Actually Cost"
 date: 2026-12-20T07:00:00+00:00
-last_modified_at: 2026-12-24T03:12:41Z
+last_modified_at: 2026-12-24T07:14:54Z
 tags:
   - codex-cli
   - astra

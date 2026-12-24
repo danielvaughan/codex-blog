@@ -1,7 +1,7 @@
 ---
 title: "Non-Atomic Tool Failures: Verified Tool Calls, Idempotency Keys, and the 52pp Duplicate-Reduction Pattern for Codex CLI Agents"
 date: 2026-09-05T09:00:00+00:00
-last_modified_at: 2026-12-24T03:12:41Z
+last_modified_at: 2026-12-24T07:14:54Z
 parent: "Articles"
 nav_order: 1133
 tags: ["reliability", "mcp", "tool-calls", "hooks", "idempotency", "codex-cli", "architecture", "production"]

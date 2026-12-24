@@ -1,7 +1,7 @@
 ---
 title: "Azure Repos in Codex: What Issue #10665 Asks For, What 38 Comments Show, and Where the Gap Actually Sits"
 date: 2026-12-07T09:00:00+00:00
-last_modified_at: 2026-12-24T03:12:41Z
+last_modified_at: 2026-12-24T07:14:54Z
 tags:
   - codex-cli
   - codex-web

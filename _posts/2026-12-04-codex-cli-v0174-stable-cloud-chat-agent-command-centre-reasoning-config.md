@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.174.0 Stable: Cloud Chat Launch, Agent Command Centre Unified View, and Reasoning Configuration"
 date: 2026-12-04T10:00:00+00:00
-last_modified_at: 2026-12-24T03:12:41Z
+last_modified_at: 2026-12-24T07:14:54Z
 tags:
   - codex-cli
   - v0.174.0
