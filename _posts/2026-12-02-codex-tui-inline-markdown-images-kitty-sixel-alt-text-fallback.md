@@ -1,7 +1,7 @@
 ---
 title: "Inline Images in Codex Replies: Which Terminals Draw Them, and Why the Rest See Only Alt Text"
 date: 2026-12-02T09:00:00+00:00
-last_modified_at: 2026-12-25T07:11:23Z
+last_modified_at: 2026-12-25T10:08:06Z
 tags:
   - codex-cli
   - tui

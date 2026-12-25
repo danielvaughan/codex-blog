@@ -1,7 +1,8 @@
 ---
 title: "Live MCP Task Progress in Codex v0.180.0: A Source Reading (It Is Task Status, Not Percentages)"
 date: 2026-12-25T07:30:00+00:00
-last_modified_at: 2026-12-25T07:11:23Z
+last_modified_at: 2026-12-25T10:08:06Z
+copy_edited: true
 tags:
   - codex-cli
   - v0.180.0
@@ -70,11 +71,11 @@ The practical lesson for server authors: **set a meaningful `statusMessage` on e
 
 ## Where it shows up
 
-The app-server protocol documents the wire format. The `item/mcpToolCall/progress` notification carries the latest `message`; clients match its `threadId`, `turnId` and `itemId` to the earlier `item/started`, update that item in place, clear it on `item/completed`, and clear any leftovers on `turn/completed`, because "an interrupted turn can end before an MCP call emits `item/completed`" ([app-server README](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server/README.md)). Per #68972, updates are coalesced for slow clients so that required events still get through.
+The app-server protocol documents the wire format. The `item/mcpToolCall/progress` notification carries the latest `message`; clients match its `threadId`, `turnId` and `itemId` to the earlier `item/started`, update that item in place, clear it on `item/completed`, and clear any leftovers on `turn/completed`, because "an interrupted turn can end before an MCP call emits `item/completed`" ([app-server README](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server/README.md)). Per [#68972](https://github.com/openai/codex/pull/68972), updates are coalesced for slow clients so that required events still get through.
 
-**TUI.** The matching tool-call row is updated in place and the progress is cleared on completion or interruption (#68972). I did not read the TUI rendering code itself, so I do not describe its exact layout.
+**TUI.** The matching tool-call row is updated in place and the progress is cleared on completion or interruption ([#68972](https://github.com/openai/codex/pull/68972)). I did not read the TUI rendering code itself, so I do not describe its exact layout.
 
-**`codex exec` (human output).** In `event_processor_with_human_output.rs`, a progress notification for a known running call is sanitised for terminal control characters, newlines and tabs are replaced by spaces, and, if it differs from the last message, a line of the form `mcp: <server/tool label> <message>` is written to **stderr**. Blank and repeated messages are skipped.
+**`codex exec` (human output).** In `event_processor_with_human_output.rs`, a progress notification for a known running call is sanitised — terminal control characters, newlines and tabs are replaced with spaces — and, if it differs from the last message, a line of the form `mcp: <server/tool label> <message>` is written to **stderr**. Blank and repeated messages are skipped.
 
 **`codex exec --json`.** In `event_processor_with_jsonl_output.rs`, a changed non-blank message produces an `item.updated` event for the same item ID, with the message in the new optional `progress` field of the MCP tool-call item (documented in `exec_events.rs` as "Latest task status message on `item.updated` events"). The field is omitted when empty. A consumer that only handled `item.started` and `item.completed` will now also see `item.updated` for these calls.
 

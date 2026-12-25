@@ -1,7 +1,7 @@
 ---
 title: "The Chat/Work Merger Broke Plus Quota: Unexpected Instant Charges and No Manual Reset"
 date: 2026-12-22T17:00:00+00:00
-last_modified_at: 2026-12-25T07:11:23Z
+last_modified_at: 2026-12-25T10:08:06Z
 tags:
   - codex-cli
   - quota
