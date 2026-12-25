@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-25T10:27:01Z
+last_modified_at: 2026-12-25T11:06:37Z
 tags:
   - backlog
   - planning
@@ -5522,8 +5522,8 @@ Both Substack drafts have embedded sketchnote placeholder comments ready for ima
 7. 📝 **Codex Security Cloud: Automated Repo Scanning as a CI Strategy** — 🟡 Medium
    - Source: DevDay 2026 (29 September 2026). Scheduled full-repo vulnerability scans with cloud-prepared fixes, laptop closed. Positions Codex as security infrastructure rather than coding assistant. Covers scan configuration, fix-preparation workflow (PR vs patch output), and comparison with GitHub Advanced Security/Dependabot. Requires hands-on testing to confirm fix-output format. Target: 1,400 words, premium.
 
-8. 📝 **The /usage Dashboard: A Complete Guide** — 🟡 Medium
-   - Source: Codex CLI v0.156.0 release notes (22 September 2026). The Voice on by Default article (1 October 2026, 4.0) explicitly states: "The `/usage` dashboard deserves more detailed treatment than a paragraph — it has its own article in the backlog." Account-level token totals, plugin and skill activity, usage trend lines. Sprint-delta methodology. Interaction with `codex queue` session-level cost attribution. Target: 1,200 words, free tier.
+8. ✅ **The /usage Dashboard: A Complete Guide** — Written 2026-12-25 → `2026-12-25-usage-dashboard-complete-guide-codex-cli-v0156-token-totals-sprint-delta-queue-attribution.md`
+   - Source: Codex CLI v0.156.0 release notes (22 September 2026). The Voice on by Default article (1 October 2026, 4.0) explicitly states: "The `/usage` dashboard deserves more detailed treatment than a paragraph — it has its own article in the backlog." Account-level token totals, plugin and skill activity, usage trend lines. Sprint-delta methodology. Interaction with `codex queue` session-level cost attribution. ~1,390 words, free tier.
 
 ---
 
