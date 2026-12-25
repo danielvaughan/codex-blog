@@ -1,7 +1,7 @@
 ---
 title: "App-Server Cold Start: When Your AI Dev Tool Stalls at Hello"
 date: 2026-12-21T14:30:00+00:00
-last_modified_at: 2026-12-24T11:38:52Z
+last_modified_at: 2026-12-25T07:11:23Z
 tags:
   - codex-cli
   - app-server

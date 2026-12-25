@@ -1,7 +1,7 @@
 ---
 title: "Codex /goal and Persistent Mode: What the Source Says a Goal Does, and the Four Ways It Stops"
 date: 2026-12-15T09:00:00+00:00
-last_modified_at: 2026-12-24T11:38:52Z
+last_modified_at: 2026-12-25T07:11:23Z
 tags:
   - codex-cli
   - goals

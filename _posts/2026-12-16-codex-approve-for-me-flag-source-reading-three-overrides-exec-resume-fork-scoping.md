@@ -1,7 +1,7 @@
 ---
 title: "Codex --approve-for-me: What the Flag Expands To, and How It Carries Into exec, resume and fork"
 date: 2026-12-16T09:00:00+00:00
-last_modified_at: 2026-12-24T11:38:52Z
+last_modified_at: 2026-12-25T07:11:23Z
 tags:
   - codex-cli
   - approve-for-me

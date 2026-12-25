@@ -2,7 +2,7 @@
 title: "Automating the Cross-Model Review Loop: Three Levels from SKILL.md to Multi-AI Pipeline"
 description: "The cross-model review pattern — where one AI writes code and a structurally different AI reviews it — has become a core quality practice in agentic."
 date: 2026-04-07T08:00:00+00:00
-last_modified_at: 2026-12-24T11:38:52Z
+last_modified_at: 2026-12-25T07:11:23Z
 tags:
   - workflow-patterns
   - code-review
