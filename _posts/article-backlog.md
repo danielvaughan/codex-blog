@@ -1,10 +1,38 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-25T11:06:37Z
+last_modified_at: 2026-12-25T13:07:55Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 25 December 2026 (hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,194 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.22 (04:29 UTC, 25 Dec).*
+
+**Done this pass:**
+- Article written: **"Codex CLI v0.181.0 Alpha Sprint: Nine Builds in 48 Hours Over Christmas (alpha.14–alpha.22)"** → `articles/2026-12-25-codex-v0181-alpha-sprint-christmas-day-alpha14-to-alpha22-nine-builds-48-hours.md`
+- Safety FP cluster article updated: `articles/2026-12-21-safety-fp-cluster-four-reports-two-hours-69905-69914-69921-69923.md` — issue #70586 (Minecraft resource pack dev, Windows 11, v0.180.0, context-compaction trigger) added as 7th cluster issue, with Dec 25 update section.
+- README article count updated: 2,193 → 2,194.
+
+**Key findings this pass:**
+- **v0.181.0-alpha.14 through alpha.22** — 9 alphas shipped in 27 hours across Christmas Eve/Christmas Day. Timeline: alpha.14 (24 Dec, 01:39 UTC) → alpha.22 (25 Dec, 04:29 UTC). Official release note pages not loading (GitHub CDN issue). 22 alphas in the cycle total. Stable remains v0.180.0.
+- **Safety FP cluster now 7 issues (#70586)** — Minecraft server resource pack development (menu icons, textures) blocked on v0.180.0 stable after automatic context compaction. First confirmed cluster report on v0.180.0 with the cyber-refusal fallback active. The context-compaction trigger is a new vector; fallback did not prevent the block.
+- **MCP stdio oversized reply fix visible** — a fix PR (`fix(deps): upgrade Codex and preserve oversized MCP recovery`) is visible in the `codex-security` fork, suggesting the #65857 regression (8 MiB stdio transport close) may land in v0.181.0 stable.
+
+**Remaining watch list:**
+- 🟡 v0.181.0 cycle — alpha.22 as of 25 Dec. Write stable-release article when v0.181.0 ships; update alpha sprint article when release notes become accessible.
+- 🔴 Stop/Goal Stop cancellation failure (#70420) — open, no fix. January engineering triage.
+- 🔴 Safety FP cluster (7 issues, #69905–#70586) — no OpenAI response. Holiday hold. Earliest acknowledgement January 6–7, 2027.
+- 🟡 Context compaction as FP amplifier — #70586 is the first issue explicitly linking context compaction to a safety block. Watch for further reports confirming this pattern.
+- 🟡 MCP stdio oversized reply (#65857) — fix visible in fork; watch for merge to main and v0.181.0 stable inclusion.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — no fix PR confirmed.
+- 🟡 Windows process leak (#70029) — no fix PR confirmed.
+- 🟡 Model routing failure (#70025, #70265) — no hotfix; watch for v0.181.0.
+- 🟡 GH_TOKEN in restricted Codex Cloud workload (#70418) — watch for clarification or CVE.
+- 🟡 Usage limits deteriorating — no official OpenAI response; hold for January.
+
 ---
 
 ## Article Triage — 24 December 2026 (hourly sweep)

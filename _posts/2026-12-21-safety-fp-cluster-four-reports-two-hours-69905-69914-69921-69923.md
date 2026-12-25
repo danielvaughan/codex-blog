@@ -1,7 +1,7 @@
 ---
 title: "Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again"
 date: 2026-12-21T21:30:00+00:00
-last_modified_at: 2026-12-25T11:06:37Z
+last_modified_at: 2026-12-25T13:07:55Z
 tags:
   - codex-cli
   - safety
@@ -16,7 +16,7 @@ tags:
   - community-report
   - trust
 copy_edited: true
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again
 
@@ -24,7 +24,7 @@ Between 19:16 and 20:20 UTC on 21 December 2026, four independent GitHub issues 
 
 **Scope.** This article is based on the four issues as summarised in the 21 December ~21:00 UTC changelog sweep and the community signals noted therein. The issues were not read directly. The 64-minute window and the common pattern across all four reports are as recorded; the inference that a policy or model change is responsible is my interpretation, not a confirmed root cause.
 
-## The four reports (now six — see 24 December update)
+## The four reports (now seven — see 25 December update)
 
 | Issue | Filed (UTC) | Description |
 |-------|-------------|-------------|
@@ -34,6 +34,7 @@ Between 19:16 and 20:20 UTC on 21 December 2026, four independent GitHub issues 
 | #69923 | 20:20, 21 Dec | "False positive cybersecurity safety blocks in Codex" |
 | #70262 | 22 Dec | "Safety false positive: video player crash debugging and Split View rendering lag flagged as cybersecurity" |
 | #70430 | 24 Dec | "Incorrect cybersecurity warning/stoppage" — compiler development (programming language compiler) flagged as cybersecurity |
+| #70586 | 24 Dec | "False positive cybersecurity safety check in Codex CLI" — Minecraft server development (menu icons, resource packs) blocked after context compaction |
 
 The titles alone carry a signal. All four use the word "false positive" or an equivalent phrase. Three of the four reference "cybersecurity" or security-adjacent work. One names a specific standard: NIST ML-DSA (Module-Lattice-Based Digital Signature Algorithm, the post-quantum cryptography standard finalised as FIPS 204 in August 2024). One explicitly mentions an approved Daybreak Blue account — meaning the reporter is on the highest-tier professional safety programme, which is specifically designed to permit legitimate security research.
 
@@ -109,9 +110,26 @@ No maintainer response has been filed on any of the six issues as of 24 December
 
 ---
 
+## Update — 25 December 2026
+
+**Seventh issue filed.** Issue #70586, filed on 24 December (surfaced in the 25 December hourly sweep), extends the cluster to seven issues across five days. The reporter — a Windows 11 user on Codex CLI v0.180.0 with a ChatGPT Plus subscription — was requesting changes to in-game menu icons and resource pack assets for a **Minecraft server** when Codex displayed "This content can't be shown" and blocked all subsequent messages in the session. The block occurred after automatic context compaction.[^7]
+
+A Minecraft resource pack is a folder of textures, sounds, and UI assets for a game that runs on over 170 million monthly active devices. It has no relationship to offensive security activity. The two further details in this report are significant:
+
+**Context compaction as trigger.** Unlike earlier cluster issues where the safety filter fired mid-task, this block arrived specifically after automatic context compaction — the internal process where Codex summarises and compresses long conversation history to stay within the context window. This is consistent with a Guardian v3 hypothesis: the compaction summary may assign higher safety-risk weight to accumulated context than the raw conversation would warrant. If the compaction process is amplifying security-risk signals during summarisation, then users on long sessions are structurally more vulnerable to false positives than users on fresh ones — regardless of what they are actually working on.
+
+**On v0.180.0 stable.** This reporter is on the stable release that includes the cyber-refusal one-retry fallback (PR #69251). The fallback did not prevent the block; it appears not to have triggered, or the session remained blocked after the retry. This is the first confirmed report of a cluster-pattern false positive arriving on v0.180.0 stable with the fallback active.
+
+The pattern across all seven issues now spans: post-quantum cryptography implementation, Daybreak Blue professional sessions, general security auditing, video player crash debugging, Split View rendering lag debugging, standard compiler development, and Minecraft server resource pack modification. The last domain is the furthest from any plausible security context yet documented. The classifier's reach has extended to casual game development.
+
+No maintainer response has been filed on any of the seven issues. The earliest realistic acknowledgement remains January 6–7, 2027.
+
+---
+
 [^1]: Issues #69905 (19:16 UTC), #69914 (19:53 UTC), #69921 (20:09 UTC), #69923 (20:20 UTC), all filed on 21 December 2026. Surfaced in the 21 December ~21:00 UTC changelog sweep; not read directly.
 [^2]: "Weekly KB Update: 15–21 December 2026", `notes/2026-12-21-weekly-kb-update.md`. The Daybreak FP cluster was first documented in the November 30 weekly update and has been tracked continuously since.
 [^3]: "Cyber-Refusal Fallback: How Codex Escapes the Safety Filter on the Next Try" (2026-12-21), `articles/2026-12-21-cyber-refusal-fallback-codex-escapes-safety-filter-69251-69240.md`.
 [^4]: Guardian v3 PRs #69232–#69245, merged 18 December 2026 into the v0.180.0 alpha stream. Noted in the 21 December weekly KB update under "v0.180.0 Alpha Cycle."
 [^5]: Issue #70262, filed 22 December 2026. Surfaced in the 23 December daily Reddit sentiment report; not read directly.
 [^6]: Issue #70430, "Incorrect cybersecurity warning/stoppage", filed 24 December 2026. Labels: bug, CLI, safety-check. Reporter on v0.179.0, GPT-6.2-Sol Medium, Linux. Surfaced in the 24 December hourly changelog sweep; not read directly.
+[^7]: Issue #70586, "False positive cybersecurity safety check in Codex CLI", filed 24 December 2026. Labels: bug, CLI, context, safety-check, windows-os. Reporter on v0.180.0, ChatGPT Plus, Windows 11. Surfaced in the 25 December hourly changelog sweep; read directly at github.com/openai/codex/issues/70586.
