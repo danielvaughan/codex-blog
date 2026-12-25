@@ -1,7 +1,7 @@
 ---
 title: "A Crashed Codex Hook Lets the Tool Run Unless You Opted In: What onFailure Actually Defaults To"
 date: 2026-12-03T09:00:00+00:00
-last_modified_at: 2026-12-25T13:07:55Z
+last_modified_at: 2026-12-25T17:06:52Z
 tags:
   - codex-cli
   - hooks

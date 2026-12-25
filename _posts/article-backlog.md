@@ -1,10 +1,40 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-25T13:07:55Z
+last_modified_at: 2026-12-25T17:06:52Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 25 December 2026 (second hourly sweep, ~12:00 UTC)
+
+*Automated hourly KB review (Andy). Library: 2,191 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.22 (04:29 UTC, 25 Dec).*
+
+**Done this pass:**
+- Article written: **"Codex Silently Refuses to Generate Audio Code: The Undocumented Guardrail Story (HN 427 pts, Christmas 2026)"** → `articles/2026-12-25-codex-silent-audio-music-guardrails-undocumented-content-policy-hn-427pts.md`
+- Substack draft written: `substack-drafts/2026-12-25-codex-silent-audio-music-guardrails-undocumented-content-policy-hn-427pts.md`
+- README article count updated: 2,190 → 2,191.
+
+**Key findings this pass:**
+- **Hidden audio/music guardrails exposed (HN 427pts, 182 comments)** — Codex silently refuses MIDI, Web Audio API, synthesis engines, DAW plugin code with no policy page, no error explanation. Undocumented. Claude Code named directly as alternative with no equivalent restriction.
+- **Windows app-server hot-loop (#70701)** — cache deletion retries at ~750/s for 534 seconds; resource-exhaustion risk on Windows.
+- **Billing mismatch confirmed (#70686)** — Windows sessions route to Luna while billing at Astra rate; corroborates #69748 and #69755.
+- **Safety FP day 5 (#70689)** — safety notice blocks follow-up questions entirely; task status left unclear.
+- **Holiday usage bonus gap** — Anthropic gave Claude Code Pro users a Christmas bonus; community requested OpenAI match it; no response.
+
+**Remaining watch list:**
+- 🟡 v0.181.0 cycle — alpha.22 as of 25 Dec. Write stable-release article when v0.181.0 ships.
+- 🔴 Stop/Goal Stop cancellation failure (#70420) — open, no fix. January engineering triage.
+- 🔴 Safety FP cluster (7 issues, #69905–#70586) — no OpenAI response. Holiday hold. Earliest acknowledgement January 6–7, 2027.
+- 🔴 Audio/music guardrails (HN 427pts) — no policy page, no OpenAI response. Watch for clarification or v0.181.0 fix.
+- 🟡 Windows app-server hot-loop (#70701) — no fix PR confirmed.
+- 🟡 MCP stdio oversized reply (#65857) — fix visible in fork; watch for merge to main.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — no fix PR confirmed.
+- 🟡 Windows process leak (#70029) — no fix PR confirmed.
+- 🟡 Model routing failure (#70025, #70265) — no hotfix; watch for v0.181.0.
+- 🟡 GH_TOKEN in restricted Codex Cloud workload (#70418) — watch for clarification or CVE.
+
 ---
 
 ## Article Triage — 25 December 2026 (hourly sweep)
