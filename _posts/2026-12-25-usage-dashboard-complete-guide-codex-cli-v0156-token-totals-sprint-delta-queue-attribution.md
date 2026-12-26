@@ -1,7 +1,7 @@
 ---
 title: "The /usage Dashboard: A Complete Guide (Codex CLI v0.156.0)"
 date: 2026-12-25T09:00:00+00:00
-last_modified_at: 2026-12-26T11:06:38Z
+last_modified_at: 2026-12-26T11:35:11Z
 copy_edited: true
 tags:
   - codex-cli
@@ -39,7 +39,7 @@ The dashboard is read-only. It does not expose rate-limit configuration, billing
 
 The most practically useful pattern for `/usage` is to run it twice per work session: once at the start, once at the end. The difference between the two readings gives you the **sprint delta** — what a single focused coding session actually cost.
 
-```
+```text
 # Session start — note the token totals
 /usage
 
