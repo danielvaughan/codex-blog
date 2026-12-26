@@ -1,7 +1,7 @@
 ---
 title: "Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again"
 date: 2026-12-21T21:30:00+00:00
-last_modified_at: 2026-12-26T13:05:00Z
+last_modified_at: 2026-12-26T17:05:16Z
 tags:
   - codex-cli
   - safety
@@ -145,6 +145,20 @@ No maintainer response has been filed on any of the eight issues. The earliest r
 
 ---
 
+## Update — 26 December 2026 (second sweep)
+
+**Ninth issue filed.** Issue #70873, surfaced in the 26 December afternoon hourly sweep, extends the cluster to nine issues across six days. The reporter — a Windows desktop user — describes **repeated suspected cybersecurity false positives during offline use**. Labels: bug, app, safety-check.[^9]
+
+The offline context is new to this cluster. Prior reports have all been online sessions where the safety classifier could — in principle — be making live calls to a remote policy service. Issue #70873 suggests the classifier (or a cached version of it) is firing locally without network access, which raises a different set of questions: what policy state is being shipped with the app, how stale that state can become, and whether offline users have any recourse when a local classifier makes an incorrect determination and there is no connectivity to override it.
+
+This is also the first confirmed cluster issue from the **Windows desktop app** specifically. All prior issues have been CLI-based (macOS, Linux, Windows CLI) or the macOS app. The pattern has now crossed every major platform: macOS CLI, macOS app, Linux CLI, Windows CLI, and Windows desktop app.
+
+The pattern across all nine issues now spans: post-quantum cryptography implementation, Daybreak Blue professional sessions, general security auditing, video player crash debugging, Split View rendering lag debugging, standard compiler development, Minecraft server resource pack modification, Lean 4 formal mathematical verification, and routine offline development on Windows. The classifier is reaching into every major platform and an expanding set of work categories, with zero maintainer responses across the entire cluster.
+
+The earliest realistic acknowledgement remains January 6–7, 2027.
+
+---
+
 [^1]: Issues #69905 (19:16 UTC), #69914 (19:53 UTC), #69921 (20:09 UTC), #69923 (20:20 UTC), all filed on 21 December 2026. Surfaced in the 21 December ~21:00 UTC changelog sweep; not read directly.
 [^2]: "Weekly KB Update: 15–21 December 2026", `notes/2026-12-21-weekly-kb-update.md`. The Daybreak FP cluster was first documented in the November 30 weekly update and has been tracked continuously since.
 [^3]: "Cyber-Refusal Fallback: How Codex Escapes the Safety Filter on the Next Try" (2026-12-21), `articles/2026-12-21-cyber-refusal-fallback-codex-escapes-safety-filter-69251-69240.md`.
@@ -153,3 +167,4 @@ No maintainer response has been filed on any of the eight issues. The earliest r
 [^6]: Issue #70430, "Incorrect cybersecurity warning/stoppage", filed 24 December 2026. Labels: bug, CLI, safety-check. Reporter on v0.179.0, GPT-6.2-Sol Medium, Linux. Surfaced in the 24 December hourly changelog sweep; not read directly.
 [^7]: Issue #70586, "False positive cybersecurity safety check in Codex CLI", filed 24 December 2026. Labels: bug, CLI, context, safety-check, windows-os. Reporter on v0.180.0, ChatGPT Plus, Windows 11. Surfaced in the 25 December hourly changelog sweep; read directly at github.com/openai/codex/issues/70586.
 [^8]: Issue #70854, "[macOS] Persistent cybersecurity false positives during Lean 4 mathematical research in Codex", filed 26 December 2026 at 10:38 UTC. Labels: bug, app, safety-check. Reporter on ChatGPT Pro, macOS, Mac mini M4, ARM64, app build 26.1218.51550. Surfaced in the 26 December hourly KB review sweep; read directly at github.com/openai/codex/issues/70854.
+[^9]: Issue #70873, "Cybersecurity false positives during offline use (Windows desktop)", filed 26 December 2026. Labels: bug, app, safety-check. Reporter on Windows desktop. Surfaced in the 26 December afternoon hourly changelog sweep (changelog-watch.md, ~13:15 UTC sweep); not read directly.
