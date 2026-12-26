@@ -1,7 +1,8 @@
 ---
 title: "Codex CLI v0.181.0 Alpha Sprint: Nine Builds in 48 Hours Over Christmas (alpha.14–alpha.22)"
 date: 2026-12-25T10:00:00+00:00
-last_modified_at: 2026-12-26T07:10:04Z
+last_modified_at: 2026-12-26T10:07:43Z
+copy_edited: true
 tags:
   - codex-cli
   - v0.181.0
@@ -59,7 +60,7 @@ The asset count has been stable at 196 across all nine builds. This rules out a 
 
 As of 10:00 UTC on 25 December, the GitHub release pages for alpha.14 through alpha.22 are returning "Sorry, something went wrong / There was an error while loading. Please reload this page." Asset manifests and commit SHAs remain accessible, but the release body content — where changelog entries would appear — is not loading.
 
-This is a known GitHub intermittent issue on release pages with large asset counts (196 assets triggers the problem more reliably than smaller releases). It is not specific to Codex. The release notes are likely present in the database and will become visible once GitHub's CDN propagates the asset-index response correctly. The last stable-candidate alpha for v0.180.0 had the same behaviour the morning of its release and resolved within 12 hours.
+This is a known GitHub intermittent issue on release pages with large asset counts (196 assets trigger the problem more reliably than smaller releases). It is not specific to Codex. The release notes are likely present in the database and will become visible once GitHub's CDN propagates the asset-index response correctly. The last stable-candidate alpha for v0.180.0 had the same behaviour the morning of its release and resolved within 12 hours.
 
 ---
 
