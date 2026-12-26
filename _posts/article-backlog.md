@@ -1,10 +1,42 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-26T10:07:43Z
+last_modified_at: 2026-12-26T11:06:38Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 26 December 2026 (Boxing Day hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,192 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.22 (04:29 UTC, 25 Dec). Boxing Day engineering freeze continues.*
+
+**Done this pass:**
+- Safety FP cluster article updated: `articles/2026-12-21-safety-fp-cluster-four-reports-two-hours-69905-69914-69921-69923.md` — issue #70854 (Lean 4 mathematical research, macOS, Mac mini M4, ChatGPT Pro, Boxing Day) added as 8th cluster issue, with 26 Dec update section.
+
+**Key findings this pass:**
+- **Safety FP cluster reaches 8 issues (#70854)** — Lean 4 formal verification and mathematical research flagged as cybersecurity on macOS, ChatGPT Pro subscriber. Cluster now spans: post-quantum crypto, Daybreak Blue sessions, general security work, video debugging, compiler dev, Minecraft resource packs, and now academic maths. No OpenAI response on any of the 8 issues.
+- **Quota-burning cluster emerging (3 new issues):**
+  - **#70858** — Persistent cache miss after 3 hours inactivity: 369K uncached input tokens, 17% of 5-hour quota consumed in seconds (Plus, GPT-6.3 Astra).
+  - **#70851** — 5-hour quota 10%→99% in a single 16-minute turn despite 99.77% cache reuse (Plus, GPT-6.2 Sol XHigh, macOS).
+  - **#70852** — 23% of 5-hour allowance consumed by a single-line code change after model switch (Plus, desktop).
+- **Model routing attribution (#70844)** — Nearly all usage attributed to GPT-6 Luna despite selecting other models. Corroborates #70025, #70265, #70686.
+- **Writing Blocks rendering failure (#70853)** — Writing Blocks no longer render after Chat and Work merge on macOS; web works fine.
+- **Local tasks stuck on "Thinking" (#70857)** — Windows Codex App: local tasks stay on "Thinking" and cannot be stopped.
+
+**Remaining watch list:**
+- 🟡 v0.181.0 cycle — alpha.22 as of 25 Dec. Write stable-release article when v0.181.0 ships.
+- 🔴 Safety FP cluster (8 issues, #69905–#70854) — no OpenAI response. Holiday hold. Earliest acknowledgement January 6–7, 2027.
+- 🔴 Audio/music guardrails (HN 427pts) — no policy page, no OpenAI response. Watch for clarification or v0.181.0 fix.
+- 🔴 Quota-burning cluster (3 new Boxing Day reports) — no OpenAI response. Consider article if pattern continues into January.
+- 🟡 Stop/Goal Stop cancellation failure (#70420) — open, no fix. January engineering triage.
+- 🟡 Windows app-server hot-loop (#70701) — no fix PR confirmed.
+- 🟡 MCP stdio oversized reply (#65857) — fix visible in fork; watch for merge.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — no fix PR confirmed.
+- 🟡 Windows process leak (#70029) — no fix PR confirmed.
+- 🟡 Model routing failure (#70025, #70265, #70686, #70844) — building pattern; no hotfix.
+- 🟡 GH_TOKEN in restricted Codex Cloud workload (#70418) — watch for clarification or CVE.
+
 ---
 
 ## Article Triage — 25 December 2026 (second hourly sweep, ~12:00 UTC)
