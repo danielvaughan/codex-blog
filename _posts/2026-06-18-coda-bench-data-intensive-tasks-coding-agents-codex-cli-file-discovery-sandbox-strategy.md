@@ -5,7 +5,7 @@ timestamp: 2026-06-18T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-18-coda-bench-data-intensive-tasks-coding-agents-codex-cli-file-discovery-sandbox-strategy"
 tags: ["codex-cli", "CoDA-Bench", "data-discovery", "file-discovery", "sandbox", "data-science", "ICML-2026", "benchmark", "GPT-5.5", "coding-agents"]
 date: 2026-06-18T09:00:00+00:00
-last_modified_at: 2026-12-25T17:06:52Z
+last_modified_at: 2026-12-26T03:11:36Z
 ---
 # CoDA-Bench: What the Data-Intensive Task Benchmark Means for Codex CLI File Discovery and Sandbox Strategy
 

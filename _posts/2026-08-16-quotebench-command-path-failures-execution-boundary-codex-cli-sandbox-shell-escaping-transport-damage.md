@@ -1,7 +1,7 @@
 ---
 title: "QuoteBench and the Command-Path Problem: Why Your Codex CLI Agent's Shell Commands Break Between Generation and Execution"
 date: 2026-08-16T09:00:00+00:00
-last_modified_at: 2026-12-25T17:06:52Z
+last_modified_at: 2026-12-26T03:11:36Z
 tags: ["codex-cli", "quotebench", "command-path-failures", "shell-escaping", "execution-boundary", "sandbox", "transport-damage", "agent-evaluation"]
 ---
 

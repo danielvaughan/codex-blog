@@ -2,7 +2,7 @@
 title: "Codex CLI 3 Million Users: Growth Trajectory and What the Usage Limit Reset Strategy Means"
 description: "On 8 April 2026, Sam Altman announced that Codex had crossed three million weekly active users."
 date: 2026-04-09T08:30:00+00:00
-last_modified_at: 2026-12-25T17:06:52Z
+last_modified_at: 2026-12-26T03:11:36Z
 tags:
   - growth
   - 3-million-users
