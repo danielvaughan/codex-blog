@@ -1,10 +1,49 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-26T11:35:11Z
+last_modified_at: 2026-12-26T13:05:00Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 26 December 2026 (~13:15 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,192 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.23 (11:25 UTC, 26 Dec). Boxing Day engineering freeze continues.*
+
+**Done this pass:**
+- Changelog watch updated: alpha.23 noted (11:25 UTC), 15 new issues (#70862–#70878) logged, watch list refreshed.
+- No new article written this pass — no single issue reached standalone article threshold. Silent data-loss pattern (#70864 + #70803) flagged for future cluster article.
+
+**Key new findings this pass:**
+- **alpha.23 released** (26 Dec 11:25 UTC) — minimal changes: ExtensionMetrics histogram (#70850) + Sixel preview race fix (#70849). No feature additions.
+- **Silent data-loss pattern emerging** — #70864 (local compaction silently drops summary) + #70803 (AGENTS.md non-UTF-8 corruption). Two silent data-integrity failures in 24 hours. Potential cluster article if a third report surfaces.
+- **Safety FP cluster reaches issue #70873** (Windows desktop, offline use) — day 6+, still no OpenAI response.
+- **Quota-burning cluster grows** — #70872 adds GPT-6.2 Sol token speed anomaly. Five confirmed reports across Boxing Day.
+- **MCP tool availability inconsistency** (#70863) — `/mcp verbose` lists tools the agent cannot actually call. Reliability gap.
+- **Image upload permission error** (#70874) — affects macOS, iOS, and iPadOS Codex Remote simultaneously.
+
+**Article candidates on the horizon:**
+- 🔴 "Silent data loss double-header: local compaction + AGENTS.md corruption" — needs 1 more report to justify standalone article
+- 🟡 "Boxing Day quota-burning cluster" — 5 reports; write if reaches 7+ in January
+- 🟡 v0.181.0 stable release article — write immediately on GA
+
+**Remaining watch list:**
+- 🟡 v0.181.0 cycle — alpha.23 as of 26 Dec. Write stable-release article on GA.
+- 🔴 Safety FP cluster (9+ issues, #69905–#70873) — no OpenAI response. Holiday hold.
+- 🔴 Audio/music guardrails (HN 427pts) — no policy page, no OpenAI response.
+- 🔴 Silent data-loss pattern (#70864, #70803) — watch for third report.
+- 🔴 Quota-burning cluster (5+ Boxing Day reports) — no OpenAI response.
+- 🟡 MCP tool list inconsistency (#70863) — watch for fix.
+- 🟡 Image upload permission error (#70874) — macOS/iOS/iPadOS; watch for fix.
+- 🟡 Stop/Goal Stop cancellation failure (#70420) — January engineering triage.
+- 🟡 Windows app-server hot-loop (#70701) — no fix PR confirmed.
+- 🟡 MCP stdio oversized reply (#65857) — fix in fork; watch for merge.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — no fix PR confirmed.
+- 🟡 Windows process leak (#70029) — no fix PR confirmed.
+- 🟡 Model routing failure (#70025, #70265, #70686, #70844) — building pattern; no hotfix.
+- 🟡 GH_TOKEN in restricted Codex Cloud workload (#70418) — watch for clarification or CVE.
+
 ---
 
 ## Article Triage — 26 December 2026 (Boxing Day hourly sweep)
