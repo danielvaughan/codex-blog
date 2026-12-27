@@ -2,7 +2,7 @@
 title: "Codex CLI and Vercel: AI Gateway, Skills and the Vercel Plugin Ecosystem"
 description: "Vercel's investment in AI coding agents reached critical mass in March 2026 with two distinct — but complementary — integration surfaces for Codex CLI teams."
 date: 2026-03-30T08:00:00+00:00
-last_modified_at: 2026-12-27T09:05:53Z
+last_modified_at: 2026-12-27T13:05:29Z
 tags:
   - ecosystem
   - third-party

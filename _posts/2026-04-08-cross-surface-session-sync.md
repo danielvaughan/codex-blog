@@ -2,7 +2,7 @@
 title: "Cross-Surface Session Sync: Resuming Codex Sessions Across CLI, Desktop and Cloud"
 description: "Codex is no longer a single-surface tool. With the CLI, Desktop app (macOS and Windows), IDE extension and Cloud runtime all sharing a unified backend."
 date: 2026-04-08T08:00:00+00:00
-last_modified_at: 2026-12-27T09:05:53Z
+last_modified_at: 2026-12-27T13:05:29Z
 tags:
   - cloud
   - codex-cloud

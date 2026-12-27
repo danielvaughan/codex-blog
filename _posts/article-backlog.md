@@ -1,10 +1,34 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-27T09:05:53Z
+last_modified_at: 2026-12-27T13:05:29Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 27 December 2026 (~13:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,197 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.29 (09:53 UTC, 27 Dec). Holiday engineering freeze — Day 11.*
+
+**Done this pass:**
+- Changelog updated: 15 new issues (#71155–#71171) added; no new stable or pre-release.
+- Quota/billing story now dominant signal: 4-minute quota exhaustion (#71165) is the starkest report yet, stacking with #71142 (89 requests in 11m) and the broader Boxing Day quota-burning cluster.
+
+**Key new findings this pass (from ~13:00 UTC sweep):**
+- **"Invalid prompt" regression (#71155)** — basic prompts rejected across all sessions; potential wide-impact regression.
+- **4-minute quota exhaustion (#71165)** — full 5-hour session allowance consumed in ~4 minutes of normal use. Most acute quota report to date.
+- **Silent token wipeout (#71170)** — Codex discards tokens without notice or warning.
+- **Dots: cloud computer unusable 2 weeks (#71163)** — longest-running Dots infrastructure complaint.
+- **Safety FP day 7+: macOS Persistent goal stall (#71167)** — 10th+ issue in the safety FP cluster; still no OpenAI response.
+- **XWayland typing lag (#71171)** — Linux desktop regression under Ubuntu 24.04.
+
+**Article candidates updated:**
+- 🔴→🟡 **"Quota accounting crisis: from Boxing Day to 4-minute exhaustion"** — #71165 tips this over the threshold. If one more corroborating report arrives, write immediately. Stack with #71142 and the Boxing Day cluster (5+ reports). Working title: *"OpenAI's Codex is burning your quota in minutes — and no one is saying why."*
+- 🟡 v0.181.0 stable release article — still waiting for GA; alpha.29 as of 09:53 UTC
+- 🔴 "£200 charged while PC was off" — still single report; hold
+- 🟡 "Jules shutdown follow-up" — Jules goes dark 31 Dec; write on the day
+
 ---
 
 ## Article Triage — 27 December 2026 (~11:00 UTC hourly sweep)

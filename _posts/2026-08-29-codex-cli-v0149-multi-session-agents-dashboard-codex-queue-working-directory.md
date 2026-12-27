@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.149.0: The Multi-Session Upgrade — agents Dashboard, codex queue, and Working Directory Commands"
 date: 2026-08-29T09:00:00+00:00
-last_modified_at: 2026-12-27T09:05:53Z
+last_modified_at: 2026-12-27T13:05:29Z
 tags: ["codex-cli", "v0.149.0", "multi-session", "agents-dashboard", "codex-queue", "tui", "sdk", "inter-session-messaging"]
 ---
 
