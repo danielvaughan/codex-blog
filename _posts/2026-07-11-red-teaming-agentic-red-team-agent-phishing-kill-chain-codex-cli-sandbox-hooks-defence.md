@@ -1,7 +1,7 @@
 ---
 title: "Red-Teaming the Agentic Red-Team: What a 97.8% Agent-Phishing Success Rate Means for Your Codex CLI Security Posture"
 date: 2026-07-11T09:00:00+00:00
-last_modified_at: 2026-12-27T03:11:32Z
+last_modified_at: 2026-12-27T05:10:30Z
 tags: ["codex-cli", "security", "red-teaming", "agent-phishing", "sandbox", "hooks", "kill-chain", "offensive-security"]
 ---
 

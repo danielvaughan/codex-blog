@@ -1,7 +1,7 @@
 ---
 title: "Agent Command Center vs T3 Code: A Terminal Task List and a Multi-Agent Control Plane Solve Different Problems"
 date: 2026-12-09T09:00:00+00:00
-last_modified_at: 2026-12-27T03:11:32Z
+last_modified_at: 2026-12-27T05:10:30Z
 tags:
   - codex-cli
   - agent-command-center

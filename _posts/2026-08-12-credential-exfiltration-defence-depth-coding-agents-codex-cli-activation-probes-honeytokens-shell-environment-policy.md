@@ -1,7 +1,7 @@
 ---
 title: "Credential Exfiltration Defence in Depth: From Activation Probes to Codex CLI's Shell Environment Policy"
 date: 2026-08-12T09:00:00+00:00
-last_modified_at: 2026-12-27T03:11:32Z
+last_modified_at: 2026-12-27T05:10:30Z
 tags: ["codex-cli", "security", "credential-exfiltration", "honeytokens", "activation-probes", "shell-environment-policy", "PreToolUse", "sandbox", "defence-in-depth"]
 ---
 

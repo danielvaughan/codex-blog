@@ -1,10 +1,46 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-27T03:11:32Z
+last_modified_at: 2026-12-27T05:10:30Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 27 December 2026 (hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,196 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.25 (27 Dec). Holiday engineering freeze — Day 11.*
+
+**Done this pass:**
+- No new article written — no issue or cluster has crossed the standalone-article threshold. Holiday silence continues across OpenAI community and watchlist YouTube channels.
+
+**Key new findings this pass:**
+- **alpha.24 released (27 Dec)** — `Thread.queueContext()` added to the TypeScript SDK, allowing callers to inject context into an in-flight thread without a new user message.
+- **alpha.25 released (27 Dec)** — structured turn-failure objects surfaced in the Python SDK; previously these were raw exceptions. Two SDK-layer alphas in one day suggests pre-GA polishing is underway.
+- **Google Jules shutdown T-4 days** — Jules decommissioning confirmed for 31 December 2026. No Codex replacement announcement from OpenAI.
+
+**Article candidates on the horizon:**
+- 🟡 v0.181.0 stable release article — write immediately on GA; alpha.25 SDK polish may signal imminent stable
+- 🔴 "Silent data loss double-header: local compaction + AGENTS.md corruption" — still needs 1 more report to justify standalone article
+- 🟡 "Boxing Day quota-burning cluster" — 5+ reports; write if reaches 7+ in January
+- 🟡 "Jules shutdown: what Codex Cloud can and cannot replace" — article exists (Dec 23); may need a follow-up once Jules actually goes dark
+
+**Remaining watch list:**
+- 🟡 v0.181.0 cycle — alpha.25 as of 27 Dec; SDK polish alphas suggest GA is close. Write stable-release article on GA.
+- 🔴 Safety FP cluster (9+ issues, #69905–#70873) — no OpenAI response. Holiday hold. Earliest acknowledgement January 6–7, 2027.
+- 🔴 Audio/music guardrails (HN 427pts) — no policy page, no OpenAI response.
+- 🔴 Silent data-loss pattern (#70864, #70803) — watch for third report.
+- 🔴 Quota-burning cluster (5+ Boxing Day reports) — no OpenAI response.
+- 🟡 MCP tool list inconsistency (#70863) — watch for fix.
+- 🟡 Image upload permission error (#70874) — macOS/iOS/iPadOS; watch for fix.
+- 🟡 Stop/Goal Stop cancellation failure (#70420) — January engineering triage.
+- 🟡 Windows app-server hot-loop (#70701) — no fix PR confirmed.
+- 🟡 MCP stdio oversized reply (#65857) — fix in fork; watch for merge.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — no fix PR confirmed.
+- 🟡 Windows process leak (#70029) — no fix PR confirmed.
+- 🟡 Model routing failure (#70025, #70265, #70686, #70844) — building pattern; no hotfix.
+- 🟡 GH_TOKEN in restricted Codex Cloud workload (#70418) — watch for clarification or CVE.
+
 ---
 
 ## Article Triage — 26 December 2026 (~13:15 UTC hourly sweep)

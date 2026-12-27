@@ -1,7 +1,7 @@
 ---
 title: "Codex Remote from Beta to GA: Noise-Encrypted Relay, QR Pairing, and Headless Agent Services"
 date: 2026-07-28T09:00:00+00:00
-last_modified_at: 2026-12-27T03:11:32Z
+last_modified_at: 2026-12-27T05:10:30Z
 tags: ["codex-cli", "codex-remote", "remote-control", "noise-protocol", "qr-pairing", "headless-agents", "mobile-development", "ci-cd", "digitalocean", "relay-architecture"]
 ---
 
