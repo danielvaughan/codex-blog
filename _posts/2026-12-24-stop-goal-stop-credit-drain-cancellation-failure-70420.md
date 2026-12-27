@@ -1,7 +1,7 @@
 ---
 title: "Stop Didn't Stop: Codex Drained 13,000 Credits After Goal Stop Was Clicked (#70420)"
 date: 2026-12-24T08:00:00+00:00
-last_modified_at: 2026-12-27T05:10:30Z
+last_modified_at: 2026-12-27T07:07:46Z
 tags:
   - codex-cli
   - codex-web

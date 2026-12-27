@@ -1,7 +1,7 @@
 ---
 title: "The Memory Architecture Playbook: From Flat Text to Hierarchical Retention in Codex CLI"
 date: 2026-08-17T09:00:00+00:00
-last_modified_at: 2026-12-27T05:10:30Z
+last_modified_at: 2026-12-27T07:07:46Z
 tags: ["codex-cli", "memory", "architecture", "hierarchical-retention", "strategic-forgetting", "supersession", "AGENTS.md", "memory_summary.md", "premium"]
 ---
 
