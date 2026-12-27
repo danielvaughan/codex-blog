@@ -1,10 +1,34 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-27T15:06:58Z
+last_modified_at: 2026-12-27T17:05:54Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 27 December 2026 (~17:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,198 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.30 (14:15 UTC, 27 Dec). Holiday engineering freeze — Day 11.*
+
+**Done this pass:**
+- **14 new issues tracked** (#71192–#71223) — safety FP cluster now 13+ issues; keyword-triggered censorship cluster growing; quota trust cluster ongoing.
+- **Changelog updated** — `notes/changelog-watch.md` ~17:00 UTC sweep entry added.
+- **Health check** — repo clean; counts stable (2,198 articles, 123 premium).
+
+**Key new findings this pass (from ~17:00 UTC sweep):**
+- **Safety FP deepening** (#71206, #71193) — /review triggers cyber_policy on legitimate payment flow; notice persists across all nine follow-up turns in same session. FP cluster now persistent-session problem, not just initial-trigger.
+- **Keyword-triggered silent censorship (#71214)** — second independent report of Astra suppressing output based on keywords and injecting policy guardrails without disclosure. Corroborates morning KB sweep finding.
+- **Android 403 on localhost POSTs (#71209)** — mobile preview blocking same-origin requests; mobile parity gap.
+- **MCP opt-in host signatures (#71219)** — feature request for cryptographic host-attestation on MCP tool calls; zero-trust signal from the developer community.
+- **Holiday quota reset errors (#71202)** — Pro 100 allowance not refreshing around Christmas reset window.
+- **macOS pin button silent failure (#71197)** — local project conversations unaffected by pin action.
+- **macOS app-server zstd abort (#71191)** — TUI reconnect timeout on 0.180.0; extends the Linux reconnect cluster.
+
+**Article candidates:**
+- 📝 **"Codex's Safety Filter Is Now Stuck On: FP Persists Across Nine Follow-Ups"** — #71193 + #71206 + prior FP cluster; persistent-session FP is a materially worse UX than a one-off trigger. High reader relevance.
+- 📝 **"The Silent Rewriter: Second Developer Documents Astra Injecting Policy Into Generated Code"** — #71214 + Dec 27 morning KB find; pattern emerging. Strong article.
+
 ---
 
 ## Article Triage — 27 December 2026 (~15:30 UTC hourly sweep)
