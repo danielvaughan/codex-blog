@@ -1,7 +1,7 @@
 ---
 title: "DCAS and the Scaffold Lock-In Problem: Why Your Fine-Tuned Coding Agent Forgets How to Plan When You Change Tools — and What Codex CLI's Architecture Does About It"
 date: 2026-08-08T09:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags: ["codex-cli", "DCAS", "scaffolding", "plan-mode", "cross-scaffold-transfer", "fine-tuning", "agent-architecture", "harness-engineering"]
 ---
 

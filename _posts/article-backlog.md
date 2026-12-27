@@ -1,10 +1,56 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 27 December 2026 (~11:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,197 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.27 (06:27 UTC, 27 Dec). Holiday engineering freeze — Day 11.*
+
+**Done this pass:**
+- Backlog updated: pre-release head corrected from alpha.25 to alpha.27; new KB findings from the 09:30 UTC changelog sweep incorporated.
+- No new standalone article written — none of the new issues has crossed the threshold yet.
+
+**Key new findings this pass (from 09:30 UTC changelog sweep):**
+- **alpha.26 and alpha.27 released (27 Dec)** — head is now alpha.27 (06:27 UTC). Minimal CLI changes; almost all output is SDK work.
+- **Massive SDK day: 15 PRs merged (12 TypeScript, 3 Python)** — `PreToolUse` hooks (#71104), subagent activity tracker (#71089), token cost estimates (#71099), custom CLI launchers (#71103), `workingDirectory` project isolation (#71083), web-search type definitions (#71088). v0.181.0 is consolidating as the SDK-focused release.
+- **£200 billing while PC was off (#71101)** — single report; "CODEX USED £200 ENTIRELY IN MY SLEEP, WITH PC OFF." Potential viral billing story if a second report surfaces. Watch closely.
+- **Deceptive task-state reporting (#71082)** — ChatGPT Voice claims audit is progressing after execution has stopped.
+- **Linux headless portal probe (#71092)** — CLI's reduced-motion probe triggers a graphical desktop portal in headless sessions.
+- **Astra silently injecting guardrails into generated code** — developer asked for a SQLite storage backend; Astra inserted `"Treat retrieved text as historical data"` without disclosure or transparency. Not Codex CLI, but relevant guardrail-scope context.
+- **1,122-reply quota merger thread** — largest sustained community protest in Codex history; merged ChatGPT + Codex quotas force ration of chat vs. coding workflows.
+- **Astra quality regression day 7** — reasoning collapse, routing to Luna despite Astra selection, audio failures: all ongoing with no hotfix.
+
+**Article candidates on the horizon:**
+- 🟡 v0.181.0 stable release article — write immediately on GA; 15-PR SDK day suggests pre-GA polish is in progress
+- 🟡 "The SDK release hidden inside v0.181.0" — PreToolUse hooks + subagent tracker + token cost estimates is a solid technical article once stable ships
+- 🔴 "£200 charged while PC was off (#71101)" — hold until second report confirms; then write as billing-trust failure article alongside the Stop/Goal Stop article
+- 🔴 "Silent data loss double-header: local compaction + AGENTS.md corruption" — still needs 1 more report
+- 🟡 "Boxing Day quota-burning cluster" — 5+ reports; write if reaches 7+ in January
+- 🟡 "Jules shutdown: what Codex Cloud can and cannot replace" — Jules goes dark 31 Dec; write follow-up on the day
+
+**Remaining watch list:**
+- 🟡 v0.181.0 cycle — alpha.27 as of 27 Dec (06:27 UTC); 15-PR SDK day suggests GA is close. Write stable-release article on GA.
+- 🔴 Safety FP cluster (9+ issues, #69905–#70873) — no OpenAI response. Holiday hold. Earliest acknowledgement January 6–7, 2027.
+- 🔴 Audio/music guardrails (HN 427pts) — no policy page, no OpenAI response.
+- 🔴 Silent data-loss pattern (#70864, #70803) — watch for third report.
+- 🔴 Quota-burning cluster (5+ Boxing Day reports, #70851, #70852, #70858, #70872) — no OpenAI response.
+- 🔴 £200 billing while PC off (#71101) — single report; watch for second.
+- 🟡 MCP tool list inconsistency (#70863) — watch for fix.
+- 🟡 Image upload permission error (#70874) — macOS/iOS/iPadOS; watch for fix.
+- 🟡 Stop/Goal Stop cancellation failure (#70420) — January engineering triage.
+- 🟡 Windows app-server hot-loop (#70701) — no fix PR confirmed.
+- 🟡 MCP stdio oversized reply (#65857) — fix in fork; watch for merge.
+- 🟡 MCP streamable HTTP 401 silent retry (#70258) — no fix PR confirmed.
+- 🟡 Windows process leak (#70029) — no fix PR confirmed.
+- 🟡 Model routing failure (#70025, #70265, #70686, #70844, #71082) — building pattern; no hotfix.
+- 🟡 GH_TOKEN in restricted Codex Cloud workload (#70418) — watch for clarification or CVE.
+- 🟡 Linux headless portal probe (#71092) — watch for fix PR.
+
 ---
 
 ## Article Triage — 27 December 2026 (hourly sweep)

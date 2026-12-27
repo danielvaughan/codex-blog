@@ -1,7 +1,7 @@
 ---
 title: "28 Days of Shipping: What the Sprint Scorecard Tells Us About OpenAI's Priorities"
 date: 2026-10-22T09:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 parent: "Articles"
 nav_order: 1196
 tags:

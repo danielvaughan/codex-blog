@@ -1,7 +1,7 @@
 ---
 title: "SpecPath and Specification-Path Sensitivity: Why Your Coding Agent Fails When Requirements Evolve — Even When the Final Spec Is Identical"
 date: 2026-08-12T09:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags: ["codex-cli", "specification-path-sensitivity", "SpecPath", "requirement-evolution", "plan-mode", "AGENTS.md", "coding-agent-robustness", "contract-equivalence"]
 ---
 

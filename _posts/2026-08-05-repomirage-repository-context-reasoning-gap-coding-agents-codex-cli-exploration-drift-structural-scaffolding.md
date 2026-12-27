@@ -1,7 +1,7 @@
 ---
 title: "RepoMirage and the Repository Context Reasoning Gap: Why Your Coding Agent Explores Everything and Understands Nothing"
 date: 2026-08-05T09:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags: ["codex-cli", "repomirage", "repository-context-reasoning", "exploration-drift", "structural-scaffolding", "repoanchor", "swe-bench", "agents-md", "codebase-navigation"]
 ---
 

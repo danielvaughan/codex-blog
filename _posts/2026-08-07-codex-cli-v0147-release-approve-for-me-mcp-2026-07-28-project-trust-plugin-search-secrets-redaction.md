@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.147.0: --approve-for-me, MCP 2026-07-28 Protocol, Project Trust Gates, and the End of --full-auto"
 date: 2026-08-07T09:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags: ["codex-cli", "v0.147.0", "release", "mcp", "approve-for-me", "project-trust", "plugin-search", "secrets-redaction", "security"]
 ---
 

@@ -2,7 +2,7 @@
 title: "AIPass: Persistent Multi-Agent Collaboration Across Codex CLI, Claude Code, and Gemini CLI"
 description: "Every AI coding CLI session starts from scratch. You open Claude Code, explain the codebase, establish conventions, work through a problem."
 date: 2026-04-12T11:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags:
   - codex-cli
   - claude-code

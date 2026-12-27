@@ -1,7 +1,7 @@
 ---
 title: "Encrypted Subagent Delegation: What Codex CLI's MultiAgentV2 Opacity Means for Your Audit Trail"
 date: 2026-07-17T09:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags: ["codex-cli", "multiagentv2", "encryption", "subagent", "delegation", "audit-trail", "transparency", "security", "enterprise", "governance"]
 ---
 

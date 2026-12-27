@@ -1,7 +1,7 @@
 ---
 title: "SkillSec-Eval and the Lifecycle Attack Surface: What 327 Real-World Skills Reveal About Codex CLI's Defence Gaps"
 date: 2026-07-25T09:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags: ["codex-cli", "security", "agent-skills", "SkillSec-Eval", "lifecycle-security", "MCP", "supply-chain", "defence-in-depth"]
 ---
 

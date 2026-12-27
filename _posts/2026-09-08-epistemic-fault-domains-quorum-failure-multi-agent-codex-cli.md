@@ -3,7 +3,7 @@ title: "The Illusion of Independent Quorums: Epistemic Fault Domains and What Th
 parent: "Articles"
 nav_order: 1155
 date: 2026-09-08T08:00:00+00:00
-last_modified_at: 2026-12-27T07:07:46Z
+last_modified_at: 2026-12-27T09:05:53Z
 tags: ["multi-agent", "safety", "Guardian", "quorum", "epistemic-fault-domains", "codex-queue", "approve-for-me", "architecture"]
 ---
 
