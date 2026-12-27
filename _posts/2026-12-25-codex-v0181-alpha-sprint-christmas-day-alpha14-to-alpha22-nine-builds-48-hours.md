@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.181.0 Alpha Sprint: Nine Builds in 48 Hours Over Christmas (alpha.14–alpha.22)"
 date: 2026-12-25T10:00:00+00:00
-last_modified_at: 2026-12-26T17:05:16Z
+last_modified_at: 2026-12-27T03:11:32Z
 copy_edited: true
 tags:
   - codex-cli
@@ -40,7 +40,7 @@ Three observations stand out in the cadence:
 
 **Seven builds in 14 hours.** From alpha.16 (14:46 on 24 Dec) to alpha.22 (04:29 on 25 Dec) the team shipped seven builds in just under 14 hours. That is roughly one build every two hours — fast-iteration pace suggesting either automated regression testing is driving the cadence (fix → build → test → fix → build) or multiple independent changes are being validated in sequence rather than batched.
 
-**22 alphas in the cycle.** The v0.181.0 cycle opened 11 days ago (alpha.1 was first seen on or around 14 December). Reaching alpha.22 before stable is not unusual for Codex — the v0.180.0 cycle ran to approximately 25 alphas before stabilising — but it reflects a cycle with more moving parts than a typical maintenance release.
+**22 alphas in the cycle.** The v0.181.0 cycle opened 3 days ago (alpha.1 was released on 22 December 2026 at 20:43 UTC). Reaching alpha.22 before stable is not unusual for Codex — the v0.180.0 cycle ran to approximately 25 alphas before stabilising — but 22 builds in three days is a notably fast cadence, suggesting either a backlog of queued changes released in rapid succession or an unusually active period of regression fixes leading into the holiday.
 
 ---
 

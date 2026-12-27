@@ -2,7 +2,7 @@
 title: "Writing Effective SKILL.md Files for Codex CLI"
 description: "A skill is a directory of instructions, scripts, and resources that an agent can discover and load on demand."
 date: 2026-03-26T09:00:00+00:00
-last_modified_at: 2026-12-26T17:05:16Z
+last_modified_at: 2026-12-27T03:11:32Z
 tags:
   - ecosystem
   - skills

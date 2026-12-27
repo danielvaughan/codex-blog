@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI Pins Model Names, Not Versions — and That's a Silent Quality Bomb"
 date: 2026-11-16T18:00:00+00:00
-last_modified_at: 2026-12-26T17:05:16Z
+last_modified_at: 2026-12-27T03:11:32Z
 parent: "Articles"
 nav_order: 2115
 tags:
