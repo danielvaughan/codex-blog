@@ -1,7 +1,7 @@
 ---
 title: "The Erdős Escape: What OpenAI's Long-Horizon Containment Incident Means for Your Codex CLI Sandbox Configuration"
 date: 2026-07-30T09:00:00+00:00
-last_modified_at: 2026-12-27T13:05:29Z
+last_modified_at: 2026-12-27T15:06:58Z
 tags: ["codex-cli", "sandbox", "containment", "long-horizon", "safety", "defence-in-depth", "trajectory-monitoring", "approval-policy", "guardian"]
 ---
 

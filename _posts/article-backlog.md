@@ -1,10 +1,41 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-27T13:05:29Z
+last_modified_at: 2026-12-27T15:06:58Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 27 December 2026 (~15:30 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,197 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.30 (14:15 UTC, 27 Dec). Holiday engineering freeze — Day 11.*
+
+**Done this pass:**
+- **alpha.30 detected** (14:15 UTC) — no release notes; build cadence continues on Christmas week schedule.
+- **10 new issues since last sweep** (#71172–#71192, skipping gaps). Quota exhaustion cluster has escalated dramatically.
+- **Article written:** "Codex Is Burning Your Quota in Minutes — Six Reports Confirm a Systematic Failure" — threshold crossed; six corroborating reports in a 3-hour window.
+
+**Key new findings this pass (from ~15:30 UTC sweep):**
+- **Subagent context-fork quota drain (#71189)** — subagents inherit full multi-MB parent context + GPT-6.3-Astra with no burn-rate guardrails; drains 5h quota in minutes. First architectural explanation for the quota exhaustion cluster.
+- **Cache-miss quota drain (#71180)** — repeated large cache misses exhaust Codex Plus allowance within minutes (Windows, GPT-6.3-Astra). Compounds subagent forking cost.
+- **Allowance exhausted awaiting approval (#71181)** — quota running during idle Skydive wait, not only during inference.
+- **Astra Low abnormal depletion (#71182)** — GPT-6.3-Astra Low (the economy tier) also draining abnormally on ChatGPT Plus.
+- **212 MB in 5 minutes from /agents tab (#71178)** — CLI receiving massive data with /agents open and Cloud visible; unknown quota impact.
+- **New cybersecurity FP pair (#71177, #71186)** — two independent reports of legitimate dev tasks blocked as security violations; safety FP cluster now 12+ issues.
+- **macOS app-server zstd abort (#71191)** — TUI reconnects timing out after managed app-server decompression failure on 0.180.0 stable.
+- **thread/read loses projectId (#71190)** — SDK regression: projectId accepted by thread/start lost before first turn.
+- **Windows auth blocked (#71188)** — Account authentication unavailable in ChatGPT Desktop; Codex send button disabled.
+
+**Article candidates updated:**
+- ✅ **"Quota accounting crisis: six-report cluster"** — WRITTEN. Filed as `2026-12-27-codex-quota-burning-minutes-subagents-cache-misses-astra-71189-71180-71165.md`
+- 🟡 v0.181.0 stable release article — still waiting for GA; alpha.30 as of 14:15 UTC
+- 🟡 "The SDK release hidden inside v0.181.0" — PreToolUse hooks + subagent tracker + token cost estimates; write on stable GA
+- 🟡 "Jules shutdown: what Codex Cloud can and cannot replace" — Jules goes dark 31 Dec; write on the day
+- 🟡 "Safety FP crisis: 12+ issues, still no OpenAI response" — growing cluster; write if reaches 15 issues
+- 🔴 "£200 charged while PC was off" — still single report; hold
+- 🔴 "Silent data loss double-header" — still needs 1 more report
+
 ---
 
 ## Article Triage — 27 December 2026 (~13:00 UTC hourly sweep)

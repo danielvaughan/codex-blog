@@ -1,7 +1,7 @@
 ---
 title: "Skydive on Windows Is Broken: Six Failures in Ninety Minutes"
 date: 2026-12-21T12:00:00+00:00
-last_modified_at: 2026-12-27T13:05:29Z
+last_modified_at: 2026-12-27T15:06:58Z
 tags:
   - skydive
   - windows
