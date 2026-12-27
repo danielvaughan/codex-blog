@@ -1,10 +1,39 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-27T17:05:54Z
+last_modified_at: 2026-12-27T21:10:09Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 27 December 2026 (~21:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,199 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.32 (20:21 UTC, 27 Dec). Holiday engineering freeze — Day 11.*
+
+**Done this pass:**
+- **19 new issues tracked** (#71241–#71259) — Codex Cloud executor outage cluster (6 issues); safety FP cluster now 15+ issues; context compaction regression; Windows/macOS platform bugs.
+- **alpha.32 detected** (20:21 UTC) — no release notes; build cadence continues.
+- **Changelog updated** — `notes/changelog-watch.md` ~21:00 UTC sweep entry added.
+- **Article written:** "Codex's Safety Filter Has Been Stuck On for 15 Issues — And OpenAI Has Said Nothing" — threshold crossed.
+
+**Key new findings this pass (from ~21:00 UTC sweep):**
+- **Codex Cloud executor outage cluster (#71245, #71248, #71253, #71254, #71255, #71257)** — six independent users hitting `failed to query executor configuration capabilities` / HTTP 502 from exec-server in a 90-minute window. Uncommitted work at risk. Looks like partial Cloud backend degradation ~19:30–21:00 UTC.
+- **Safety FP cluster threshold crossed (#71249, #71250)** — 68k emulator dev and existing conversation both blocked. Cluster now 15+ issues, zero OpenAI response.
+- **Context compaction regression (#71242)** — mid-turn compaction during audio-containing sessions.
+- **Persistent mode refusal (#71243)** — Home Assistant third-party automations refused with no explanation.
+- **Windows/WSL list_threads hostId corruption (#71244)** — SDK-level thread state bug.
+- **macOS stapler exit 66 (#71247)** — Gatekeeper notarization regression in managed local execution.
+- **Windows DOCX binary copy (#71256)** — `copy_file_contents` silently returns ZIP header bytes for .docx files.
+
+**Article candidates:**
+- ✅ **"Safety FP Crisis: 15 Issues, Zero Response"** — WRITTEN. See `2026-12-27-codex-safety-fp-crisis-15-issues-no-openai-response.md`
+- 📝 **"Codex Cloud Went Dark Tonight: Six Developers Lost Workspace Access in 90 Minutes"** — #71245, #71248, #71253, #71254, #71255, #71257; same error, same window. Strong operational incident story. Write now.
+- 🟡 v0.181.0 stable release article — waiting for GA; alpha.32 as of 20:21 UTC
+- 🟡 "The SDK release hidden inside v0.181.0" — PreToolUse hooks + subagent tracker + token cost estimates; write on stable GA
+- 🟡 "Jules shutdown: what Codex Cloud can and cannot replace" — Jules goes dark 31 Dec; write on the day
+- 🟡 "The Silent Rewriter: Second Developer Documents Astra Injecting Policy Into Generated Code" — #71214 + Dec 27 morning find; write if third report surfaces
+
 ---
 
 ## Article Triage — 27 December 2026 (~17:00 UTC hourly sweep)
