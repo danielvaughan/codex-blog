@@ -1,7 +1,7 @@
 ---
 title: "Codex Cloud Went Dark Tonight: Six Developers Lost Workspace Access in 90 Minutes"
 date: 2026-12-27T21:00:00+00:00
-last_modified_at: 2026-12-27T21:10:09Z
+last_modified_at: 2026-12-28T03:12:40Z
 tags:
   - codex-cli
   - codex-cloud
@@ -46,7 +46,7 @@ Exec-server failures are not unheard of — HTTP 502 and connectivity timeouts h
 
 Six independent users, filing from what appear to be different accounts and different geographic locations, all hitting the same error in a 66-minute window is consistent with a backend degradation affecting a subset of Cloud VMs or the exec-server routing layer, rather than individual misconfigured environments. If these were isolated failures, the error messages would be expected to vary. The uniformity of `failed to query executor configuration capabilities` across all six reports points to a common failure point.
 
-The timing is also notable. The cluster began at approximately 19:30 UTC — roughly two hours after alpha.32 was released at 20:21 UTC. It is not known whether the alpha release or any associated deployment activity is related.
+The timing is also notable. The cluster began at approximately 19:30 UTC — roughly 51 minutes before alpha.32 was released at 20:21 UTC. It is not known whether the alpha release or any associated deployment activity is related.
 
 ## The data-loss risk
 

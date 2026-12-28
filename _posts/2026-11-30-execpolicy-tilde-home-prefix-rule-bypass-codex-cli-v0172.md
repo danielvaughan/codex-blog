@@ -1,7 +1,7 @@
 ---
 title: "The execpolicy ~ Bypass: How Tilde Shorthand Silently Voids Your Prefix Rules in Codex CLI v0.171–v0.172"
 date: 2026-11-30T12:00:00+00:00
-last_modified_at: 2026-12-27T21:10:09Z
+last_modified_at: 2026-12-28T03:12:40Z
 parent: "Articles"
 nav_order: 2143
 tags:
