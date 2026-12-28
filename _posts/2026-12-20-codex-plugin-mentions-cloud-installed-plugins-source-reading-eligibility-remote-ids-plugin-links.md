@@ -1,7 +1,7 @@
 ---
 title: "Codex Plugin Mentions in Cloud Sessions: Which Installed Plugins Show Up, and What Gets Sent"
 date: 2026-12-20T07:30:00+00:00
-last_modified_at: 2026-12-28T05:15:32Z
+last_modified_at: 2026-12-28T07:08:42Z
 tags:
   - codex-cli
   - plugins
