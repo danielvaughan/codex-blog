@@ -1,7 +1,7 @@
 ---
 title: "Appshots: Context-Aware Screenshots and the Visual Context Primitive That Changes How Codex Sees Your Work"
 date: 2026-08-04T09:00:00+00:00
-last_modified_at: 2026-12-28T07:08:47Z
+last_modified_at: 2026-12-28T07:20:47Z
 tags: ["codex-cli", "appshots", "visual-context", "computer-use", "accessibility-api", "screencapturekit", "macos", "developer-ux", "context-engineering"]
 ---
 

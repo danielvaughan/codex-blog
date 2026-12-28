@@ -3,7 +3,7 @@ parent: "Articles"
 nav_order: 1101
 title: "Harness-of-Harness: When Iterative Evidence Loops Beat Bigger Models for Multi-Day Autonomous Development"
 date: 2026-09-02T20:00:00+00:00
-last_modified_at: 2026-12-28T07:08:47Z
+last_modified_at: 2026-12-28T07:20:47Z
 tags: ["codex-cli", "multi-agent", "harness-engineering", "long-horizon", "benchmarks", "research", "architecture", "goal-mode"]
 ---
 
