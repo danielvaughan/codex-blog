@@ -1,10 +1,36 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-28T15:04:58Z
+last_modified_at: 2026-12-28T17:06:08Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 28 December 2026 (~11:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,205 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.33 (06:53 UTC, 28 Dec). Holiday engineering freeze — Day 12. First working Monday post-Christmas.*
+
+**Done this pass:**
+- **15 new issues tracked** (#71320–#71335) — Sol+Astra dual regression cluster (morning burst 07:45–08:10 UTC); quota burn explicitly tied to Dec 23 Sol switch; Safety FP/Daybreak cluster at 20+ issues; Windows Desktop cluster grows to 13+ issues (#71327, #71328, #71330, #71332); Cloud thread deletion bug (#71325).
+- **Changelog entry already present** — `notes/changelog-watch.md` ~09:30 UTC sweep entry in place.
+- **Article written:** "Codex Cloud Workspace Instability: Day 2" — `2026-12-28-codex-cloud-workspace-instability-day-2-http-403-71286-71290-71312.md`
+- **Article written:** "Codex Windows Desktop 26.1218: Thirteen Bugs Traced to a Single Build" — `2026-12-28-codex-windows-desktop-26-1218-build-nine-bugs-regression-cluster.md`
+
+**Key new findings this pass (Dec 28, 06:00–09:30 UTC):**
+- **Sol + Astra dual regression** (#71334, #71335) — GPT-6.2 Sol quality regression after GPT-6.3 Astra release; GPT-6.3 Astra routing mismatch persisting after Christmas. Filed 25 minutes apart — clearest new signal from the first working Monday post-holiday.
+- **Quota burn tied to Dec 23 Sol switch** (#71326, #71333) — Dec 23 model transition explicitly named as trigger for accelerated burn. Week eight of quota crisis.
+- **Windows Desktop cluster now 13+ issues** (#71327, #71328, #71330, #71332) — adds startup crash (after maximised exit), MXC permission path error (browser/computer-use disabled), missing input prediction toggle, Stop button stuck in nested side chat.
+- **Cloud thread deletion blocked** (#71325) — archived idle threads cannot be permanently deleted.
+
+**Article candidates:**
+- ✅ **"Codex Cloud Workspace Instability: Day 2"** — WRITTEN.
+- ✅ **"Codex Windows Desktop 26.1218: Thirteen Bugs Traced to a Single Build"** — WRITTEN.
+- 📝 **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335 filed 25 minutes apart on first working day post-Christmas. Both main models reported degraded simultaneously. Strong signal article.
+- 📝 **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster now explicitly names the Dec 23 Sol switch. Eight weeks of reports with a credible trigger identified.
+- 🟡 **Jules shutdown: 3 days away** (Dec 31) — write the day of.
+- 🟡 v0.181.0 stable release article — waiting for GA.
+
 ---
 
 ## Article Triage — 28 December 2026 (~06:00 UTC hourly sweep)
