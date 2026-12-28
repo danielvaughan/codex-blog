@@ -1,7 +1,7 @@
 ---
 title: "Codex Python SDK: stream_text() Now Raises TurnFailedError — A Source Reading of How Failed Turns Surface"
 date: 2026-12-28T07:30:00+00:00
-last_modified_at: 2026-12-28T07:20:47Z
+last_modified_at: 2026-12-28T10:07:31Z
 copy_edited: true
 tags:
   - codex-cli
@@ -22,7 +22,7 @@ I read the source and did not run the SDK. All references are to `openai/codex` 
 
 The PR description gives the reason: when a turn failed, `stream_text()` "ended silently. Callers could mistake partial output for a complete answer." Both the sync and async clients now raise `TurnFailedError` during iteration, "matching `run()`" ([#71222](https://github.com/openai/codex/pull/71222)).
 
-The code change is small. In the sync client's `stream_text()`, the loop reads notifications for its turn, yields each agent-message delta, and on the turn's completion notification now calls `_run._raise_for_failed_turn(completed.turn)` before breaking; the async client does the same ([client.py](https://github.com/openai/codex/blob/8eb11e410dab255ba2cb9ab4545b73e4805a3e1a/sdk/python/src/openai_codex/client.py), [async_client.py](https://github.com/openai/codex/blob/8eb11e410dab255ba2cb9ab4545b73e4805a3e1a/sdk/python/src/openai_codex/async_client.py)). The shared helper in `_run.py` does nothing unless the turn status is `failed`; otherwise it raises `TurnFailedError` with the server's message, or `"turn failed with status failed"` if there is none ([_run.py](https://github.com/openai/codex/blob/8eb11e410dab255ba2cb9ab4545b73e4805a3e1a/sdk/python/src/openai_codex/_run.py)). The same helper is called from `run()`'s result collection, which is why the two paths now behave alike.
+The code change is small. In the sync client's `stream_text()`, the loop reads notifications for its turn, yields each agent-message delta, and on the turn's completion notification now calls `_run._raise_for_failed_turn(completed.turn)` before breaking; the async client does the same ([client.py](https://github.com/openai/codex/blob/8eb11e410dab255ba2cb9ab4545b73e4805a3e1a/sdk/python/src/openai_codex/client.py), [async_client.py](https://github.com/openai/codex/blob/8eb11e410dab255ba2cb9ab4545b73e4805a3e1a/sdk/python/src/openai_codex/async_client.py)). The shared helper in `_run.py` does nothing unless the turn status is `failed`; if it is, it raises `TurnFailedError` with the server's message, or `"turn failed with status failed"` if there is none ([_run.py](https://github.com/openai/codex/blob/8eb11e410dab255ba2cb9ab4545b73e4805a3e1a/sdk/python/src/openai_codex/_run.py)). The same helper is called from `run()`'s result collection, which is why the two paths now behave alike.
 
 ```mermaid
 flowchart TD

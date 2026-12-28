@@ -6,7 +6,7 @@ timestamp: 2026-04-28T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-28-codex-cli-dockerfile-optimisation-multi-stage-builds-security-hardening"
 tags: ["codex-cli", "docker", "dockerfile", "multi-stage-build", "container-security", "devops", "gpt-5.5"]
 date: 2026-04-28T09:00:00+00:00
-last_modified_at: 2026-12-28T07:20:47Z
+last_modified_at: 2026-12-28T10:07:31Z
 ---
 # Codex CLI for Dockerfile Optimisation: Multi-Stage Builds, Layer Caching, and Security Hardening
 
