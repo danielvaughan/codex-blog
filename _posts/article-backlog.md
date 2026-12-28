@@ -1,7 +1,7 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-28T11:06:32Z
+last_modified_at: 2026-12-28T15:04:58Z
 tags:
   - backlog
   - planning
@@ -23,7 +23,7 @@ tags:
 - **Model routing transparency** (#71287) — side conversation reports Fireworks API backend unexpectedly; possible model routing disclosure gap.
 
 **Article candidates:**
-- 🛡️ **"The Safety Filter Has a Name: 'Daybreak' and Why It's Blocking 19 Developers"** — #71288 names the guardrail; cluster now 19+ issues; zero response from OpenAI. Strong follow-up to the Dec 27 safety article.
+- ✅ **"The Safety Filter Has a Name: 'Daybreak' and Why It's Blocking 19 Developers"** — WRITTEN. See `2026-12-28-codex-safety-filter-daybreak-name-20-issues-no-response.md` (cluster updated to 20+ issues including #71331).
 - 📝 **"Codex Cloud Workspace Instability: Day 2"** — #71286, #71290, #71312 extend the Dec 27 executor outage cluster into a multi-day pattern.
 - 📝 **"Codex Windows Desktop 26.1218: Nine Bugs in One Build"** — systematic quality regression cluster worth cataloguing.
 - 🟡 **Jules shutdown: 3 days away** (Dec 31) — write the day of.

@@ -6,7 +6,7 @@ timestamp: 2026-05-18T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-18-codex-cli-consumer-driven-contract-testing-pact-generation-provider-verification-ci-gates"
 tags: ["codex-cli", "contract-testing", "pact", "consumer-driven-contracts", "microservices", "ci-cd", "testing", "automation"]
 date: 2026-05-18T09:00:00+00:00
-last_modified_at: 2026-12-28T11:06:32Z
+last_modified_at: 2026-12-28T15:04:58Z
 ---
 # Codex CLI for Consumer-Driven Contract Testing: Pact Generation, Provider Verification, and CI Contract Gates
 
