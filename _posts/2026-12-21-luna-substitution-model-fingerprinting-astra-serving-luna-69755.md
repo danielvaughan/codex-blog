@@ -1,7 +1,7 @@
 ---
 title: "The Luna Substitution: How Model Fingerprinting Caught GPT-6.3 Astra Serving GPT-5.6 Luna to Pro Subscribers"
 date: 2026-12-21T18:00:00+00:00
-last_modified_at: 2026-12-28T10:25:31Z
+last_modified_at: 2026-12-28T11:06:32Z
 tags:
   - codex-cli
   - billing

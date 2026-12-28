@@ -1,7 +1,7 @@
 ---
 title: "Thread.queueContext() in the Codex TypeScript SDK: A Source Reading (It Is Just User Text, With User Authority)"
 date: 2026-12-27T07:30:00+00:00
-last_modified_at: 2026-12-28T10:25:31Z
+last_modified_at: 2026-12-28T11:06:32Z
 copy_edited: true
 tags:
   - codex-cli
