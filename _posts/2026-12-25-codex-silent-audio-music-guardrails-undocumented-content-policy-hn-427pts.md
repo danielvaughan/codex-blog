@@ -1,7 +1,7 @@
 ---
 title: "Codex Silently Refuses to Generate Audio Code: The Undocumented Guardrail Story (HN 427 pts, Christmas 2026)"
 date: 2026-12-25T12:00:00+00:00
-last_modified_at: 2026-12-28T07:08:42Z
+last_modified_at: 2026-12-28T07:08:47Z
 copy_edited: true
 tags:
   - safety
@@ -16,8 +16,6 @@ tags:
 ---
 
 # Codex Silently Refuses to Generate Audio Code: The Undocumented Guardrail Story (HN 427 pts, Christmas 2026)
-
-![Sketchnote diagram for: Codex Silently Refuses to Generate Audio Code: The Undocumented Guardrail Story (HN 427 pts, Christmas 2026)](/sketchnotes/articles/2026-12-25-codex-silent-audio-music-guardrails-undocumented-content-policy-hn-427pts.png)
 
 On Christmas Eve and Christmas Day 2026, a Hacker News thread exposing undocumented Codex guardrails against audio and music code climbed to 427 points with 182 comments — the most-discussed Codex item on HN that week. Developers had discovered that Codex silently refuses to generate code that produces audio or music output, with no policy page, no error explanation, and no documented scope.
 
