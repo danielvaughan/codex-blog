@@ -1,7 +1,7 @@
 ---
 title: "From Prompts to Contracts: What Harness Engineering Means for Auditable Codex CLI Workflows"
 date: 2026-07-11T09:00:00+00:00
-last_modified_at: 2026-12-28T03:12:40Z
+last_modified_at: 2026-12-28T05:15:32Z
 tags: ["codex-cli", "harness-engineering", "enterprise", "audit", "contracts", "code-owned-enforcement", "approval-policy", "hooks", "requirements-toml"]
 ---
 

@@ -1,10 +1,34 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-28T03:12:40Z
+last_modified_at: 2026-12-28T05:15:32Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 28 December 2026 (~06:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,199 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.32 (20:21 UTC, 27 Dec). Holiday engineering freeze — Day 12.*
+
+**Done this pass:**
+- **33 new issues tracked** (#71284–#71319) — Safety FP cluster ~19 issues; "Daybreak" guardrail named by community; Codex Cloud workspace failures persist; Windows Desktop "26.1218" build cluster (9 issues); stale time context bug; macOS trash/sandbox failures.
+- **Changelog updated** — `notes/changelog-watch.md` ~06:00 UTC sweep entry added.
+
+**Key new findings this pass (Dec 28, 00:00–05:11 UTC):**
+- **Safety FP cluster ~19 issues** (#71288, #71299, #71302, #71308) — "Daybreak" named in #71288 as community label for the guardrail. FP spreading across game modding, ML, and general dev workflows. Zero OpenAI response.
+- **Codex Cloud workspace failures persist** (#71286, #71290, #71312) — ongoing from Dec 27 executor outage cluster. Pro HTTP 403 on default workspace is new variant.
+- **Stale time context (#71310)** — `codex_apps_client_time_context` survives compaction and resume; model operates on thread creation date rather than current date.
+- **Windows "26.1218" build regression cluster** (#71291, #71296, #71297, #71301, #71305, #71307, #71309, #71316, #71318) — nine issues traceable to the Dec 18 Windows Desktop build: thread summaries, list_threads, annotation leakage, title generation, composer predictions, dictation crash, GIT_CONFIG injection, remote plugin install, message stream errors.
+- **Model routing transparency** (#71287) — side conversation reports Fireworks API backend unexpectedly; possible model routing disclosure gap.
+
+**Article candidates:**
+- 🛡️ **"The Safety Filter Has a Name: 'Daybreak' and Why It's Blocking 19 Developers"** — #71288 names the guardrail; cluster now 19+ issues; zero response from OpenAI. Strong follow-up to the Dec 27 safety article.
+- 📝 **"Codex Cloud Workspace Instability: Day 2"** — #71286, #71290, #71312 extend the Dec 27 executor outage cluster into a multi-day pattern.
+- 📝 **"Codex Windows Desktop 26.1218: Nine Bugs in One Build"** — systematic quality regression cluster worth cataloguing.
+- 🟡 **Jules shutdown: 3 days away** (Dec 31) — write the day of.
+- 🟡 v0.181.0 stable release article — waiting for GA.
+
 ---
 
 ## Article Triage — 27 December 2026 (~21:00 UTC hourly sweep)

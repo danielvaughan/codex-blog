@@ -1,7 +1,7 @@
 ---
 title: "Workflows as Knowledge Objects: Why Semantic Persistence and the Derive/Infer Boundary Matter for Your Codex CLI Sessions"
 date: 2026-07-11T09:00:00+00:00
-last_modified_at: 2026-12-28T03:12:40Z
+last_modified_at: 2026-12-28T05:15:32Z
 tags: ["codex-cli", "workflow-persistence", "session-audit", "derive-infer", "semantic-persistence", "AGENTS.md", "JSONL", "durable-execution"]
 ---
 
