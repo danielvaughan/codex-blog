@@ -1,7 +1,7 @@
 ---
 title: "Auto-Resume After a Codex Usage Limit (#21073): What the Source Gives a Wrapper, and the Exit Code It Does Not"
 date: 2026-12-29T09:00:00+00:00
-last_modified_at: 2026-12-29T09:04:53Z
+last_modified_at: 2026-12-29T10:09:09Z
 tags:
   - codex-cli
   - codex-exec
@@ -12,6 +12,7 @@ tags:
   - goals
   - app-server
   - source-reading
+copy_edited: true
 ---
 # Auto-Resume After a Codex Usage Limit (#21073): What the Source Gives a Wrapper, and the Exit Code It Does Not
 

@@ -1,7 +1,7 @@
 ---
 title: "Codex Reasoning Tokens Can Lie: How the Codex-Tier Routing Layer Suppressed GPT-6.2 Sol to Near-Zero"
 date: 2026-12-28T14:00:00+00:00
-last_modified_at: 2026-12-29T09:04:53Z
+last_modified_at: 2026-12-29T10:09:09Z
 tags:
   - codex-cli
   - gpt-6.2-sol
@@ -12,11 +12,11 @@ tags:
   - incident
   - source-reading
   - v0.180.0
-copy_edited: false
+copy_edited: true
 ---
 # Codex Reasoning Tokens Can Lie: How the Codex-Tier Routing Layer Suppressed GPT-6.2 Sol to Near-Zero
 
-On 24 December 2026 at approximately 07:53 UTC, a production document-review workflow filed GitHub issue #70932 against `openai/codex`. The report is specific: GPT-6.2 Sol's reasoning token count collapsed by 99.35% with no client-side changes. The same model, via the direct OpenAI Responses API with identical inputs, reasoned normally. The regression persisted after upgrading from CLI v0.166.0 to v0.180.0.
+On 24 December 2026 at approximately 07:53 UTC, a production document-review workflow detected a critical regression; the reporter filed GitHub issue #70932 against `openai/codex` two days later. The report is specific: GPT-6.2 Sol's reasoning token count collapsed by 99.35% with no client-side changes. The same model, via the direct OpenAI Responses API with identical inputs, reasoned normally. The regression persisted after upgrading from CLI v0.166.0 to v0.180.0.
 
 This is the first documented case of a Codex-tier-specific reasoning budget suppression that is verifiably distinct from the underlying model's behaviour. It matters for anyone building production workflows that depend on reasoning depth for accuracy.
 
