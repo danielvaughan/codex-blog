@@ -1,10 +1,35 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-29T10:24:58Z
+last_modified_at: 2026-12-29T11:05:31Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 29 December 2026 (~12:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,207 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (17:39 UTC, 28 Dec). Holiday engineering freeze — Day 13. Jules shutdown: 2 days away (31 Dec).*
+
+**Done this pass:**
+- **New issues tracked** (#71531–#71553, 22 opened since ~09:30 UTC) — Infinite tool-call quota burn (#71536); Windows Desktop cluster grows to 18+ issues; CLI `/side` rejection after `.agents` created (#71544); macOS Computer Use cross-thread delay (#71549); quota cluster adds 3 more issues (#71543, #71552, #71553).
+- **Changelog updated** — `notes/changelog-watch.md` ~12:00 UTC sweep entry added.
+
+**Key new findings this pass (Dec 29, 09:30–11:00 UTC):**
+- **Infinite tool-call loop burns 100% quota in 15 min (#71536)** — Windows Desktop, agent enters unchecked tool-call cycle, full 5-hour allowance gone with no way to stop. Worst-case manifestation of the quota burn cluster.
+- **Windows Desktop cluster now 18+ issues (#71551, #71533, #71532, #71536, #71543)** — EFS plugin staging failure, browser/main-process crashes (repair blocked), title generation TypeError, quota burn, cache collapse. All traceable to the Dec 18 `26.1218` build. No patch in 11 days.
+- **Quota cluster widens (#71553, #71552, #71543)** — Mode switching silently burning quota; non-coding users reporting quota exhaustion for the first time post-merger; Windows cache collapse accelerating burn.
+- **CLI sandbox: `/side` rejected after `.agents` created (#71544)** — New regression in workspace-write sessions; reproducible against local mock.
+- **macOS Computer Use cross-thread delay (#71549)** — Long CUA call in one thread blocks steers in another; scheduler contention between threads.
+
+**Article candidates:**
+- 📝 **"Infinite Tool-Call Loop: One Agent Burned 100% of a Day's Quota in 15 Minutes"** — #71536. Concrete worst-case for the quota burn cluster. Strong headline; pairs with the Dec 23 Sol transition as a systemic failure story.
+- 📝 **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335 (from Dec 28). Still unwritten. Two main models degraded simultaneously on first working day post-Christmas.
+- 📝 **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster explicitly names the Dec 23 Sol switch. Eight weeks of reports with a credible trigger. Still unwritten.
+- 🟡 **Jules shutdown: 2 days away** (Dec 31) — write the day of.
+- 🟡 v0.181.0 stable release article — waiting for GA.
+- 🟡 "The SDK release hidden inside v0.181.0" — PreToolUse hooks, subagent tracker, token cost estimates; write on stable GA.
+
 ---
 
 ## Article Triage — 29 December 2026 (~10:00 UTC hourly sweep)
