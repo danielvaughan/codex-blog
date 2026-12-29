@@ -3,7 +3,7 @@ title: "Asynchronous TUI Questions in Codex CLI v0.154: A New Paradigm for Human
 parent: "Articles"
 nav_order: 1128
 date: 2026-09-05T09:00:00+00:00
-last_modified_at: 2026-12-29T07:08:45Z
+last_modified_at: 2026-12-29T09:04:53Z
 tags: ["codex-cli", "tui", "async-questions", "human-agent-collaboration", "v0154", "workflow", "gpt-6-astra"]
 ---
 

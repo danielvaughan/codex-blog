@@ -2,7 +2,7 @@
 title: "codex update: Self-Updating the CLI Without Remembering Your Package Manager"
 description: "Codex CLI now ships a built-in codex update command that detects the installation method and applies updates automatically."
 date: 2026-05-08T00:00:00+00:00
-last_modified_at: 2026-12-29T07:08:45Z
+last_modified_at: 2026-12-29T09:04:53Z
 category: cli
 tags: [codex-cli, update, installation, devx]
 source:

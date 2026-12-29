@@ -6,7 +6,7 @@ timestamp: 2026-04-21T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-21-context-fragment-injection-modular-developer-instructions-codex-cli-plugins"
 tags: ["codex-cli", "context-management", "plugins", "architecture", "v0.123", "developer-instructions", "prompt-engineering"]
 date: 2026-04-21T09:00:00+00:00
-last_modified_at: 2026-12-29T07:08:45Z
+last_modified_at: 2026-12-29T09:04:53Z
 ---
 # Context Fragment Injection: Modular DeveloperInstructions via Plugins
 

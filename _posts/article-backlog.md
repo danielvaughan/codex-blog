@@ -1,10 +1,35 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-29T07:08:45Z
+last_modified_at: 2026-12-29T09:04:53Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 29 December 2026 (~10:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,207 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (17:39 UTC, 28 Dec). Holiday engineering freeze — Day 13. Jules shutdown: 2 days away (31 Dec).*
+
+**Done this pass:**
+- **New issues tracked** (#71515–#71530, 15 opened since ~06:00 UTC) — Sandbox security cluster (4 bugs, 5 min); Plan skill regression (#71528); Cloud 403 auth failure (#71517); Windows Dots still broken (#71530); session auto-kill (#71524); VS Code extension regression (#71522).
+- **Changelog entry already present** — `notes/changelog-watch.md` ~09:30 UTC sweep entry in place (alpha.34 holds; full issue breakdown there).
+- **Article written:** "Codex ReadOnly Sandbox: Four Isolation Bypass Paths Filed in Five Minutes" — `2026-12-29-codex-readonly-sandbox-four-isolation-bypass-paths-71518-71521.md`
+
+**Key new findings this pass (Dec 29, 07:00–09:30 UTC):**
+- **Sandbox security cluster (#71518–#71521)** — Four isolation bypass bugs filed 07:14–07:19 UTC by the same user: stale `ApprovalStore` bypasses ReadOnly (#71518); live/evicted subagents retain permissive grants (#71519); nested `.codex/` and `.agents/` dirs writable in ReadOnly (#71520); `.codex-plugin`, `.claude-plugin`, `.cursor-plugin` missing from deny list (#71521). Looks like a systematic audit. The alpha.27–.34 security-hardening batch evidently missed these vectors.
+- **Plan skill regression (#71528)** — Plan marks a summary-only Page as done after automatic review blocks actual work. Skills reliability continues to erode alongside safety false positives.
+- **Cloud 403 auth failure (#71517)** — Account not authorised, composer blocked. Extends the Dec 27–28 Cloud executor outage cluster.
+- **Windows/Dots still unresolved (#71530)** — Dot browser control still fails on `26.1218.14179.0` after sandbox repair. Windows Desktop cluster now 14+ issues, no patch.
+
+**Article candidates:**
+- ✅ **"Codex ReadOnly Sandbox: Four Isolation Bypass Paths"** — WRITTEN. See `2026-12-29-codex-readonly-sandbox-four-isolation-bypass-paths-71518-71521.md`.
+- 📝 **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335 (from Dec 28), two main models degraded simultaneously on the first working day post-Christmas. Still unwritten.
+- 📝 **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster explicitly names the Dec 23 Sol switch. Eight weeks of reports with a credible trigger. Still unwritten.
+- 🟡 **Jules shutdown: 2 days away** (Dec 31) — write the day of.
+- 🟡 v0.181.0 stable release article — waiting for GA.
+- 🟡 "The SDK release hidden inside v0.181.0" — PreToolUse hooks, subagent tracker, token cost estimates; write on stable GA.
+
 ---
 
 ## Article Triage — 28 December 2026 (~11:00 UTC hourly sweep)

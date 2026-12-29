@@ -6,7 +6,7 @@ timestamp: 2026-05-21T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-21-codex-cli-log-files-debug-tracing-diagnostic-toolkit-troubleshooting"
 tags: ["codex-cli", "logging", "debugging", "tracing", "diagnostics", "RUST_LOG", "codex-doctor", "troubleshooting", "JSONL", "session-transcripts"]
 date: 2026-05-21T09:00:00+00:00
-last_modified_at: 2026-12-29T07:08:45Z
+last_modified_at: 2026-12-29T09:04:53Z
 ---
 # Codex CLI Log Files and Debug Tracing: The Complete Diagnostic Toolkit for When Sessions Fail
 

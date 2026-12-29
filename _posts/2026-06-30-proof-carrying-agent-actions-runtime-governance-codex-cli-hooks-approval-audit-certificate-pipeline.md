@@ -5,7 +5,7 @@ timestamp: 2026-06-30T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-30-proof-carrying-agent-actions-runtime-governance-codex-cli-hooks-approval-audit-certificate-pipeline"
 tags: ["codex-cli", "proof-carrying-agent-actions", "runtime-governance", "hooks", "approval-policy", "audit-trail", "PCAA", "security", "PreToolUse", "PostToolUse", "OpenTelemetry"]
 date: 2026-06-30T09:00:00+00:00
-last_modified_at: 2026-12-29T07:08:45Z
+last_modified_at: 2026-12-29T09:04:53Z
 ---
 # Proof-Carrying Agent Actions: What Runtime-Neutral Governance Means for Codex CLI Hook Pipelines and Approval Audit Trails
 

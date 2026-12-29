@@ -1,7 +1,7 @@
 ---
 title: "What Codex Actually Does With Your AGENTS.md: Root-to-Directory Concatenation, an Override File, a 32 KiB Budget, and No Keys to Parse"
 date: 2026-12-08T09:00:00+00:00
-last_modified_at: 2026-12-29T07:08:45Z
+last_modified_at: 2026-12-29T09:04:53Z
 tags:
   - codex-cli
   - agents-md

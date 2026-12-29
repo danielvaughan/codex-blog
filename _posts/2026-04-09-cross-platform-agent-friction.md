@@ -2,7 +2,7 @@
 title: "Cross-Platform Agent Friction: The Five Pain Points Every CLI Tool Shares in April 2026"
 description: "Terminal-based AI coding agents have become the default tool for serious developers in 2026. Codex CLI, Claude Code, Gemini CLI, OpenCode, Kimi CLI, GitHub."
 date: 2026-04-09T09:00:00+00:00
-last_modified_at: 2026-12-29T07:08:45Z
+last_modified_at: 2026-12-29T09:04:53Z
 tags:
   - cross-platform
   - friction-points
