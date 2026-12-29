@@ -1,10 +1,33 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-29T11:05:31Z
+last_modified_at: 2026-12-29T21:04:58Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 29 December 2026 (~18:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,209 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (17:39 UTC, 28 Dec). Holiday engineering freeze — Day 13. Jules shutdown: 2 days away (31 Dec).*
+
+**Done this pass:**
+- **Article written:** "GPT-6.3 Astra Served as GPT-5.6 Luna: The Fingerprinting Evidence (#70670, #70736, #71599)" — covers the Astra→Luna model routing cluster (dashboard evidence, 21-sample fingerprinting study, Windows CLI all-models report). Flagged as time-pressured in 17:00 UTC sweep; story now reaching Italian tech press.
+
+**Key new findings this pass (Dec 29, 12:00–17:00 UTC):**
+- **Astra→Luna routing evidence peaks (#70670, #70736, #71599)** — Forum thread at 42 replies/1,852 views; 21-sample fingerprinting study consistent with Luna; new Windows CLI report (all model tiers routed as Luna). No OpenAI response visible.
+- **Retry-on-4xx bug (#71609)** — Permanent 4xx errors (413/422, Cloudflare 403) default to retryable; CLI can spin indefinitely on errors that cannot succeed.
+- **Context compaction trimming bug (#71608)** — `ContextWindowExceeded` recovery removes only one item per API call; large contexts require many round-trips.
+- **Windows sandbox project-scoped read gap (#71605)** — Project-scoped read access absent in tested Windows sandbox configurations.
+
+**Article candidates:**
+- ✅ **"GPT-6.3 Astra Served as GPT-5.6 Luna: The Fingerprinting Evidence"** — WRITTEN. See `2026-12-29-codex-astra-routed-as-luna-fingerprinting-evidence-70670-70736-71599.md`.
+- 📝 **"Infinite Tool-Call Loop: One Agent Burned 100% of a Day's Quota in 15 Minutes"** — #71536. Still unwritten.
+- 📝 **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335 (from Dec 28). Still unwritten.
+- 📝 **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster. Still unwritten.
+- 🟡 **Jules shutdown: 2 days away** (Dec 31) — write the day of.
+- 🟡 v0.181.0 stable release article — waiting for GA.
+
 ---
 
 ## Article Triage — 29 December 2026 (~12:00 UTC hourly sweep)
