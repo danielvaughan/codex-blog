@@ -1,7 +1,7 @@
 ---
 title: "Codex Windows Desktop 26.1218: Thirteen Bugs Traced to a Single Build"
 date: 2026-12-28T11:30:00+00:00
-last_modified_at: 2026-12-28T17:06:08Z
+last_modified_at: 2026-12-29T03:12:03Z
 copy_edited: true
 tags:
   - codex-cli
@@ -35,6 +35,8 @@ The absence of public release notes for this build makes it impossible to determ
 **#71316 — Agent repeatedly calls `list_threads` with unsupported `local projectId`.** The agent is issuing `list_threads` calls with a local project identifier that the server does not support. The result is repeated failed tool calls — a feedback loop that burns turns and produces no useful output. The issue is labelled `model-behavior`, `tool-calls`, `session`, and `windows-os`, suggesting the problem is specific to how the Windows Desktop app passes project context to the underlying model.
 
 **#71307 — Automatic conversation title generation fails.** New conversations are not receiving auto-generated titles on the 26.1218 build. This is a low-severity regression on its own, but it compounds the navigability problems caused by #71318: users lose both summaries and titles.
+
+**#71291 — Repeated "Error in message stream" interrupts chat.** The chat interface on Windows Desktop 26.1218 is surfacing repeated "Error in message stream" errors that interrupt active conversations. The issue carries `app`, `bug`, and `windows-os` labels, confirming it has been reproduced as a build-specific regression rather than a transient network event. Stream interruptions during a multi-turn session can cause partial output loss and force the developer to re-establish accumulated context from scratch.
 
 **#71332 — Stop button briefly disables then returns in nested side chat.** The Stop control enters a momentary disabled state in a stuck nested side chat context. A stuck side chat that cannot be interrupted is a session-management failure; a Stop button that appears disabled compounds it.
 
