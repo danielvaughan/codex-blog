@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.164.0 Stable: /presets, Image Previews, Enterprise MCP GA, and Bedrock Default-On"
 date: 2026-10-23T08:00:00+00:00
-last_modified_at: 2026-12-29T21:04:58Z
+last_modified_at: 2026-12-30T03:12:05Z
 parent: "Articles"
 nav_order: 1200
 tags:

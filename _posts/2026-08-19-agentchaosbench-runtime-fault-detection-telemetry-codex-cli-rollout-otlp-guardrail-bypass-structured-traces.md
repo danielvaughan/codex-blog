@@ -1,7 +1,7 @@
 ---
 title: "AgentChaosBench: Why Runtime Fault Detection from Telemetry Remains Unsolved — and What It Means for Your Codex CLI Observability Stack"
 date: 2026-08-19T09:00:00+00:00
-last_modified_at: 2026-12-29T21:04:58Z
+last_modified_at: 2026-12-30T03:12:05Z
 tags: ["codex-cli", "observability", "fault-detection", "telemetry", "OTLP", "rollout-JSONL", "guardrail-bypass", "AgentChaosBench", "runtime-faults", "structured-traces"]
 ---
 

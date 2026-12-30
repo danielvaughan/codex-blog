@@ -1,7 +1,7 @@
 ---
 title: "Diagnosis Before Recovery: What DARC's Selective Self-Correction Means for Your Codex CLI Error-Handling Strategy"
 date: 2026-08-14T09:00:00+00:00
-last_modified_at: 2026-12-29T21:04:58Z
+last_modified_at: 2026-12-30T03:12:05Z
 tags: ["codex-cli", "self-correction", "error-recovery", "DARC", "PostToolUse", "hooks", "failure-taxonomy", "agent-reliability"]
 ---
 

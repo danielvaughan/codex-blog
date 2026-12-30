@@ -1,7 +1,7 @@
 ---
 title: "INTENT-AS-A-TOOL: Judge-Free Intent Signals for Intercepting Agentic Misalignment"
 date: 2026-08-29T09:00:00+00:00
-last_modified_at: 2026-12-29T21:04:58Z
+last_modified_at: 2026-12-30T03:12:05Z
 tags: ["agent-safety", "misalignment", "hooks", "pretooluse", "chain-of-thought", "intervention", "codex-cli"]
 ---
 

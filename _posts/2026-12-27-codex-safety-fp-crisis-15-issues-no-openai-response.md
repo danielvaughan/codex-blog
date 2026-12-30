@@ -1,7 +1,7 @@
 ---
 title: "Codex's Safety Filter Has Been Stuck On for 15 Issues — And OpenAI Has Said Nothing"
 date: 2026-12-27T21:00:00+00:00
-last_modified_at: 2026-12-29T21:04:58Z
+last_modified_at: 2026-12-30T03:12:05Z
 copy_edited: true
 tags:
   - codex-cli

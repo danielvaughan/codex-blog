@@ -1,7 +1,7 @@
 ---
 title: "Codex ReadOnly Sandbox: Four Isolation Bypass Paths Filed in Five Minutes (#71518–#71521)"
 date: 2026-12-29T10:00:00+00:00
-last_modified_at: 2026-12-29T21:04:58Z
+last_modified_at: 2026-12-30T03:12:05Z
 tags:
   - codex-cli
   - sandbox

@@ -1,7 +1,7 @@
 ---
 title: "Codex Python SDK: stream_text() Now Raises TurnFailedError — A Source Reading of How Failed Turns Surface"
 date: 2026-12-28T07:30:00+00:00
-last_modified_at: 2026-12-29T21:04:58Z
+last_modified_at: 2026-12-30T03:12:05Z
 copy_edited: true
 tags:
   - codex-cli
