@@ -1,7 +1,7 @@
 ---
 title: "The Model Providers Panel Sets a Default for New Chats. It Does Not Route Tasks"
 date: 2026-12-01T09:00:00+00:00
-last_modified_at: 2026-12-30T07:08:20Z
+last_modified_at: 2026-12-30T09:06:08Z
 tags:
   - codex-cli
   - model-providers

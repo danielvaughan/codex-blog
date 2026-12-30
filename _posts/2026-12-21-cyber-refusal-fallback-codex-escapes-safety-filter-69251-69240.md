@@ -1,7 +1,7 @@
 ---
 title: "Cyber Refusal Fallback: How Codex Now Escapes Its Own Safety Filter"
 date: 2026-12-21T14:00:00+00:00
-last_modified_at: 2026-12-30T07:08:20Z
+last_modified_at: 2026-12-30T09:06:08Z
 tags:
   - codex-cli
   - safety

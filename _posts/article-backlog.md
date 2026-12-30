@@ -1,10 +1,35 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-30T07:08:20Z
+last_modified_at: 2026-12-30T09:06:08Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 30 December 2026 (~10:30 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,212 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (17:39 UTC, 28 Dec). Holiday engineering freeze — Day 14. Jules shutdown: 1 day away (31 Dec).*
+
+**Done this pass:**
+- **Article written:** "207 Identical Tool Calls, 36 Million Tokens, 15 Minutes: The Infinite Loop That Emptied a Plus Account (#71536)" — foreground agent tool-call loop on Windows Desktop; same call returned own function definition 207 times; 36.85M tokens in 12 min; 100% quota burned. See `2026-12-30-codex-infinite-tool-call-loop-100-percent-quota-15-minutes-71536.md`.
+- **Changelog updated:** Dec 30 ~10:30 UTC sweep added — alpha.34 holds (40h+), Astra multi-platform fingerprint (#71738), Sol quota burn (#71731), Windows Defender FP cluster (#71734, #71737), Cloud Docker disk exhaustion (#71736), Windows sandbox junction regression (#71739).
+
+**New issues since 09:30 UTC (#71731–#71739, 9 opened):**
+- **Astra routing (#71738)** — GPT-6.3 Astra silently served as Luna on macOS + Windows; 3x independent fingerprint tests all return Luna. Cluster 10+ days old with zero OpenAI response.
+- **Sol quota burn (#71731)** — Plus subscriber; 10% quota per commit prompt, 40% per 3D feature build on GPT-6.2 Sol Medium. Extends Dec 29–30 quota cluster.
+- **Windows Defender FP (#71737, #71734)** — Cluster adds two more entries; finance workflow halted.
+- **Cloud Docker disk (#71736)** — Supabase PostgreSQL 17 image exceeds vfs layer budget in Cloud sandbox.
+- **Windows sandbox junction (#71739)** — Directory junction creation denied in sandbox while passing outside.
+
+**Article candidates (still pending):**
+- 📝 **"Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring"** — #71691 and six predecessors. Recurring Cloud 403 cluster worth documenting.
+- 📝 **"Local Compaction Drops Your Message If the Previous One Starts With the Summary Header (#71666)"** — data-loss class bug, specific and reproducible-sounding.
+- 📝 **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335. Still unwritten.
+- 📝 **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster overview.
+- 🟡 **Jules shutdown: 1 day away** (Dec 31) — write the day of.
+- 🟡 v0.181.0 stable release article — waiting for GA.
+
 ---
 
 ## Article Triage — 30 December 2026 (~05:00 UTC morning sweep)
