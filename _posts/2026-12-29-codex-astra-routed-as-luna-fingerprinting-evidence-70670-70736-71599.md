@@ -1,7 +1,7 @@
 ---
 title: "GPT-6.3 Astra Served as GPT-5.6 Luna: The Fingerprinting Evidence (#70670, #70736, #71599)"
 date: 2026-12-29T18:00:00+00:00
-last_modified_at: 2026-12-30T10:24:55Z
+last_modified_at: 2026-12-30T11:37:03Z
 copy_edited: true
 tags:
   - codex-cli
@@ -25,7 +25,7 @@ A cluster of GitHub issues and OpenAI forum threads, active since late November 
 
 ## What is being reported
 
-The core claim is that requests to Codex — made by Pro subscribers paying $200/month — that are supposed to use GPT-6.3 Astra are instead being served by GPT-5.6 Luna, without disclosure and without any reduction in cost. Users are not making a performance complaint; they are alleging misbilling and silent model substitution.
+The core claim is that requests to Codex — made by Pro subscribers paying \$200/month — that are supposed to use GPT-6.3 Astra are instead being served by GPT-5.6 Luna, without disclosure and without any reduction in cost. Users are not making a performance complaint; they are alleging misbilling and silent model substitution.
 
 The two signals that make this unusually credible are:
 1. **The OpenAI usage dashboard** — an OpenAI-controlled interface — shows Luna token consumption against accounts that selected Astra.
@@ -61,7 +61,7 @@ If confirmed, this widens the scope from "Astra subscribers being downgraded" to
 
 A second forum thread, [Case 24381655](https://community.openai.com/t/gpt-6-3-astra-in-codex-appears-to-be-served-by-gpt-5-6-luna-case-24381655/1450468), was active at 15:26 UTC on 29 December. Its Luna claim is based on **answer style** — the reporter observed that responses felt less capable than expected from Astra. This is a subjective signal. Without dashboard evidence or a fingerprinting study, it cannot be treated as confirmatory. It is included here for completeness but should not be cited as independent evidence.
 
-Similarly, the guardrail overreach and quality degradation forum threads filed today ([Guardrails bad experience](https://community.openai.com/t/guardrails-bad-experience/1451151), [Severe degradation — Pro $200](https://community.openai.com/t/gpt-6-3-astra-severe-performance-degradation-pro-200-case-24361176/1451089), [Normal on Dec 27, degraded on Dec 29](https://community.openai.com/t/same-prompts-same-settings-normal-on-dec-27-severely-degraded-on-dec-29-pro-gpt-6-3-astra/1451084)) describe a related but distinct problem: Astra quality varying day-to-day. These may reflect the same underlying routing issue, or they may be a separate capacity-related degradation. They are not evidence of silent model substitution without dashboard or fingerprinting support.
+Similarly, the guardrail overreach and quality degradation forum threads filed today ([Guardrails bad experience](https://community.openai.com/t/guardrails-bad-experience/1451151), [Severe degradation — Pro \$200](https://community.openai.com/t/gpt-6-3-astra-severe-performance-degradation-pro-200-case-24361176/1451089), [Normal on Dec 27, degraded on Dec 29](https://community.openai.com/t/same-prompts-same-settings-normal-on-dec-27-severely-degraded-on-dec-29-pro-gpt-6-3-astra/1451084)) describe a related but distinct problem: Astra quality varying day-to-day. These may reflect the same underlying routing issue, or they may be a separate capacity-related degradation. They are not evidence of silent model substitution without dashboard or fingerprinting support.
 
 ---
 

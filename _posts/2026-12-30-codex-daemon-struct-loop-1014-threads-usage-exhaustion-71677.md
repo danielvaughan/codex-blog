@@ -1,7 +1,7 @@
 ---
 title: "1,014 Threads in 70 Minutes: The Daemon Struct Loop That Drained a Plus Account (#71677)"
 date: 2026-12-30T05:00:00+00:00
-last_modified_at: 2026-12-30T10:24:55Z
+last_modified_at: 2026-12-30T11:37:03Z
 tags:
   - codex-cli
   - quota
@@ -44,7 +44,7 @@ AND ts < strftime('%s','2026-12-29 21:00:00');
 
 Result:
 
-```
+```text
 events  threads  processes  start_utc            end_utc
 ------  -------  ---------  -------------------  -------------------
 1014    1014     1          2026-12-29 19:42:51  2026-12-29 20:53:24

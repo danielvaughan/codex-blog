@@ -1,7 +1,7 @@
 ---
 title: "Codex Flooded TCC with 1.4 Million Requests and Triggered a Kernel Panic — When ~/.codex Lives on an External Drive (#71669)"
 date: 2026-12-30T05:15:00+00:00
-last_modified_at: 2026-12-30T10:24:55Z
+last_modified_at: 2026-12-30T11:37:03Z
 tags:
   - codex-cli
   - macos
@@ -36,7 +36,7 @@ The motivation is mundane: internal disk space was low, so the user moved `.code
 
 The kernel log from 03:00 to 06:29 local time contained 1,401,407 lines of the form:
 
-```
+```text
 kernel: (Sandbox) watchdog expired for approval entry <n> (kTCCServiceSystemPolicyRemovableVolumes, pid <codex pid>)
 ```
 

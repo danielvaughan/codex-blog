@@ -1,7 +1,7 @@
 ---
 title: "207 Identical Tool Calls, 36 Million Tokens, 15 Minutes: The Infinite Loop That Emptied a Plus Account (#71536)"
 date: 2026-12-30T10:30:00+00:00
-last_modified_at: 2026-12-30T10:24:55Z
+last_modified_at: 2026-12-30T11:37:03Z
 tags:
   - codex-cli
   - quota
@@ -30,7 +30,7 @@ A Codex Desktop user on Windows filed issue #71536 on 29 December 2026 with a de
 
 The reporter was running Codex Desktop on Windows under ChatGPT Plus, using the GPT-6.3 Astra model, when they resumed a long-running session. The agent entered a loop in which it repeatedly evaluated the same expression:
 
-```
+```text
 text(load('cmd'))
 ```
 
