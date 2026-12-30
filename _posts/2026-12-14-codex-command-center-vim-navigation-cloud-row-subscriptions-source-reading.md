@@ -1,7 +1,7 @@
 ---
 title: "Codex Command Center: Vim Navigation and Visible-Row Cloud Subscriptions, What Two Pull Requests Change"
 date: 2026-12-14T09:00:00+00:00
-last_modified_at: 2026-12-30T03:12:05Z
+last_modified_at: 2026-12-30T05:12:34Z
 tags:
   - codex-cli
   - command-center

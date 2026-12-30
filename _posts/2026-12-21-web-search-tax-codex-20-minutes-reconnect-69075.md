@@ -1,7 +1,7 @@
 ---
 title: "The Web Search Tax: Why Codex Takes 20 Minutes to Recover"
 date: 2026-12-21T15:00:00+00:00
-last_modified_at: 2026-12-30T03:12:05Z
+last_modified_at: 2026-12-30T05:12:34Z
 tags:
   - codex-cli
   - web-search

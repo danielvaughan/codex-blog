@@ -5,7 +5,7 @@ timestamp: 2026-06-14T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-14-workspace-agents-credit-pricing-july-2026-codex-cli-budget-preparation-cost-optimisation"
 tags: ["codex-cli", "workspace-agents", "pricing", "credits", "cost-optimisation", "enterprise", "budget"]
 date: 2026-06-14T09:00:00+00:00
-last_modified_at: 2026-12-30T03:12:05Z
+last_modified_at: 2026-12-30T05:12:34Z
 ---
 # Workspace Agents Credit Pricing Starts July 6: A Codex CLI Practitioner's Budget Preparation Guide
 

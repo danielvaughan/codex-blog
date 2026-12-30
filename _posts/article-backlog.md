@@ -1,10 +1,41 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-30T03:12:05Z
+last_modified_at: 2026-12-30T05:12:34Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 30 December 2026 (~05:00 UTC morning sweep)
+
+*Automated hourly KB review (Andy). Library: 2,210 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (17:39 UTC, 28 Dec). Holiday engineering freeze — Day 14. Jules shutdown: 1 day away (31 Dec).*
+
+**Done this pass:**
+- **Article written:** "1,014 Threads in 70 Minutes: The Daemon Struct Loop That Drained a Plus Account (#71677)" — CLI daemon creates 1,014 `temporary-structured` threads in 70 minutes via SQLite-verified diagnostic, usage-limit errors ignored, 158.5% CPU; companion to the Dec 29 tool-call loop (#71536). See `2026-12-30-codex-daemon-struct-loop-1014-threads-usage-exhaustion-71677.md`.
+- **Article written:** "Codex Flooded TCC with 1.4 Million Requests and Triggered a Kernel Panic — When ~/.codex Lives on an External Drive (#71669)" — macOS-specific: symlinked `.codex` on external volume floods TCC at 110 req/s, fills Tokio blocking pool to 512, kernel panic in `tccd`. See `2026-12-30-codex-macos-tcc-flood-kernel-panic-external-volume-71669.md`.
+
+**Key new findings this pass (Dec 29 18:00 UTC → Dec 30 05:00 UTC, ~30 new issues):**
+- **Daemon struct loop burns quota + CPU (#71677)** — 1,014 `temporary-structured` daemon threads in 70 min; `usage_limit_exceeded` errors did not stop new requests; workaround: `--no-daemon`. Filed 02:52 UTC Dec 30. Extends the quota-burn cluster with a third distinct loop mechanism.
+- **macOS TCC flood → kernel panic (#71669)** — `~/.codex` on external volume causes codex to generate 1.4M TCC approval requests (110/s, 3.5+ hrs); 512 Tokio threads stalled; `tccd` kernel panic. Filed 01:36 UTC Dec 30.
+- **Codex Cloud 403 "not authorized" (#71691)** — Fresh Cloud 403 for personal Pro 100 accounts as of ~04:55 UTC Dec 30. Recurs: same as #61474, #68245, #66894, #68208. Status page shows no incident. Filed 05:07 UTC Dec 30.
+- **Windows Skydive voice session silent reset (#71687)** — Active voice session silently resets and pauses multiple tasks while `Skydive.exe` stays running. Dec 30, 04:55 UTC.
+- **iOS Remote: outdated projects from host (#71688)** — iPhone shows stale project list from Windows host. Dec 30, 04:58 UTC.
+- **macOS skills visible but cannot load (#71685)** — Locally installed skills visible in ChatGPT settings but fail to load even when explicitly selected. Dec 30, 04:27 UTC.
+- **App-server resumes paused messages after turn revert (#71667)** — Queue messages resumed after their context turn is reverted. Dec 30, 01:10 UTC.
+- **Local compaction drops second user message (#71666)** — When first message starts with exact compaction summary header, the second user input is silently dropped. Dec 30, 00:42 UTC. Data-loss class.
+- **Windows startup crash via Skydive shortcut (#71671)** — Desktop crashes at startup in `windows-account.node` when Skydive Start menu shortcut exists. Extends the Dec 18 build cluster.
+- **TUI F3 search slow on deep history (#71674)** — F3 takes ~4 seconds to reach early messages in a 1,000-turn thread. Dec 30, 02:39 UTC.
+
+**Article candidates:**
+- 📝 **"Infinite Tool-Call Loop: One Agent Burned 100% of a Day's Quota in 15 Minutes"** — #71536 (Dec 29). Companion to the new #71677 article. Good standalone piece; can reference the daemon loop article.
+- 📝 **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335. Still unwritten.
+- 📝 **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster. Still unwritten.
+- 📝 **"Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring"** — #71691 and its six predecessors. Recurring Cloud 403 cluster worth documenting.
+- 📝 **"Local Compaction Drops Your Message If the Previous One Starts With the Summary Header (#71666)"** — data-loss class bug, specific and reproducible-sounding.
+- 🟡 **Jules shutdown: 1 day away** (Dec 31) — write the day of.
+- 🟡 v0.181.0 stable release article — waiting for GA.
+
 ---
 
 ## Article Triage — 29 December 2026 (~18:00 UTC hourly sweep)
