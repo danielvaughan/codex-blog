@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.177.0 Stable: Plugin Search, Conversation Switching, Vim Counts, and OTel Gateway"
 date: 2026-12-11T01:00:00+00:00
-last_modified_at: 2026-12-30T09:06:08Z
+last_modified_at: 2026-12-30T10:05:53Z
 tags:
   - codex-cli
   - v0.177.0

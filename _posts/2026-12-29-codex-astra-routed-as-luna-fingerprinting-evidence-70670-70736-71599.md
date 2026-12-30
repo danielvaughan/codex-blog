@@ -1,7 +1,8 @@
 ---
 title: "GPT-6.3 Astra Served as GPT-5.6 Luna: The Fingerprinting Evidence (#70670, #70736, #71599)"
 date: 2026-12-29T18:00:00+00:00
-last_modified_at: 2026-12-30T09:06:08Z
+last_modified_at: 2026-12-30T10:05:53Z
+copy_edited: true
 tags:
   - codex-cli
   - astra
@@ -50,7 +51,7 @@ Across all 21 samples, the response pattern matched Luna rather than Astra. The 
 
 ### #71599 — Windows CLI, all models routed as Luna
 
-Filed 15:57 UTC on 29 December. Title: "All models on my account being routed as Luna 5.6". The reporter is using the Windows CLI build, not the web interface, which separates this from any browser-side routing logic. The claim extends beyond Astra — Sol and Terra are also reportedly returning Luna-style responses.
+Filed 15:57 UTC on 29 December. Title: "All models on my account being routed as Luna 5.6". The reporter was using the Windows CLI build, not the web interface, which separates this from any browser-side routing logic. The claim extends beyond Astra — Sol and Terra are also reportedly returning Luna-style responses.
 
 If confirmed, this widens the scope from "Astra subscribers being downgraded" to "Luna being used as a universal fallback across all model tiers on some accounts."
 
@@ -71,7 +72,7 @@ A user reporting that "Astra feels slower today" is a support ticket. A user rep
 - A performance complaint can be addressed with an acknowledgement and an engineering investigation.
 - A billing dispute, if the dashboard evidence is accurate, implies that Pro subscribers have been charged Astra rates while receiving Luna service — without consent or disclosure.
 
-The story has reached Italian tech press as of the 17:00 UTC sweep, suggesting the coverage is widening beyond the English-language developer community. No OpenAI statement or issue response was visible across any of the referenced threads or issues as of the sweep time.
+The story has reached the Italian tech press as of the 17:00 UTC sweep, suggesting the coverage is widening beyond the English-language developer community. No OpenAI statement or issue response was visible across any of the referenced threads or issues as of the sweep time.
 
 ---
 
