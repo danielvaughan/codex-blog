@@ -1,7 +1,7 @@
 ---
 title: "Codex Cloud Workspace Instability: Day 2 — HTTP 403, Offline Environments, and No Recovery Path"
 date: 2026-12-28T11:00:00+00:00
-last_modified_at: 2026-12-30T10:05:53Z
+last_modified_at: 2026-12-30T10:24:55Z
 copy_edited: true
 tags:
   - codex-cli

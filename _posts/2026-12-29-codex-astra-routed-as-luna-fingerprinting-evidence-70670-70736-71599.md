@@ -1,7 +1,7 @@
 ---
 title: "GPT-6.3 Astra Served as GPT-5.6 Luna: The Fingerprinting Evidence (#70670, #70736, #71599)"
 date: 2026-12-29T18:00:00+00:00
-last_modified_at: 2026-12-30T10:05:53Z
+last_modified_at: 2026-12-30T10:24:55Z
 copy_edited: true
 tags:
   - codex-cli
