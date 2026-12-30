@@ -2,7 +2,7 @@
 title: "Effective Prompting Strategies for Codex CLI"
 description: "Based on official OpenAI documentation, community discussion, and developer best practices. Published 2026-03-26."
 date: 2026-03-26T09:00:00+00:00
-last_modified_at: 2026-12-30T21:08:02Z
+last_modified_at: 2026-12-30T23:05:18Z
 tags:
   - workflow-patterns
   - prompting

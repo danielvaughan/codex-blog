@@ -1,11 +1,18 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-30T21:08:02Z
+last_modified_at: 2026-12-30T23:05:18Z
 tags:
   - backlog
   - planning
 ---
+
+## Article Triage — 30 December 2026 (~23:00 UTC late sweep)
+
+*Automated hourly KB review (Andy). Library: 2,210 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 50h+ gap). Holiday engineering freeze — Day 14. Jules shutdown: tomorrow (Dec 31).*
+
+**Done this pass:**
+- **Article written:** "Persisted reasoning.effort Blocks Astra Session Recovery: A SQLite State Bug (#71781)" — `reasoning_effort: none` persisted to `state_5.sqlite` on Astra session; irrecoverable via restart, effort-override, or model-switch; validation fix proposed. See `2026-12-30-codex-astra-session-recovery-blocked-invalid-reasoning-effort-sqlite-71781.md`.
 
 ## Article Triage — 30 December 2026 (~21:00 UTC evening sweep)
 
@@ -18,14 +25,14 @@ tags:
 **New issues this pass (#71740–#71821+, since ~10:30 UTC):**
 - **#71794** — 46-second Sol Medium run exhausted 5-hour allowance (shared-limit blind spot). **Article written.**
 - **#71821** — Usage meter dropped 40 pp in 20 minutes of light research questions.
-- **#71781** — Persisted `configuration_update` with invalid `reasoning_effort: none` in `state_5.sqlite` blocks GPT-6.3 Astra session recovery even when user overrides effort on resume.
+- **#71781** — Persisted `configuration_update` with invalid `reasoning_effort: none` in `state_5.sqlite` blocks GPT-6.3 Astra session recovery even when user overrides effort on resume. **Article written (late sweep).**
 - **#71776** — Broad reliability/transparency/accountability meta-issue filed by paying user.
 - **#71745** — Windows Dots: thread list/send hangs after quota restore.
 - **#71724** — Windows: Codex acknowledges delegated work and ends turn before any tool call fires (78 tool calls in 22 min).
 - **#71694** — Agent-generated file previews fail on Windows, macOS, iOS but work on web.
 
 **Article candidates (pending):**
-- **NEW** "Persisted reasoning.effort Blocks Astra Session Recovery: A SQLite State Bug (#71781)" — config stored as `none` invalid for Astra; session unrecoverable via restart or model-override; regression test suggestion. Well-scoped, technically specific.
+- ~~**NEW** "Persisted reasoning.effort Blocks Astra Session Recovery: A SQLite State Bug (#71781)"~~ — **Written (late sweep).**
 - **NEW** "Jules Is Gone: What Codex Gains When the Last Agentic Competitor Exits" — write day-of (Dec 31).
 - "Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring" — #71691 and six predecessors. Still unwritten.
 - "Local Compaction Drops Your Message If the Previous One Starts With the Summary Header (#71666)" — data-loss class bug.

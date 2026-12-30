@@ -3,7 +3,7 @@ title: "WebMCP Brings Model Context Protocol Into the Browser Itself"
 parent: "Articles"
 nav_order: 1184
 date: 2026-10-15T00:00:00+00:00
-last_modified_at: 2026-12-30T21:08:02Z
+last_modified_at: 2026-12-30T23:05:18Z
 tags:
   - webmcp
   - browser

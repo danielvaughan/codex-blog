@@ -1,7 +1,7 @@
 ---
 title: "Silent Data Loss: The fs/copy Truncation Bug When Source and Destination Are the Same File"
 date: 2026-12-21T22:00:00+00:00
-last_modified_at: 2026-12-30T21:08:02Z
+last_modified_at: 2026-12-30T23:05:18Z
 tags:
   - codex-cli
   - app-server
