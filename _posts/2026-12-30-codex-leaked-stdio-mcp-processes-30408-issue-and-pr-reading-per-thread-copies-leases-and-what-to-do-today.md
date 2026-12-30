@@ -1,7 +1,7 @@
 ---
 title: "Leaked stdio MCP Processes in Codex (#30408): Per-Thread Copies, Six Months of Reports, and the Fixes That Have Landed"
 date: 2026-12-30T09:00:00+00:00
-last_modified_at: 2026-12-30T11:37:03Z
+last_modified_at: 2026-12-30T19:04:30Z
 tags:
   - codex-cli
   - mcp
@@ -13,6 +13,11 @@ tags:
   - plugins
   - source-reading
 copy_edited: true
+rating: 3.8
+depth: 4
+originality: 3
+accuracy: 4
+substack: 4
 ---
 # Leaked stdio MCP Processes in Codex (#30408): Per-Thread Copies, Six Months of Reports, and the Fixes That Have Landed
 

@@ -5,7 +5,7 @@ timestamp: 2026-06-06T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-06-codex-cli-remote-control-mobile-pairing-app-server-v2-remodex"
 tags: ["codex-cli", "remote-control", "mobile-pairing", "app-server", "remodex", "security", "e2e-encryption"]
 date: 2026-06-06T09:00:00+00:00
-last_modified_at: 2026-12-30T11:37:03Z
+last_modified_at: 2026-12-30T19:04:30Z
 ---
 # Codex CLI Remote Control and Mobile Pairing: App-Server v2 RPCs, ChatGPT Mobile, and the Remodex Ecosystem
 
