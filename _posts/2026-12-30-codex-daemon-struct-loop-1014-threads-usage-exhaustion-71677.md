@@ -1,7 +1,7 @@
 ---
 title: "1,014 Threads in 70 Minutes: The Daemon Struct Loop That Drained a Plus Account (#71677)"
 date: 2026-12-30T05:00:00+00:00
-last_modified_at: 2026-12-30T05:12:34Z
+last_modified_at: 2026-12-30T07:05:22Z
 tags:
   - codex-cli
   - quota
@@ -12,6 +12,11 @@ tags:
   - v0.181.0
   - v0.180.0
 copy_edited: true
+rating: 3.8
+depth: 4
+originality: 3
+accuracy: 4
+substack: 4
 ---
 # 1,014 Threads in 70 Minutes: The Daemon Struct Loop That Drained a Plus Account (#71677)
 

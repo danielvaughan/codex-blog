@@ -1,7 +1,7 @@
 ---
 title: "Four False Positives in Two Hours: The Codex Safety FP Cluster Escalates Again"
 date: 2026-12-21T21:30:00+00:00
-last_modified_at: 2026-12-30T05:12:34Z
+last_modified_at: 2026-12-30T07:05:22Z
 tags:
   - codex-cli
   - safety
