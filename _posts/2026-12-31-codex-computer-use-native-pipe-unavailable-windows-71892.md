@@ -1,7 +1,7 @@
 ---
 title: "Computer Use Native Pipe Unavailable on Windows: os error 2 After 26.1218 (#71892)"
 date: 2026-12-31T11:00:00+00:00
-last_modified_at: 2026-12-31T19:03:33Z
+last_modified_at: 2026-12-31T21:05:29Z
 tags:
   - codex-cli
   - windows

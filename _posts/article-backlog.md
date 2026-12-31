@@ -1,10 +1,23 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-31T19:03:33Z
+last_modified_at: 2026-12-31T21:05:29Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 31 December 2026 (~19:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,226 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 122h+ gap). Holiday engineering freeze — Day 15. Jules shutdown: today.*
+
+**Done this pass:**
+- **Article written:** "Codex Desktop Sends Workspace Diffs to OpenAI Even When Analytics and Training Are Disabled (#71902, #71941)" — two independent reports (Windows + macOS) from different audits (NeHumorist/codex-local-audit + Project Airglow) identify `codex_turn_diff_event` transmitting raw workspace diffs despite analytics and training opt-outs; time-pressured, no OpenAI response; includes how-to-check-egress section. See `2026-12-31-codex-desktop-sends-workspace-diffs-analytics-disabled-71902-71941.md`.
+- **Article written:** "Five Sandbox and Exec-Policy Bypass Vulnerabilities Filed Simultaneously Against Codex Commit cfbdbdcc (#71923–#71927)" — single reporter filed five source-reading security reports at 12:27 UTC: `ForcedRm` bypass via `sudo`/builtins (#71927), NAT64 IPv4-denylist bypass (#71924), deny-read glob intersection and `network=false` merge erasure (#71925), exec-policy fingerprint omits network/host-executables (#71926), `apply_patch` sentinel mis-prepend (#71923); adds to unpatched Dec 29 cluster. See `2026-12-31-codex-sandbox-exec-policy-bypass-five-vulnerabilities-71923-71927.md`.
+
+**Article candidates (still pending):**
+- **v0.181.0 stable release article** — waiting for GA.
+
 ---
 
 ## Article Triage — 31 December 2026 (~18:00 UTC hourly sweep)
