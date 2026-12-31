@@ -1,10 +1,24 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-31T13:04:58Z
+last_modified_at: 2026-12-31T15:06:36Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 31 December 2026 (~16:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,219 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 118h+ gap). Holiday engineering freeze — Day 15. Jules shutdown: today.*
+
+**Done this pass:**
+- **Article written:** "Sol and Astra Both Flagged on the Same Morning: The Dual Regression That Opened the Last Week of 2026 (#71334, #71335)" — #71334 (Sol quality regression after Astra release) and #71335 (Astra routing mismatch persisting after Christmas) filed 25 minutes apart on first working Monday post-holiday; dual degradation consistent with capacity reallocation during Astra promotion; no incident acknowledged by OpenAI. See `2026-12-28-codex-sol-astra-both-flagged-same-morning-71334-71335.md`.
+- **Article written:** "Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring (#71691)" — #71691 (04:55 UTC Dec 30, Pro 100 account "not authorized") extends a cluster of six predecessor issues (#61474, #68245, #66894, #68208, #71290); 403 distinct from 502 — backend reachable but authorization denied; recurs unpredictably across accounts and tiers; no status page entry for any instance. See `2026-12-30-codex-cloud-403-account-authorization-failure-recurring-71691.md`.
+
+**Article candidates (still pending):**
+- **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster overview article (macro view across all mechanisms). Long overdue; multiple individual articles written, macro synthesis still missing.
+- **v0.181.0 stable release article** — waiting for GA.
+
 ---
 
 ## Article Triage — 31 December 2026 (~12:00 UTC hourly sweep)
