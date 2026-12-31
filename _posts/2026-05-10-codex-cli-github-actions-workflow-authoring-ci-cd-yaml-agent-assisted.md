@@ -6,7 +6,7 @@ timestamp: 2026-05-10T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-10-codex-cli-github-actions-workflow-authoring-ci-cd-yaml-agent-assisted"
 tags: ["codex-cli", "github-actions", "ci-cd", "workflow-yaml", "automation", "devops"]
 date: 2026-05-10T09:00:00+00:00
-last_modified_at: 2026-12-31T10:25:20Z
+last_modified_at: 2026-12-31T11:05:32Z
 ---
 # Codex CLI for GitHub Actions Workflow Authoring: Agent-Assisted CI/CD Configuration, Failure Diagnosis, and Pipeline Optimisation
 

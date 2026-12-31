@@ -6,7 +6,7 @@ timestamp: 2026-04-24T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-24-codex-cli-polyglot-codebases-multi-language-agents-md-configuration"
 tags: ["codex-cli", "agents-md", "polyglot", "monorepo", "configuration", "multi-language", "enterprise", "workflow"]
 date: 2026-04-24T09:00:00+00:00
-last_modified_at: 2026-12-31T10:25:20Z
+last_modified_at: 2026-12-31T11:05:32Z
 ---
 # Codex CLI for Polyglot Codebases: Hierarchical AGENTS.md, Per-Directory Config, and Multi-Language Workflow Patterns
 

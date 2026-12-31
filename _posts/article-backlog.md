@@ -1,10 +1,26 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-31T10:25:20Z
+last_modified_at: 2026-12-31T11:05:32Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 31 December 2026 (~10:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,215 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 92h+ gap). Holiday engineering freeze — Day 15. Jules shutdown: today.*
+
+**Done this pass:**
+- **Article written:** "spawn_agent Silently Overrides Model and Reasoning Effort When agent_type Is Omitted (#71899)" — parent orchestrator passes explicit `model` and `reasoning_effort`; default role in `agents/default.toml` silently wins; child runs heavier model at higher reasoning cost with no warning; `child_config.rs` identified as root site; proposed fix: defaults as fallbacks only. See `2026-12-31-codex-spawn-agent-silent-config-override-model-reasoning-effort-71899.md`.
+
+**Article candidates (pending this pass):**
+- **"Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring"** — #71691 and six predecessors.
+- **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335.
+- **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster overview.
+- **"Idle Dots Task Burns 31 Points of Weekly Allowance Overnight (#71858)"** — could bundle into quota-burn cluster article.
+- **"Computer Use Native Pipe Unavailable on Windows After 26.1218 (#71892)"** — `failed to connect native pipe: The system cannot find the file specified. (os error 2)`; pro subscription; no workaround confirmed.
+
 ---
 
 ## Article Triage — 31 December 2026 (~07:30 UTC hourly sweep)
