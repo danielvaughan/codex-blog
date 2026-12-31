@@ -1,7 +1,7 @@
 ---
 title: "Delegation Acknowledged, Nothing Executed: Codex Desktop for Windows Drops Tool Calls on Recipient Chats (#71724)"
 date: 2026-12-31T01:00:00+00:00
-last_modified_at: 2026-12-31T10:09:27Z
+last_modified_at: 2026-12-31T10:25:20Z
 tags:
   - codex-cli
   - windows
