@@ -1,7 +1,7 @@
 ---
 title: "The Levels of Agentic Engineering: Why Tool Accumulation Is Not Progress"
 date: 2026-11-19T00:00:00+00:00
-last_modified_at: 2026-12-31T03:11:23Z
+last_modified_at: 2026-12-31T07:06:26Z
 tags:
   - agentic-engineering
   - maturity-model

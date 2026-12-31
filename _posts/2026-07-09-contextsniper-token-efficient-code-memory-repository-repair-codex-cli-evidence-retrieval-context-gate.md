@@ -1,7 +1,7 @@
 ---
 title: "ContextSniper and the Evidence Packet Pattern: Why 51 per cent Token Savings Don't Cost Resolution Rate — and How to Wire Equivalent Retrieval into Codex CLI"
 date: 2026-07-09T09:00:00+00:00
-last_modified_at: 2026-12-31T03:11:23Z
+last_modified_at: 2026-12-31T07:06:26Z
 tags: ["codex-cli", "context-management", "token-efficiency", "code-repair", "ICML-2026", "ContextSniper", "evidence-retrieval", "SWE-bench"]
 ---
 

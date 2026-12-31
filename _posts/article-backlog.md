@@ -1,10 +1,35 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-31T03:11:23Z
+last_modified_at: 2026-12-31T07:06:26Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 31 December 2026 (~07:30 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,217 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 61h+ gap). Holiday engineering freeze — Day 15. Jules shutdown: today.*
+
+**Done this pass:**
+- **Article written:** "Silent Data Loss: Local Compaction Drops Your Second Message When the First Starts With the Summary Header (#71666)" — two-part user turn silently loses second input if first begins with exact 400-byte summary header; root cause in `compact.rs` `is_summary_message()` false positive; data-loss class with no visible error; fix: use `content_item_kinds` metadata over prefix matching. See `2026-12-31-codex-local-compaction-drops-second-user-message-summary-header-71666.md`.
+
+**New issues since Dec 30 ~23:00 UTC (#71853–#71866+):**
+- **#71858** — Plus user: 31-point weekly allowance drop (81% → 50%) while only an idle Dots task awaited website sign-in overnight (3.5 hrs, 01:02–04:38 KST). ~0.36M local tokens; unexplained shared-allowance burn. Extends quota-burn cluster.
+- **#71857** — Linux sandbox creates files and directories for permission enforcement — unexpected side effect of sandbox isolation model.
+- **#71863** — Enhancement request: let users enforce a response language for Codex progress updates, questions, and replies.
+- **#71855** — Authentication design promise broken; user paused installation pending clarification.
+- **#71853** — Suspected cybersecurity false positive during authorised QA testing on Windows (extends Windows Defender FP cluster).
+- **#71696** — Account-level silent routing persists between model versions after quota reset (extends Astra routing cluster).
+
+**Article candidates (pending):**
+- ~~**"Local Compaction Drops Your Message If the Previous One Starts With the Summary Header (#71666)"**~~ — **Written this sweep.**
+- **"Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring"** — #71691 and six predecessors. Recurring Cloud 403 cluster, still unwritten.
+- **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335. Still unwritten.
+- **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster overview. Still unwritten.
+- **NEW** "Idle Dots Task Burns 31 Points of Weekly Allowance Overnight (#71858)" — shared-allowance mystery drain; could be bundled into the quota-burn cluster article instead.
+- v0.181.0 stable release article — waiting for GA.
+
 ---
 
 ## Article Triage — 30 December 2026 (~23:00 UTC late sweep)

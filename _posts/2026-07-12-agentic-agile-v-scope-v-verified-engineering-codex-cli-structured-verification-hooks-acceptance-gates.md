@@ -1,7 +1,7 @@
 ---
 title: "Agentic Agile-V and the SCOPE-V Loop: Moving from Vibe Coding to Verified Engineering with Codex CLI"
 date: 2026-07-12T09:00:00+00:00
-last_modified_at: 2026-12-31T03:11:23Z
+last_modified_at: 2026-12-31T07:06:26Z
 tags: ["codex-cli", "agentic-agile-v", "scope-v", "verified-engineering", "process-control", "hooks", "AGENTS.md", "approval-modes", "acceptance-criteria"]
 ---
 
