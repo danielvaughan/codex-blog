@@ -6,7 +6,7 @@ timestamp: 2026-04-25T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-04-25-codex-go-sdk-ecosystem-embedding-agents-in-go-applications"
 tags: ["codex-cli", "go-sdk", "golang", "agent-orchestration", "app-server", "json-rpc", "embedding", "sdk"]
 date: 2026-04-25T09:00:00+00:00
-last_modified_at: 2026-12-31T01:07:19Z
+last_modified_at: 2026-12-31T03:03:15Z
 ---
 # The Codex Go SDK Ecosystem: Embedding Coding Agents in Go Applications
 

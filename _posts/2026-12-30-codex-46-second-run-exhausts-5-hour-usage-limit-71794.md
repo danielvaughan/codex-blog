@@ -1,7 +1,7 @@
 ---
 title: "46 Seconds to Zero: How a Single GPT-6 Sol Medium Task Consumed an Entire 5-Hour Usage Allowance (#71794)"
 date: 2026-12-30T21:00:00+00:00
-last_modified_at: 2026-12-31T01:07:19Z
+last_modified_at: 2026-12-31T03:03:15Z
 tags:
   - codex-cli
   - quota
