@@ -1,7 +1,7 @@
 ---
 title: "Jules Winds Down: Google's Agentic Coding Experiment Ends on 31 December 2026"
 date: 2026-12-31T00:00:00+00:00
-last_modified_at: 2026-12-31T17:06:14Z
+last_modified_at: 2026-12-31T19:03:33Z
 tags:
   - jules
   - google
