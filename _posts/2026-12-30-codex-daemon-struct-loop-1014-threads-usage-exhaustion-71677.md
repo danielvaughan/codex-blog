@@ -1,7 +1,7 @@
 ---
 title: "1,014 Threads in 70 Minutes: The Daemon Struct Loop That Drained a Plus Account (#71677)"
 date: 2026-12-30T05:00:00+00:00
-last_modified_at: 2026-12-31T03:03:15Z
+last_modified_at: 2026-12-31T03:11:23Z
 tags:
   - codex-cli
   - quota
@@ -93,6 +93,6 @@ Both share the same failure contract: the usage-limit signal did not stop the ru
 
 ## Context: the quota-burn cluster
 
-Quota exhaustion has been the dominant theme of Codex issue reports since the Sol transition on 23 December 2026. The cluster now includes cold-start billing, mode-switching burn, subagent cache misses, and — with #71536 and #71677 — two variants of uncontrolled looping. The holiday engineering freeze (Day 13 as of 30 December) means no patch is expected before the new year.
+Quota exhaustion has been the dominant theme of Codex issue reports since the Sol transition on 23 December 2026. The cluster now includes cold-start billing, mode-switching burn, subagent cache misses, and — with #71536 and #71677 — two variants of uncontrolled looping. The holiday engineering freeze (Day 14 as of 30 December) means no patch is expected before the new year.
 
 The diagnostic query in #71677 is worth bookmarking. If your terminal is flickering every two seconds and your quota is dropping faster than expected, it may tell you whether the same loop is in play.

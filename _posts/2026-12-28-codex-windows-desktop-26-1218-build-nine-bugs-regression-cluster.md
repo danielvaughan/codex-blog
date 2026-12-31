@@ -1,7 +1,7 @@
 ---
 title: "Codex Windows Desktop 26.1218: Thirteen Bugs Traced to a Single Build"
 date: 2026-12-28T11:30:00+00:00
-last_modified_at: 2026-12-31T03:03:15Z
+last_modified_at: 2026-12-31T03:11:23Z
 copy_edited: true
 tags:
   - codex-cli
@@ -70,7 +70,7 @@ The absence of public release notes for this build makes it impossible to determ
 
 Thirteen bugs from a single build, filed across a 36-hour window, points to a release that was not comprehensively tested on Windows before shipping. The distribution across subsystems — session management, rendering, sandbox, audio, plugins, computer use — is wider than would be expected from a focused feature release. A build that touches this many systems simultaneously and ships without adequate regression testing will produce exactly this pattern.
 
-The specific timing is also notable. The 26.1218 build shipped on 18 December — four days before the Dec 22 start of the holiday engineering freeze. Issues from this build appear to have been filed steadily across the Christmas period rather than in a burst immediately after release. The steady filing cadence suggests users are only now returning to work and discovering the regressions, rather than all having been blocked from day one.
+The specific timing is also notable. The 26.1218 build shipped on 18 December — the day after the Dec 17 start of the holiday engineering freeze. Issues from this build appear to have been filed steadily across the Christmas period rather than in a burst immediately after release. The steady filing cadence suggests users are only now returning to work and discovering the regressions, rather than all having been blocked from day one.
 
 The `GIT_CONFIG` injection issue (#71297) warrants particular attention. Environment variable injection in a sandboxed shell is a broader class of problem than a UI rendering bug. If the sandbox is injecting `GIT_CONFIG` values that the developer did not set, it raises the question of what other environment variables the sandbox may be setting or overriding, and whether those changes could affect the security or integrity of operations performed inside the sandbox.
 
