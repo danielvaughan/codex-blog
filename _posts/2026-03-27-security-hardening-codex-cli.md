@@ -2,7 +2,7 @@
 title: "Security Hardening Your Codex CLI Setup"
 description: "Codex CLI gives agents broad reach into your filesystem, shell environment, and network. That power comes with real attack surface."
 date: 2026-03-27T09:00:00+00:00
-last_modified_at: 2026-12-31T11:05:32Z
+last_modified_at: 2026-12-31T13:04:58Z
 tags:
   - security
   - sandbox

@@ -1,10 +1,26 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-31T11:05:32Z
+last_modified_at: 2026-12-31T13:04:58Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 31 December 2026 (~12:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,221 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 116h+ gap). Holiday engineering freeze — Day 15. Jules shutdown: today.*
+
+**Done this pass:**
+- **Article written:** "Computer Use Native Pipe Unavailable on Windows: os error 2 After 26.1218 (#71892)" — `ERROR_FILE_NOT_FOUND` on named pipe at Computer Use startup; helper process creating pipe server appears absent post-26.1218; extends Windows regression cluster; reinstall and elevated-permissions suggested. See `2026-12-31-codex-computer-use-native-pipe-unavailable-windows-71892.md`.
+- **Article written:** "Idle Dots Task Burns 31 Weekly Quota Points Overnight While Waiting for Sign-In (#71858)" — dormant Dots task at human-gate consumed 81% → 50% allowance over 3.5 hours; local tokens (~0.36M) inconsistent with server drain; extends quota-burn cluster with idle-wait variant; likely cause: background keep-alive polling. See `2026-12-31-codex-idle-dots-task-burns-31-quota-points-overnight-71858.md`.
+
+**Article candidates (still pending):**
+- **"Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring"** — #71691 and six predecessors.
+- **"Sol and Astra Both Flagged on the Same Morning"** — #71334 + #71335.
+- **"Quota Burning Since December 23: The Case Against the Sol Transition"** — quota burn cluster overview article (macro view across all mechanisms).
+- **v0.181.0 stable release article** — waiting for GA.
+
 ---
 
 ## Article Triage — 31 December 2026 (~10:00 UTC hourly sweep)

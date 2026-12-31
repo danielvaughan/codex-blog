@@ -1,7 +1,7 @@
 ---
 title: "The Safety Filter Has a Name: 'Daybreak' — And the Cluster Has Now Reached 20 Issues"
 date: 2026-12-28T10:00:00+00:00
-last_modified_at: 2026-12-31T11:05:32Z
+last_modified_at: 2026-12-31T13:04:58Z
 copy_edited: true
 tags:
   - codex-cli
