@@ -1,7 +1,7 @@
 ---
 title: "Jules Shuts Down on 31 December: What `codex exec --cloud` Can and Cannot Take Over, Read from the Source"
 date: 2026-12-23T09:00:00+00:00
-last_modified_at: 2026-12-30T23:05:18Z
+last_modified_at: 2026-12-31T01:07:19Z
 tags:
   - codex-cli
   - codex-exec
