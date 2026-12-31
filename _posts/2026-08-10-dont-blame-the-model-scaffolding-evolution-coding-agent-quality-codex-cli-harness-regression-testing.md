@@ -1,7 +1,7 @@
 ---
 title: "Don't Blame the Model: How Scaffolding Evolution Shapes Coding Agent Quality — and What It Means for Codex CLI Users"
 date: 2026-08-10T09:00:00+00:00
-last_modified_at: 2026-12-31T15:06:36Z
+last_modified_at: 2026-12-31T17:06:14Z
 tags: ["codex-cli", "agent-harness", "scaffolding", "quality-regression", "release-velocity", "SWE-bench", "harness-engineering", "regression-testing"]
 ---
 

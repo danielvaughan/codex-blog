@@ -1,10 +1,22 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-31T15:06:36Z
+last_modified_at: 2026-12-31T17:06:14Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 31 December 2026 (~18:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,224 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 120h+ gap). Holiday engineering freeze — Day 15. Jules shutdown: today.*
+
+**Done this pass:**
+- **Article written:** "Quota Burning Since December 23: The Case Against the Sol Transition" — macro synthesis of the full quota-burn cluster spanning Dec 23–31 2026; covers all seven documented mechanisms (subagent context forking, cache misses, /agents panel traffic, idle-wait drain, infinite tool-call loops, daemon struct loop, reasoning token suppression); makes the case for systemic failure rather than individual edge cases; no OpenAI response recorded for any of the 17+ issues in the cluster. See `2026-12-31-codex-quota-burning-since-december-23-case-against-sol-transition.md`.
+
+**Article candidates (still pending):**
+- **v0.181.0 stable release article** — waiting for GA.
+
 ---
 
 ## Article Triage — 31 December 2026 (~16:00 UTC hourly sweep)
