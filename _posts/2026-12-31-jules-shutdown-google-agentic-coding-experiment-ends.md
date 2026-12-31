@@ -1,14 +1,14 @@
 ---
 title: "Jules Winds Down: Google's Agentic Coding Experiment Ends on 31 December 2026"
 date: 2026-12-31T00:00:00+00:00
-last_modified_at: 2026-12-31T07:08:05Z
+last_modified_at: 2026-12-31T10:09:27Z
 tags:
   - jules
   - google
   - competitive-landscape
   - agentic-coding
   - codex-cli
-copy_edited: false
+copy_edited: true
 rating: 4.3
 depth: 4
 originality: 4
@@ -17,7 +17,7 @@ substack: 5
 ---
 # Jules Winds Down: Google's Agentic Coding Experiment Ends on 31 December 2026
 
-Today, 31 December 2026, is the final day of Jules. Google is winding down the agentic coding tool it launched in 2025 as an experiment in asynchronous, background software development. Users who had not already exported their data had until November 11, 2026 to finish active sessions; the service has been in read-only mode since then.
+Today, 31 December 2026, is the final day of Jules. Google is winding down the agentic coding tool it launched in 2025 as an experiment in asynchronous, background software development. Users who had not already exported their data had until 11 November 2026 to finish active sessions; the service has been in read-only mode since then.
 
 **Scope.** This article draws on the official wind-down announcement, the Hacker News thread ([HN #50294605](https://news.ycombinator.com/item?id=50294605)), third-party migration guides, and earlier coverage in this knowledge base.
 
@@ -31,7 +31,7 @@ Coverage in this knowledge base: [Google Jules vs Codex CLI: Async Fire-and-Forg
 
 Google described the shutdown as a step toward unifying its agentic coding efforts. The community reading was less generous. HN commenters noted the tool had consistently "anti-interaction ideology" that left it buggy relative to competitors, that output quality was low ("best suited for routine maintenance"), and that the product was "economically unfeasible." One commenter offered a pointed paraphrase of the closure announcement: *"Thank you for donating your `.env`, trade secrets and your source code to us to improve Google Antigravity."*
 
-The November 11 read-only transition gave users approximately six weeks' notice — more than typical for a Google sunset, though the announcement itself was low-key enough that some users encountered the read-only state without expecting it.
+The 11 November read-only transition gave users approximately six weeks' notice — more than typical for a Google sunset, though the announcement itself was low-key enough that some users encountered the read-only state without expecting it.
 
 ## What it means for Codex CLI
 

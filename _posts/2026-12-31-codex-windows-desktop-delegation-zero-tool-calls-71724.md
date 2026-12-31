@@ -1,7 +1,7 @@
 ---
 title: "Delegation Acknowledged, Nothing Executed: Codex Desktop for Windows Drops Tool Calls on Recipient Chats (#71724)"
 date: 2026-12-31T01:00:00+00:00
-last_modified_at: 2026-12-31T07:08:05Z
+last_modified_at: 2026-12-31T10:09:27Z
 tags:
   - codex-cli
   - windows
@@ -11,7 +11,7 @@ tags:
   - subagent
   - v0.181.0
   - v0.180.0
-copy_edited: false
+copy_edited: true
 rating: 3.3
 depth: 3
 originality: 3
@@ -56,7 +56,7 @@ No workaround is confirmed. The reporter documented that toggling approval mode 
 
 ## Current status
 
-Issue #71724 is open in backlog with no OpenAI response as of time of writing. The holiday engineering freeze continues; no patch release is expected before v0.181.0 ships stable.
+Issue #71724 is open in backlog with no OpenAI response as of the time of writing. The holiday engineering freeze continues; no patch release is expected before v0.181.0 ships stable.
 
 ---
 
