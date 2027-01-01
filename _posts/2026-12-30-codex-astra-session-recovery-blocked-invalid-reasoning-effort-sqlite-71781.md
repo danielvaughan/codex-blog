@@ -1,7 +1,7 @@
 ---
 title: "Persisted reasoning.effort Blocks Astra Session Recovery: A SQLite State Bug (#71781)"
 date: 2026-12-30T23:00:00+00:00
-last_modified_at: 2027-01-01T07:08:19Z
+last_modified_at: 2027-01-01T10:10:16Z
 tags:
   - codex-cli
   - astra
@@ -18,7 +18,7 @@ depth: 4
 originality: 4
 accuracy: 4
 substack: 4
-copy_edited: false
+copy_edited: true
 ---
 # Persisted reasoning.effort Blocks Astra Session Recovery: A SQLite State Bug (#71781)
 
@@ -61,7 +61,7 @@ The bug is in the **data-loss-adjacent** class: the session content itself is no
 
 The issue reproduces on both desktop and CLI, which places it in a broader infrastructure layer than a UI-only bug. The labels attached to #71781 are: `bug`, `CLI`, `app` — the dual tagging confirms the reproduction surface.
 
-The issue is particularly acute during the current holiday engineering freeze (day 14 as of Dec 30). Recovery requires either a manual SQLite edit or a workaround that has not yet been confirmed as reliable.
+The issue is particularly acute during the current holiday engineering freeze (day 14 as of 30 Dec). Recovery requires either a manual SQLite edit or a workaround that has not yet been confirmed as reliable.
 
 ---
 
@@ -101,4 +101,4 @@ None of these issues have received an OpenAI team response as of 30 December 202
 
 ---
 
-*Source: [openai/codex issue #71781](https://github.com/openai/codex/issues/71781), filed 30 December 2026. Related: #71738 (Astra routing), #71534 (Astra policy). Stable: v0.180.0. Latest pre-release: rust-v0.181.0-alpha.34 (Dec 28, 17:39 UTC).*
+*Source: [openai/codex issue #71781](https://github.com/openai/codex/issues/71781), filed 30 December 2026. Related: #71738 (Astra routing), #71534 (Astra policy). Stable: v0.180.0. Latest pre-release: rust-v0.181.0-alpha.34 (28 Dec, 17:39 UTC).*

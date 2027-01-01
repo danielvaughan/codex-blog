@@ -1,7 +1,7 @@
 ---
 title: "Why a Faster Server Does Not Make Codex Faster: The 2.5% Shell-Execution Finding"
 date: 2026-11-26T08:00:00+00:00
-last_modified_at: 2027-01-01T07:08:19Z
+last_modified_at: 2027-01-01T10:10:16Z
 tags:
   - codex-cli
   - infrastructure

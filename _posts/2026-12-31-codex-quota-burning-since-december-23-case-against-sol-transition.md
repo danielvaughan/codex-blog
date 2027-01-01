@@ -1,7 +1,7 @@
 ---
 title: "Quota Burning Since December 23: The Case Against the Sol Transition"
 date: 2026-12-31T18:00:00+00:00
-last_modified_at: 2027-01-01T07:08:19Z
+last_modified_at: 2027-01-01T10:10:16Z
 tags:
   - codex-cli
   - quota
@@ -20,7 +20,7 @@ depth: 5
 originality: 5
 accuracy: 4
 substack: 5
-copy_edited: false
+copy_edited: true
 ---
 # Quota Burning Since December 23: The Case Against the Sol Transition
 
@@ -34,21 +34,21 @@ This article is a macro synthesis of the quota-burn cluster that has accumulated
 
 ## The structural context: a merged allowance going into a model transition
 
-To understand why December 23 mattered, you need to understand what changed in the weeks before it.
+To understand why 23 December mattered, you need to understand what changed in the weeks before it.
 
 **14 December 2026: the shared-allowance merger.** From this date, ChatGPT and Codex draw from a single unified usage allowance on Plus and Pro plans.[^shared] A developer's conversational ChatGPT use and their Codex CLI agentic work now decrement the same counter. The merger was announced in November to community protest, and it took effect without published per-token or per-task consumption figures. Developers entered the Sol transition week without knowing what their allowance was worth in concrete task terms.
 
-**21 December 2026: three pre-transition failure modes.** Before the December 23 switch, the billing cluster had already documented three quota-destruction vectors that require no user activity at all[^three-ways]:
+**21 December 2026: three pre-transition failure modes.** Before the 23 December switch, the billing cluster had already documented three quota-destruction vectors that require no user activity at all[^three-ways]:
 
 1. **Cold-start tax** (#69340): the allowance meter decrements during the launch window before the first prompt, at approximately ten times the expected rate.
 2. **Idle quota destruction** (#69778): 72 hours of inactivity resets the weekly quota to 0% and triggers a 307–375 second capacity lockout on return.
 3. **Luna substitution** (#69755): GPT-6.3 Astra sessions may be served by GPT-5.6 Luna at 99.7% fingerprinting confidence, billing at Astra-tier pricing while delivering Luna-tier results.
 
-These three mechanisms were active, unacknowledged, and unfixed when the December 23 model switch arrived.
+These three mechanisms were active, unacknowledged, and unfixed when the 23 December model switch arrived.
 
 ---
 
-## December 23: switch day findings
+## 23 December: switch day findings
 
 The transition took effect as promised — with one significant deviation. GPT-5.6 Sol had been silently removed from the Codex model picker approximately on 3 December, three weeks before the stated 23 December cutoff.[^switchday] Users who expected to retain GPT-5.6 Sol access until the stated date had already lost it.
 

@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.173.0 Stable: MCP Connection Sharing, Hook onFailure Blocking, and Enterprise Policy Controls"
 date: 2026-12-02T10:00:00+00:00
-last_modified_at: 2027-01-01T07:08:19Z
+last_modified_at: 2027-01-01T10:10:16Z
 tags:
   - codex-cli
   - v0.173.0

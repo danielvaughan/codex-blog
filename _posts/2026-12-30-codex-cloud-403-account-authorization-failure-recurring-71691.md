@@ -1,8 +1,8 @@
 ---
 title: "Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring (#71691)"
 date: 2026-12-30T05:30:00+00:00
-last_modified_at: 2027-01-01T07:08:19Z
-copy_edited: false
+last_modified_at: 2027-01-01T10:10:16Z
+copy_edited: true
 rating: 3.8
 depth: 3
 originality: 3
@@ -57,7 +57,7 @@ The absence of any status page entry for any of these incidents means users have
 
 ## State as of 31 December 2026
 
-#71691 was filed on 30 December. No resolution has been confirmed. The holiday engineering freeze (Day 15 on 31 December) means no backend fix has been deployed since 17 December. If the 403 is caused by a background job or token refresh, it may resolve on its own. If it reflects a persistent account state corruption introduced during the December Cloud instability events, it will require a manual fix or a backend deployment.
+#71691 was filed on 30 December. No resolution has been confirmed. The holiday engineering freeze (day 15 on 31 December) means no backend fix has been deployed since 17 December. If the 403 is caused by a background job or token refresh, it may resolve on its own. If it reflects a persistent account state corruption introduced during the December Cloud instability events, it will require a manual fix or a backend deployment.
 
 The broader Cloud stability picture remains poor. The workspace executor outage of 27–28 December introduced 502 failures across six workspaces in a 90-minute window. The subsequent 403 failures add an authorization layer fault to an already unstable infrastructure. With the final engineering push of 2026 still in holiday freeze, users relying on Codex Cloud for end-of-year work are operating without a reliable execution environment.
 

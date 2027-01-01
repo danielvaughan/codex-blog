@@ -1,7 +1,7 @@
 ---
 title: "46 Seconds to Zero: How a Single GPT-6 Sol Medium Task Consumed an Entire 5-Hour Usage Allowance (#71794)"
 date: 2026-12-30T21:00:00+00:00
-last_modified_at: 2027-01-01T07:08:19Z
+last_modified_at: 2027-01-01T10:10:16Z
 tags:
   - codex-cli
   - quota
@@ -16,7 +16,7 @@ depth: 4
 originality: 4
 accuracy: 4
 substack: 4
-copy_edited: false
+copy_edited: true
 ---
 # 46 Seconds to Zero: How a Single GPT-6 Sol Medium Task Consumed an Entire 5-Hour Usage Allowance (#71794)
 
@@ -42,12 +42,12 @@ Issue #71794 is the latest entry in a cluster that now includes at least three d
 
 | Issue | Mechanism | Date |
 |-------|-----------|------|
-| #71536 | Infinite tool-call loop — 207 identical calls, 36M tokens, 15 min | Dec 30 |
-| #71677 | Daemon struct loop — 1,014 `temporary-structured` threads in 70 min | Dec 30 |
-| #71669 | macOS TCC flood — 1.4M approval requests in 3.5 hrs | Dec 30 |
-| #71731 | Sol Medium quota burn — 10% per commit prompt, 40% per 3D feature build | Dec 29 |
-| #71821 | Usage meter drop — 40 percentage points in 20 minutes (research questions) | Dec 30 |
-| #71794 | Instant exhaustion — 46-second run, shared-limit ambiguity | Dec 30 |
+| #71536 | Infinite tool-call loop — 207 identical calls, 36M tokens, 15 min | 30 Dec |
+| #71677 | Daemon struct loop — 1,014 `temporary-structured` threads in 70 min | 30 Dec |
+| #71669 | macOS TCC flood — 1.4M approval requests in 3.5 hrs | 30 Dec |
+| #71731 | Sol Medium quota burn — 10% per commit prompt, 40% per 3D feature build | 29 Dec |
+| #71821 | Usage meter drop — 40 percentage points in 20 minutes (research questions) | 30 Dec |
+| #71794 | Instant exhaustion — 46-second run, shared-limit ambiguity | 30 Dec |
 
 The first three are confirmed loops with measurable token counts. #71794 and #71821 sit in a different category: the consumption may have occurred in prior usage invisible to the user, with the final Codex session merely triggering the limit message. The shared-limit design makes it difficult for a user to know which tool consumed which fraction of the allowance.
 
@@ -69,4 +69,4 @@ No OpenAI response had been posted to #71794 as of the time of writing. The issu
 
 ---
 
-**Sources consulted:** openai/codex issue #71794 (direct); #71536, #71677, #71669, #71731 (quota-burn cluster, Dec 30); #68534 (Dec 16); #67536 (prior). OpenAI usage-limit merge announcement (Dec 14, 2026).
+**Sources consulted:** openai/codex issue #71794 (direct); #71536, #71677, #71669, #71731 (quota-burn cluster, 30 Dec); #68534 (16 Dec); #67536 (prior). OpenAI usage-limit merge announcement (14 December 2026).
