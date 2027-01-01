@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.166.0 Stable: codex queue --resume, Keyboard Transcript Navigation, and GPT-6.1 Terra"
 date: 2026-10-31T09:00:00+00:00
-last_modified_at: 2026-12-31T21:05:29Z
+last_modified_at: 2027-01-01T01:07:16Z
 tags:
   - codex-cli
   - v0.166.0

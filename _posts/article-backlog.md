@@ -1,10 +1,23 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2026-12-31T21:05:29Z
+last_modified_at: 2027-01-01T01:07:16Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 January 2027 (~09:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,227 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 135h+ gap). Holiday engineering freeze ended — first working week of Jan 2027 begins. Jules shutdown: yesterday.*
+
+**Done this pass:**
+- **Article written:** "Daybreak's False-Positive Cluster Enters 2027 Unresolved: Security Audits and Regression Tests Blocked as Issue Count Passes 25 (#71956, #71995)" — two new reports extend the safety false-positive cluster into 2027: #71956 (31 Dec, Python regression test benchmarking blocked on three separate turns; macOS, CLI 0.180.0, GPT-6.3 Astra) and #71995 (1 Jan, long-running security audit of own app interrupted mid-session after several hours; Windows, app 26.1218.102019, Plus). Related issues flagged by deduplication bot: #71898, #71494, #71853, #71682. Cluster now spans 25+ issues across 12 days; no OpenAI acknowledgement; v0.181.0 stable not yet shipped. See `2027-01-01-codex-daybreak-safety-fp-cluster-new-year-71956-71995.md`.
+
+**Article candidates (still pending):**
+- **v0.181.0 stable release article** — still waiting for GA. First working week of Jan 2027 is the earliest plausible window.
+- **Promotional credits expired silently** — #71993 (1 Jan): user lost 50,000+ promotional credits at midnight with no expiration warning; requests grace period, visible expiry dates, and advance reminders. New Year billing story; related: #71987, #71873.
+
 ---
 
 ## Article Triage — 31 December 2026 (~19:00 UTC hourly sweep)
