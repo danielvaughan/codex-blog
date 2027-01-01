@@ -1,7 +1,7 @@
 ---
 title: "Codex Flooded TCC with 1.4 Million Requests and Triggered a Kernel Panic — When ~/.codex Lives on an External Drive (#71669)"
 date: 2026-12-30T05:15:00+00:00
-last_modified_at: 2027-01-01T10:25:02Z
+last_modified_at: 2027-01-01T11:04:11Z
 tags:
   - codex-cli
   - macos

@@ -2,7 +2,7 @@
 title: "Claude Code Source Leak — What 163K Lines of TypeScript Reveal About Anthropic's Engineering"
 description: "On March 31, 2026, security researcher Chaofan Shou discovered that Anthropics entire Claude Code CLI source code (v2.1.88."
 date: 2026-04-01T09:00:00+00:00
-last_modified_at: 2027-01-01T10:25:02Z
+last_modified_at: 2027-01-01T11:04:11Z
 tags:
   - competitive-landscape
   - claude-code

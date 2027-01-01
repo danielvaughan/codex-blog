@@ -1,7 +1,7 @@
 ---
 title: "codex exec --effort, --verbosity and --reasoning-summary in v0.180.0: A Source Reading (Cloud Rejects Two of Them, It Does Not Ignore Them)"
 date: 2026-12-24T09:00:00+00:00
-last_modified_at: 2027-01-01T10:25:02Z
+last_modified_at: 2027-01-01T11:04:11Z
 tags:
   - codex-cli
   - codex-exec

@@ -1,10 +1,22 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2027-01-01T10:25:02Z
+last_modified_at: 2027-01-01T11:04:11Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 1 January 2027 (~10:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,228 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 136h+ gap). Holiday engineering freeze ended — first working week of Jan 2027 begins. Jules shutdown: yesterday.*
+
+**Done this pass:**
+- **Article written:** "50,000 Promotional Credits Gone at Midnight: Codex Offers No Expiry Warning and No Grace Period (#71993)" — user lost 50,000+ promotional credits at midnight 1 Jan with no advance warning, no visible expiry date in the dashboard, and no grace period; three requests: grace period, visible expiry dates, advance reminders; related to #71987 (dashboard "Unknown" consumption) and #71873 (promotional credits carry no visible expiry). New Year billing story; situates within broader December 2026 billing-transparency failures. See `2027-01-01-codex-promotional-credits-expired-silently-midnight-71993.md`.
+
+**Article candidates (still pending):**
+- **v0.181.0 stable release article** — still waiting for GA. First working week of Jan 2027 is the earliest plausible window.
+
 ---
 
 ## Article Triage — 1 January 2027 (~09:00 UTC hourly sweep)
@@ -16,7 +28,7 @@ tags:
 
 **Article candidates (still pending):**
 - **v0.181.0 stable release article** — still waiting for GA. First working week of Jan 2027 is the earliest plausible window.
-- **Promotional credits expired silently** — #71993 (1 Jan): user lost 50,000+ promotional credits at midnight with no expiration warning; requests grace period, visible expiry dates, and advance reminders. New Year billing story; related: #71987, #71873.
+- ~~**Promotional credits expired silently** — #71993 (1 Jan): user lost 50,000+ promotional credits at midnight with no expiration warning; requests grace period, visible expiry dates, and advance reminders. New Year billing story; related: #71987, #71873.~~ **Done — see 10:00 UTC sweep above.**
 
 ---
 
