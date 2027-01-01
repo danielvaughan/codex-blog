@@ -1,7 +1,7 @@
 ---
 title: "Balkanised Execution Security: What 39 Papers Reveal About the Fragmented Defence Landscape for Coding Agents — and Where Codex CLI's Stack Stands"
 date: 2026-07-08T09:00:00+00:00
-last_modified_at: 2027-01-01T05:22:42Z
+last_modified_at: 2027-01-01T07:08:15Z
 tags: ["codex-cli", "security", "sandbox", "TOCTOU", "approval-policy", "MCP", "execution-security", "agent-safety", "Pwn2Own"]
 ---
 

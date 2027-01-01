@@ -1,7 +1,7 @@
 ---
 title: "The Codex Skill Flywheel: How Defined Skills Compound Agent Capability Over Time"
 date: 2026-10-22T13:00:00+00:00
-last_modified_at: 2027-01-01T05:22:42Z
+last_modified_at: 2027-01-01T07:08:15Z
 parent: "Articles"
 nav_order: 1198
 tags:

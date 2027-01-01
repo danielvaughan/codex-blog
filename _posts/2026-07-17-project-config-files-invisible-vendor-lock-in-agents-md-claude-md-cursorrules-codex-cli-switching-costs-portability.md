@@ -1,7 +1,7 @@
 ---
 title: "Project Config Files as Invisible Vendor Lock-In: AGENTS.md, CLAUDE.md, .cursorrules, and the Switching Costs Nobody Talks About"
 date: 2026-07-17T09:00:00+00:00
-last_modified_at: 2027-01-01T05:22:42Z
+last_modified_at: 2027-01-01T07:08:15Z
 tags: ["codex-cli", "AGENTS.md", "CLAUDE.md", ".cursorrules", "vendor-lock-in", "switching-costs", "portability", "configuration", "enterprise"]
 ---
 
