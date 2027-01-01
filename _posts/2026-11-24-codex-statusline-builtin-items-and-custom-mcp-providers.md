@@ -1,7 +1,7 @@
 ---
 title: "The Codex /statusline Command: 33 Built-In Items and the Experimental MCP Provider Contract"
 date: 2026-11-24T08:00:00+00:00
-last_modified_at: 2027-01-01T01:07:16Z
+last_modified_at: 2027-01-01T05:22:42Z
 tags:
   - codex-cli
   - v0.171.0

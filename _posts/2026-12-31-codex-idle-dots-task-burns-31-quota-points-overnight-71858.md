@@ -1,7 +1,7 @@
 ---
 title: "Idle Dots Task Burns 31 Weekly Quota Points Overnight While Waiting for Sign-In (#71858)"
 date: 2026-12-31T12:00:00+00:00
-last_modified_at: 2027-01-01T01:07:16Z
+last_modified_at: 2027-01-01T05:22:42Z
 tags:
   - codex-cli
   - dots

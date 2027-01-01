@@ -1,7 +1,7 @@
 ---
 title: "Recursive Agent Harnesses: Why Harness Recursion Outperforms Model Recursion and Flat Coding Agents — and How to Configure Codex CLI's Subagent Stack Accordingly"
 date: 2026-07-09T09:00:00+00:00
-last_modified_at: 2027-01-01T01:07:16Z
+last_modified_at: 2027-01-01T05:22:42Z
 tags: ["codex-cli", "subagents", "recursive-agent-harness", "harness-recursion", "multi-agent", "parallel-orchestration", "RAH"]
 ---
 

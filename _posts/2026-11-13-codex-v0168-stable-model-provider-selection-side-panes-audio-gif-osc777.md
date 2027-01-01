@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.168.0 Stable: Model Provider Selection, Resizable Side Panes, Audio Attachments, GIF Editing, and OSC 777 Notifications"
 date: 2026-11-13T03:54:00+00:00
-last_modified_at: 2027-01-01T01:07:16Z
+last_modified_at: 2027-01-01T05:22:42Z
 parent: "Articles"
 nav_order: 1233
 tags:

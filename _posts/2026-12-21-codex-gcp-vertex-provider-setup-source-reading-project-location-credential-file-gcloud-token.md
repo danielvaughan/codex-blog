@@ -1,7 +1,7 @@
 ---
 title: "Codex on Vertex AI: How the GCP Provider Finds Your Project, Gets a Token, and Validates Setup"
 date: 2026-12-21T07:30:00+00:00
-last_modified_at: 2027-01-01T01:07:16Z
+last_modified_at: 2027-01-01T05:22:42Z
 tags:
   - codex-cli
   - gcp

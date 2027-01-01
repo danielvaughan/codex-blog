@@ -2,7 +2,7 @@
 title: "Toxic Flow: The Addictive, Exhausting Reality of Multi-Agent Coding"
 description: "You know the feeling. Four agents are running. One is refactoring the API layer, another is writing tests, a third is updating documentation, and a fourth."
 date: 2026-04-09T14:50:00+00:00
-last_modified_at: 2027-01-01T01:07:16Z
+last_modified_at: 2027-01-01T05:22:42Z
 featured: true
 classes: wide
 categories: articles

@@ -2,7 +2,7 @@
 title: "Codex CLI Code Review Workflows: /review, review_model, and the MCP Extension"
 description: "The /review command is one of Codex CLI's most practical daily-use features, yet it receives surprisingly little attention compared to the agent."
 date: 2026-03-30T08:00:00+00:00
-last_modified_at: 2027-01-01T01:07:16Z
+last_modified_at: 2027-01-01T05:22:42Z
 tags:
   - workflow-patterns
   - code-review
