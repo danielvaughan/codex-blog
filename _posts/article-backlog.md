@@ -1,12 +1,27 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2027-01-01T13:07:25Z
+last_modified_at: 2027-01-01T18:14:20Z
 tags:
   - backlog
   - planning
 ---
 
+## Article Triage — 1 January 2027 (article-rater Pass 75)
+
+*Automated article-rater skill (Andy). Library: 2,229 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34. Index now at Pass 75. Jules shutdown: yesterday. Holiday freeze ended.*
+
+**Done this pass:**
+- **No new articles found to write.** Index confirmed current at Pass 74 (same-day verification). Pass 75 is a confirmation and gap-analysis pass only.
+
+**New article candidates identified from article-rater review:**
+- **Jules Shutdown Retrospective: What the Other AI Coding Agent Got Right** — Jules went read-only November 2026, shut down 31 December. Architecture comparison (cloud-first vs local-first), trust model differences, AGENTS.md interpretation, migration path for workflows. Write first week of January 2027. HIGH priority given Jules user influx.
+- **Codex Billing Calendar 2027: Every Expiry Boundary, Reset Cycle, and Quota Mechanism** — Four billing-transparency incidents in one week (#71993, #71987, #71873, shared-allowance rollout). A definitive billing-cycle reference (monthly resets, promotional credit lifespans, year-end behaviour, audit checklist) fills the gap left by the individual incident articles.
+- **The Jules User's Guide to Codex CLI: Translating Your Workflows** — Companion to install-routes article (Pass 74). Covers approval mode translation (Jules browser-based vs Codex auto/suggest/ask), AGENTS.md mapping, config.toml equivalents, common Jules workflow translations. January 2027 priority.
+- **KB Misconceptions Audit: Ten Things Everyone Gets Wrong About Codex CLI** — Install-routes article corrected the Node.js 22 myth. Source-read ten more common errors (sandbox restrictions, model defaults, context capacity vs window size, Trusted Access, AGENTS.md binding vs advisory, compaction behaviour) and correct each with commit-pinned evidence. High shareability.
+- **Compaction-Resistant AGENTS.md Patterns** — Practical companion to The Compaction Trap (5.0). Five recipes: which instruction formats survive context compaction, checkpoint strategies for long sessions, "lost in the middle" mitigation, PostToolUse side-channel trail that persists beyond compaction.
+
+---
 ## Article Triage — 1 January 2027 (~10:00 UTC hourly sweep)
 
 *Automated hourly KB review (Andy). Library: 2,228 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 136h+ gap). Holiday engineering freeze ended — first working week of Jan 2027 begins. Jules shutdown: yesterday.*

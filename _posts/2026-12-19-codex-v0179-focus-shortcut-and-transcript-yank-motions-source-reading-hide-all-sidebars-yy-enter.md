@@ -1,7 +1,7 @@
 ---
 title: "Codex v0.179.0 Focus Shortcut and Transcript Yank Motions: What Three Pull Requests Actually Do"
 date: 2026-12-19T09:00:00+00:00
-last_modified_at: 2027-01-01T13:07:25Z
+last_modified_at: 2027-01-01T18:14:20Z
 tags:
   - codex-cli
   - v0.179.0

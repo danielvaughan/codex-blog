@@ -1,7 +1,7 @@
 ---
 title: "HyperAgent and the Tool-Schema Hypergraph: What Deficit-Oriented Planning Means for Codex CLI Tool Discovery"
 date: 2026-08-05T09:00:00+00:00
-last_modified_at: 2027-01-01T13:07:25Z
+last_modified_at: 2027-01-01T18:14:20Z
 tags: ["codex-cli", "mcp", "tool-discovery", "hyperagent", "tool-schema-hypergraph", "deficit-oriented-planning", "research"]
 ---
 
