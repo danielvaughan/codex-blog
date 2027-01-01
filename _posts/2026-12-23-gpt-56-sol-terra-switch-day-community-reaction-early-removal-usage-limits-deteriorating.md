@@ -1,7 +1,7 @@
 ---
 title: "GPT-5.6 Switch Day: Community Reports Early Removal, Degraded Local Work Quality, and Usage Limit Deterioration"
 date: 2026-12-23T19:00:00+00:00
-last_modified_at: 2027-01-01T07:08:15Z
+last_modified_at: 2027-01-01T07:08:19Z
 tags:
   - codex-cli
   - gpt-5.6

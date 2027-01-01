@@ -1,7 +1,7 @@
 ---
 title: "Codex Silently Refuses to Generate Audio Code: The Undocumented Guardrail Story (HN 427 pts, Christmas 2026)"
 date: 2026-12-25T12:00:00+00:00
-last_modified_at: 2027-01-01T07:08:15Z
+last_modified_at: 2027-01-01T07:08:19Z
 copy_edited: true
 tags:
   - safety

@@ -1,7 +1,7 @@
 ---
 title: "runWithFileCheckpoint in the Codex TypeScript SDK: A Source Reading (In-Memory Undo for One Turn, Not a Git Checkpoint)"
 date: 2026-12-31T07:30:00+00:00
-last_modified_at: 2027-01-01T07:08:15Z
+last_modified_at: 2027-01-01T07:08:19Z
 copy_edited: true
 rating: 4.4
 depth: 5
