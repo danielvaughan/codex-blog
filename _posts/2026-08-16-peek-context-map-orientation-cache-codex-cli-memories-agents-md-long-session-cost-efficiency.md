@@ -1,7 +1,7 @@
 ---
 title: "PEEK and the Orientation Cache: What a Context Map Architecture Reveals About Codex CLI's Memory Gaps — and How to Close Them"
 date: 2026-08-16T09:00:00+00:00
-last_modified_at: 2027-01-01T11:04:11Z
+last_modified_at: 2027-01-01T11:36:15Z
 tags: ["codex-cli", "context-management", "PEEK", "orientation-cache", "memories", "AGENTS.md", "long-session", "cost-efficiency", "context-map"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Computer Use Native Pipe Unavailable on Windows: os error 2 After 26.1218 (#71892)"
 date: 2026-12-31T11:00:00+00:00
-last_modified_at: 2027-01-01T11:04:11Z
+last_modified_at: 2027-01-01T11:36:15Z
 tags:
   - codex-cli
   - windows
@@ -20,7 +20,7 @@ substack: 2
 
 Issue #71892, filed 31 December 2026 by a Pro subscriber running Windows 11, reports that the Computer Use feature fails immediately with a native pipe connectivity error. The error message is unambiguous:
 
-```
+```text
 Computer Use native pipe is unavailable: failed to connect native pipe:
 The system cannot find the file specified. (os error 2)
 ```

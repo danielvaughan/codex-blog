@@ -1,7 +1,7 @@
 ---
 title: "DevIntent and the Implicit Intent Violation Problem: Why Your Coding Agent Passes Every Test but Builds the Wrong Thing — and How to Defend Against It in Codex CLI"
 date: 2026-08-11T09:00:00+00:00
-last_modified_at: 2027-01-01T11:04:11Z
+last_modified_at: 2027-01-01T11:36:15Z
 tags: ["codex-cli", "developer-intent", "intent-violation", "implicit-requirements", "AGENTS.md", "specification", "acceptance-criteria", "PostToolUse", "testing", "LLM-code-generation"]
 ---
 
