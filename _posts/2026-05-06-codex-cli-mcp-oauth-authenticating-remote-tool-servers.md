@@ -6,7 +6,7 @@ timestamp: 2026-05-06T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-06-codex-cli-mcp-oauth-authenticating-remote-tool-servers"
 tags: ["codex-cli", "mcp", "oauth", "authentication", "remote-servers", "security", "streamable-http"]
 date: 2026-05-06T09:00:00+00:00
-last_modified_at: 2027-01-01T11:36:15Z
+last_modified_at: 2027-01-01T13:07:25Z
 ---
 # Codex CLI MCP OAuth: Authenticating Remote Tool Servers with OAuth 2.1
 

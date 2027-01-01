@@ -1,7 +1,7 @@
 ---
 title: "Codex Agent Plugin Hooks: Declare Them Under extensions.com.openai.hooks, Not a Top-Level hooks Key"
 date: 2026-12-18T09:00:00+00:00
-last_modified_at: 2027-01-01T11:36:15Z
+last_modified_at: 2027-01-01T13:07:25Z
 tags:
   - codex-cli
   - agent-plugins

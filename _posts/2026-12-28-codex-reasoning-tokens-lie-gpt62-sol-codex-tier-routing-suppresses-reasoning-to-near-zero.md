@@ -1,7 +1,7 @@
 ---
 title: "Codex Reasoning Tokens Can Lie: How the Codex-Tier Routing Layer Suppressed GPT-6.2 Sol to Near-Zero"
 date: 2026-12-28T14:00:00+00:00
-last_modified_at: 2027-01-01T11:36:15Z
+last_modified_at: 2027-01-01T13:07:25Z
 tags:
   - codex-cli
   - gpt-6.2-sol

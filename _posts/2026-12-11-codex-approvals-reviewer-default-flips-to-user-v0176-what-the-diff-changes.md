@@ -1,7 +1,7 @@
 ---
 title: "Codex v0.176.0 Approvals: The Default Reviewer Is Now You, What the Diff Removed, and What Still Pins It"
 date: 2026-12-11T09:00:00+00:00
-last_modified_at: 2027-01-01T11:36:15Z
+last_modified_at: 2027-01-01T13:07:25Z
 tags:
   - codex-cli
   - approvals

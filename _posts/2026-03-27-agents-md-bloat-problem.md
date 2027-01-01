@@ -2,7 +2,7 @@
 title: "The AGENTS.md Bloat Problem: When More Context Makes Agents Worse"
 description: "A rigorous 2026 study from ETH Zurich found that LLM-generated context files actively reduce agent task success rates."
 date: 2026-03-27T09:00:00+00:00
-last_modified_at: 2027-01-01T11:36:15Z
+last_modified_at: 2027-01-01T13:07:25Z
 tags:
   - workflow-patterns
   - agents-md

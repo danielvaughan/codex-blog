@@ -2,7 +2,7 @@
 title: "Cross-Model Adversarial Review: Using Multiple AI Models to Catch Agent Blind Spots"
 description: "The moment your coding agent reviews its own output, you have a problem. Not because the agent is dishonest."
 date: 2026-03-28T09:00:00+00:00
-last_modified_at: 2027-01-01T11:36:15Z
+last_modified_at: 2027-01-01T13:07:25Z
 tags:
   - workflow-patterns
   - code-review
