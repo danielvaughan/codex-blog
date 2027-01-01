@@ -1,7 +1,7 @@
 ---
 title: "The /usage Dashboard: A Complete Guide (Codex CLI v0.156.0)"
 date: 2026-12-25T09:00:00+00:00
-last_modified_at: 2027-01-01T10:10:16Z
+last_modified_at: 2027-01-01T10:25:02Z
 copy_edited: true
 tags:
   - codex-cli

@@ -1,7 +1,7 @@
 ---
 title: "Codex Is Burning Your Quota in Minutes — Six Reports Confirm a Systematic Failure"
 date: 2026-12-27T15:30:00+00:00
-last_modified_at: 2027-01-01T10:10:16Z
+last_modified_at: 2027-01-01T10:25:02Z
 copy_edited: true
 tags:
   - codex-cli

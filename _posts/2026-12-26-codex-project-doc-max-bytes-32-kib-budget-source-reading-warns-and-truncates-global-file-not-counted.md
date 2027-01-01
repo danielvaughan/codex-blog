@@ -1,7 +1,7 @@
 ---
 title: "The AGENTS.md 32 KiB Budget in Codex: A Source Reading (It Warns, It Truncates, and the Global File Is Not Counted)"
 date: 2026-12-26T07:30:00+00:00
-last_modified_at: 2027-01-01T10:10:16Z
+last_modified_at: 2027-01-01T10:25:02Z
 copy_edited: true
 tags:
   - codex-cli
