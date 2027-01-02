@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.162.0 Stable: VS Code Stuck-Prompt Fix, Windows Hardening, and TUI Task Details"
 date: 2026-10-20T08:00:00+00:00
-last_modified_at: 2027-01-02T07:09:33Z
+last_modified_at: 2027-01-02T10:06:05Z
 parent: "Articles"
 nav_order: 1190
 tags:

@@ -1,8 +1,8 @@
 ---
 title: "Sol and Astra Both Flagged on the Same Morning: The Dual Regression That Opened the Last Week of 2026 (#71334, #71335)"
 date: 2026-12-28T09:00:00+00:00
-last_modified_at: 2027-01-02T07:09:33Z
-copy_edited: false
+last_modified_at: 2027-01-02T10:06:05Z
+copy_edited: true
 tags:
   - codex-cli
   - gpt-6-2-sol
@@ -18,7 +18,7 @@ tags:
 
 On the first working Monday after Christmas, two GitHub issues arrived 25 minutes apart. One reported a quality regression in GPT-6.2 Sol. The other reported a routing mismatch in GPT-6.3 Astra. Together they represent something unusual: Codex's two primary production models degraded simultaneously, on the same morning, without an acknowledged incident.
 
-**Scope.** This article covers GitHub issues #71334 and #71335, identified during the hourly changelog sweep of 28 December 2026 (morning burst, 07:45–08:10 UTC). Issue summaries are drawn from the changelog; full issue text was not read in both cases. No official cause has been confirmed by OpenAI.
+**Scope.** This article covers GitHub issues #71334 and #71335, identified during the hourly changelog sweep of 28 December 2026 (morning burst, 07:45–08:10 UTC). Issue summaries are drawn from the changelog; full issue text was not read in either case. No official cause has been confirmed by OpenAI.
 
 ## The two reports
 

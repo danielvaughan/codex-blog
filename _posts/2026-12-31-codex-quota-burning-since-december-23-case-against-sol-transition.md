@@ -1,7 +1,7 @@
 ---
 title: "Quota Burning Since December 23: The Case Against the Sol Transition"
 date: 2026-12-31T18:00:00+00:00
-last_modified_at: 2027-01-02T07:09:33Z
+last_modified_at: 2027-01-02T10:06:05Z
 tags:
   - codex-cli
   - quota

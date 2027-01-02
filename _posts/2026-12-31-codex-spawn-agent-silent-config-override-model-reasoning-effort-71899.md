@@ -1,7 +1,7 @@
 ---
 title: "spawn_agent Silently Overrides Model and Reasoning Effort When agent_type Is Omitted (#71899)"
 date: 2026-12-31T10:00:00+00:00
-last_modified_at: 2027-01-02T07:09:33Z
+last_modified_at: 2027-01-02T10:06:05Z
 tags:
   - codex-cli
   - windows

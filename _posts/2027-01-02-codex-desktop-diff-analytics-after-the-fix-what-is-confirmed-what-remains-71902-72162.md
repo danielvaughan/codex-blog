@@ -1,7 +1,8 @@
 ---
 title: "Codex Desktop's Raw-Diff Analytics, After the Fix: What Is Confirmed, What Remains (#71902, #72162)"
 date: 2027-01-02T08:00:00+00:00
-last_modified_at: 2027-01-02T07:09:33Z
+last_modified_at: 2027-01-02T10:06:05Z
+copy_edited: true
 tags:
   - codex-cli
   - privacy
@@ -45,7 +46,7 @@ One correction to our earlier article: it described #71902 as a Windows report. 
 | An updated Windows Store build (`26.1218.20922.0`, app `26.1218.151242`) no longer contains `codex_turn_diff_event`, `turn_diff_analytics`, `between_turn_diff`, `session_start_diff` or feature flag `586515394` | #72162, static comparison of two bundles | Reporter's reading, explicitly "static inspection alone cannot establish" absence |
 | OpenAI has purged what was collected, or will tell users what was | No statement found. Commenters ask for a per-user receipt and deletion confirmation | Open question |
 
-The issues carry no comment from an OpenAI account. The acknowledgement, if accurate, came from a social post. Issue #71902 and #71941 are both still open at the time of writing.
+The issues carry no comment from an OpenAI account. The acknowledgement, if accurate, came from a social post. Issues #71902 and #71941 are both still open at the time of writing.
 
 ## What remains: `codex_turn_git_state_event`
 
