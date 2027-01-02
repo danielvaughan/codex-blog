@@ -6,7 +6,7 @@ timestamp: 2026-05-07T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-07-codex-mcp-subcommand-managing-mcp-servers-from-the-terminal"
 tags: ["codex-cli", "mcp", "configuration", "oauth", "tooling", "cli-subcommands"]
 date: 2026-05-07T09:00:00+00:00
-last_modified_at: 2027-01-01T18:14:20Z
+last_modified_at: 2027-01-02T01:06:23Z
 ---
 # codex mcp: Managing MCP Servers Entirely from the Terminal
 

@@ -1,7 +1,7 @@
 ---
 title: "Live MCP Task Progress in Codex v0.180.0: A Source Reading (It Is Task Status, Not Percentages)"
 date: 2026-12-25T07:30:00+00:00
-last_modified_at: 2027-01-01T18:14:20Z
+last_modified_at: 2027-01-02T01:06:23Z
 copy_edited: true
 tags:
   - codex-cli

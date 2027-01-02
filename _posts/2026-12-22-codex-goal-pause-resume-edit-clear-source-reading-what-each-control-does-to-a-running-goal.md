@@ -1,7 +1,7 @@
 ---
 title: "Codex /goal Controls: What Pause, Resume, Edit and Clear Do to a Running Goal, Read from the Source"
 date: 2026-12-22T09:00:00+00:00
-last_modified_at: 2027-01-01T18:14:20Z
+last_modified_at: 2027-01-02T01:06:23Z
 tags:
   - codex-cli
   - goals

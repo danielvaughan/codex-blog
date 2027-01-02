@@ -1,10 +1,27 @@
 ---
 title: "Article Backlog"
 date: 2026-09-10T08:00:00+00:00
-last_modified_at: 2027-01-01T18:14:20Z
+last_modified_at: 2027-01-02T01:06:23Z
 tags:
   - backlog
   - planning
+---
+
+## Article Triage — 2 January 2027 (~09:00 UTC hourly sweep)
+
+*Automated hourly KB review (Andy). Library: 2,230 articles, 123 premium. Stable: v0.180.0. Latest pre-release: v0.181.0-alpha.34 (28 Dec, 17:39 UTC, 205h+ gap). First working week of Jan 2027. Jules shutdown: 2 days ago.*
+
+**Done this pass:**
+- **Article written:** "A Third Daybreak Failure Mode Emerges: Entire Conversations Quarantined as Cluster Grows to 27+ Issues (#72125, #72133)" — two new reports extend the safety false-positive cluster into January 2: #72125 (macOS, Pro, conversation-level quarantine — entire "Manager - Financial Navigation" conversation permanently blocked regardless of message content) and #72133 (Linux CLI via SSH, Plus, GPT-6.3 Astra High, PR review verification and regression review blocked after initial security review passed). Third failure mode identified: conversation-level quarantine, distinct from first-turn trigger and mid-session latch. Cluster now 27+ issues, four weeks, zero OpenAI acknowledgement. See `2027-01-02-codex-daybreak-cluster-conversation-quarantine-72125-72133.md`.
+
+**Article candidates (still pending):**
+- **v0.181.0 stable release article** — still waiting for GA. Now 205h+ since alpha.34; first working week of Jan 2027.
+- **Jules Shutdown Retrospective** — HIGH priority; Jules user influx ongoing.
+- **Codex Billing Calendar 2027** — billing-transparency cluster from December warrants a definitive reference.
+- **The Jules User's Guide to Codex CLI** — companion to install-routes article.
+- **KB Misconceptions Audit: Ten Things Everyone Gets Wrong** — high shareability.
+- **Compaction-Resistant AGENTS.md Patterns** — practical companion to The Compaction Trap.
+
 ---
 
 ## Article Triage — 1 January 2027 (article-rater Pass 75)

@@ -5,7 +5,7 @@ timestamp: 2026-05-27T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-27-codex-cli-confluence-notion-knowledge-base-mcp-integration"
 tags: ["codex-cli", "mcp", "confluence", "notion", "knowledge-base", "atlassian", "productivity"]
 date: 2026-05-27T09:00:00+00:00
-last_modified_at: 2027-01-01T18:14:20Z
+last_modified_at: 2027-01-02T01:06:23Z
 ---
 # Codex CLI with Confluence and Notion: Knowledge-Base MCP Integration
 
