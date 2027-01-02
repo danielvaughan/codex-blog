@@ -1,7 +1,7 @@
 ---
 title: "The Voice-First Agent Orchestration Guide: Unifying GPT-Live, OpenAI Presence, and Realtime V3 in Codex CLI"
 date: 2026-07-25T09:00:00+00:00
-last_modified_at: 2027-01-02T10:27:33Z
+last_modified_at: 2027-01-02T11:04:46Z
 tags: ["codex-cli", "voice", "GPT-Live", "OpenAI Presence", "Realtime V3", "agent-orchestration", "enterprise"]
 ---
 

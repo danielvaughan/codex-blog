@@ -1,7 +1,7 @@
 ---
 title: "Self-GC and the Object Lifecycle Model: Why Chronological Pruning Destroys Future Dependencies — and How to Configure Codex CLI's Compaction for Structured Context Governance"
 date: 2026-07-05T09:00:00+00:00
-last_modified_at: 2027-01-02T10:27:33Z
+last_modified_at: 2027-01-02T11:04:46Z
 tags: ["codex-cli", "context-management", "compaction", "self-gc", "long-horizon-agents", "token-efficiency", "prompt-cache", "object-lifecycle"]
 ---
 

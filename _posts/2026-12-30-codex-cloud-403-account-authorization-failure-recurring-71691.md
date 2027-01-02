@@ -1,7 +1,7 @@
 ---
 title: "Codex Cloud 403: The Account-Level Authorization Failure That Keeps Recurring (#71691)"
 date: 2026-12-30T05:30:00+00:00
-last_modified_at: 2027-01-02T10:27:33Z
+last_modified_at: 2027-01-02T11:04:46Z
 copy_edited: true
 rating: 3.8
 depth: 3

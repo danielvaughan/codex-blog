@@ -1,8 +1,13 @@
 ---
 title: "Codex Desktop's Raw-Diff Analytics, After the Fix: What Is Confirmed, What Remains (#71902, #72162)"
 date: 2027-01-02T08:00:00+00:00
-last_modified_at: 2027-01-02T10:27:33Z
+last_modified_at: 2027-01-02T11:04:46Z
 copy_edited: true
+rating: 4.0
+depth: 4
+originality: 3
+accuracy: 5
+substack: 4
 tags:
   - codex-cli
   - privacy

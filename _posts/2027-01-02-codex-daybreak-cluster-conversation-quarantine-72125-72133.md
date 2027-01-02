@@ -1,7 +1,7 @@
 ---
 title: "A Third Daybreak Failure Mode Emerges: Entire Conversations Quarantined as Cluster Grows to 27+ Issues (#72125, #72133)"
 date: 2027-01-02T09:00:00+00:00
-last_modified_at: 2027-01-02T10:27:33Z
+last_modified_at: 2027-01-02T11:04:46Z
 tags:
   - codex-cli
   - safety

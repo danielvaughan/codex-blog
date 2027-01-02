@@ -1,7 +1,7 @@
 ---
 title: "50,000 Promotional Credits Gone at Midnight: Codex Offers No Expiry Warning and No Grace Period (#71993)"
 date: 2027-01-01T10:00:00+00:00
-last_modified_at: 2027-01-02T10:27:33Z
+last_modified_at: 2027-01-02T11:04:46Z
 tags:
   - codex-cli
   - billing
