@@ -1,7 +1,7 @@
 ---
 title: "Egress Gates and the Prompt Data Boundary: How Hamza Closes the Gap Codex CLI's Built-In Redaction Cannot"
 date: 2026-08-19T09:00:00+00:00
-last_modified_at: 2027-01-02T03:16:01Z
+last_modified_at: 2027-01-02T07:07:03Z
 tags: ["codex-cli", "security", "secrets", "egress-gate", "hamza", "proxy", "presidio", "enterprise", "data-protection", "audit"]
 ---
 

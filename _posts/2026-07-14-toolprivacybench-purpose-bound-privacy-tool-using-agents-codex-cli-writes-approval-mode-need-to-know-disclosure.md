@@ -1,7 +1,7 @@
 ---
 title: "ToolPrivacyBench and the Need-to-Know Principle: Why Successful Tool Calls Still Leak Private Data — and How Codex CLI's Permission Stack Closes the Disclosure Gap"
 date: 2026-07-14T09:00:00+00:00
-last_modified_at: 2027-01-02T03:16:01Z
+last_modified_at: 2027-01-02T07:07:03Z
 tags: ["codex-cli", "privacy", "ToolPrivacyBench", "approval-policy", "writes-mode", "MCP", "need-to-know", "tool-permissions", "sandbox", "purpose-bound-disclosure"]
 ---
 

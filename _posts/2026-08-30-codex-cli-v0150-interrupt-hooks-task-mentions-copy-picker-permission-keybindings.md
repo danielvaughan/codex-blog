@@ -1,7 +1,7 @@
 ---
 title: "Codex CLI v0.150.0: Interrupt Hooks, @Task Mentions, the /copy Picker, and Smarter Permission Keybindings"
 date: 2026-08-30T09:30:00+00:00
-last_modified_at: 2027-01-02T03:16:01Z
+last_modified_at: 2027-01-02T07:07:03Z
 tags: ["codex-cli", "hooks", "v0.150.0", "interrupt", "task-management", "permissions", "tui", "security"]
 ---
 
