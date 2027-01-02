@@ -1,7 +1,7 @@
 ---
 title: "GPT-6.3 Astra Served as GPT-5.6 Luna: The Fingerprinting Evidence (#70670, #70736, #71599)"
 date: 2026-12-29T18:00:00+00:00
-last_modified_at: 2027-01-02T07:07:03Z
+last_modified_at: 2027-01-02T07:09:33Z
 copy_edited: true
 rating: 3.8
 depth: 3

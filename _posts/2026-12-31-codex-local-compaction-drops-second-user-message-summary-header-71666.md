@@ -1,7 +1,7 @@
 ---
 title: "Silent Data Loss: Local Compaction Drops Your Second Message When the First Starts With the Summary Header (#71666)"
 date: 2026-12-31T07:30:00+00:00
-last_modified_at: 2027-01-02T07:07:03Z
+last_modified_at: 2027-01-02T07:09:33Z
 copy_edited: true
 tags:
   - codex-cli
