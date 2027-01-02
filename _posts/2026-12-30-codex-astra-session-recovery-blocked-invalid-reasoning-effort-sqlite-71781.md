@@ -1,7 +1,7 @@
 ---
 title: "Persisted reasoning.effort Blocks Astra Session Recovery: A SQLite State Bug (#71781)"
 date: 2026-12-30T23:00:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 tags:
   - codex-cli
   - astra

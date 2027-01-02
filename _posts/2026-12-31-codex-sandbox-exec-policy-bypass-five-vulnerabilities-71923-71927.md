@@ -1,7 +1,7 @@
 ---
 title: "Five Sandbox and Exec-Policy Bypass Vulnerabilities Filed Simultaneously Against Codex Commit cfbdbdcc (#71923–#71927)"
 date: 2026-12-31T19:30:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 tags:
   - codex-cli
   - security

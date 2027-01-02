@@ -1,7 +1,7 @@
 ---
 title: "Behind the Corporate Firewall: How Codex CLI Conquered PAC, WPAD, and Multi-Provider Model Routing"
 date: 2026-07-21T09:00:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 tags: ["codex-cli", "enterprise", "proxy", "PAC", "WPAD", "model-provider", "Bedrock", "Azure", "corporate-network", "config.toml"]
 ---
 

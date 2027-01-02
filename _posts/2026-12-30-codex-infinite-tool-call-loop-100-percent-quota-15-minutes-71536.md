@@ -1,7 +1,7 @@
 ---
 title: "207 Identical Tool Calls, 36 Million Tokens, 15 Minutes: The Infinite Loop That Emptied a Plus Account (#71536)"
 date: 2026-12-30T10:30:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 tags:
   - codex-cli
   - quota

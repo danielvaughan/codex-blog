@@ -1,7 +1,7 @@
 ---
 title: "A Third Daybreak Failure Mode Emerges: Entire Conversations Quarantined as Cluster Grows to 27+ Issues (#72125, #72133)"
 date: 2027-01-02T09:00:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 tags:
   - codex-cli
   - safety
@@ -21,7 +21,7 @@ substack: 3
 ---
 # A Third Daybreak Failure Mode Emerges: Entire Conversations Quarantined as Cluster Grows to 27+ Issues (#72125, #72133)
 
-Two new reports filed on 1 and 2 January 2027 extend the Daybreak false-positive cluster into its fourth consecutive week — and introduce a failure mode not seen in earlier reports: an entire conversation becoming permanently inaccessible, with every new message blocked regardless of content, including a simple "Hello? Are you there?"
+Two new reports filed on 1 and 2 January 2027 extend the Daybreak false-positive cluster into its third consecutive week — and introduce a failure mode not seen in earlier reports: an entire conversation becoming permanently inaccessible, with every new message blocked regardless of content, including a simple "Hello? Are you there?"
 
 Issue #72125, filed 1 January by a Pro subscriber on macOS, and #72133, filed 2 January by a Plus subscriber working via SSH on Linux, push the documented cluster to 27+ issues. Neither has received a response from OpenAI. The v0.181.0 stable release, the most plausible vehicle for a fix, has not shipped. The first working week of 2027 is now underway.
 
@@ -67,17 +67,17 @@ The two prior articles on this cluster identified two failure modes:
 
 This is the most damaging failure mode yet. First-turn triggers can be worked around by starting fresh. Mid-session latches lose the current session's output. Conversation-level quarantine destroys the conversation itself and everything stored in it.
 
-## Cluster status: four weeks, zero acknowledgement
+## Cluster status: three weeks, zero acknowledgement
 
 | Period | Issues documented | OpenAI response |
 |---|---|---|
-| 20–27 December 2026 | ~20 | None |
+| 20–27 December 2026 | ~15 | None |
 | 28–31 December 2026 | ~25 | None |
 | 1–2 January 2027 | 27+ | None |
 
-The cluster now spans at least 14 days across four calendar weeks. Affected workflows include: payment-flow review, CRUD API development, 68k emulator development, ML development, game modding, 3D asset work, routine application development on Windows, Python regression test benchmarking, first-party security auditing, code-review verification, and financial software architecture. The common thread remains surface pattern matching, not actual malicious activity.
+The cluster now spans at least 14 days across three calendar weeks. Affected workflows include: payment-flow review, CRUD API development, 68k emulator development, ML development, game modding, 3D asset work, routine application development on Windows, Python regression test benchmarking, first-party security auditing, code-review verification, and financial software architecture. The common thread remains surface pattern matching, not actual malicious activity.
 
-The first working week of 2027 has now begun. If OpenAI intends to address this in v0.181.0 stable, the engineering teams are back at their desks. The release has been at alpha.34 since 28 December — a gap of over five days.
+The first working week of 2027 has now begun. If OpenAI intends to address this in v0.181.0 stable, the engineering teams are back at their desks. The release has been at alpha.34 since 28 December — a gap of nearly five days.
 
 ## What to try
 

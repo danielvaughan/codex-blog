@@ -2,7 +2,7 @@
 title: "Gemma 4 on Codex CLI vs Claude Code: Same Model, Different Results"
 description: "Joe Njenga recently documented his experience running Gemma 4 with Claude Code. I spent the same week running Gemma 4 with Codex CLI on two machines."
 date: 2026-04-12T12:00:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 featured: true
 tags:
   - codex-cli

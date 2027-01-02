@@ -6,7 +6,7 @@ timestamp: 2026-05-04T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-05-04-codex-cli-config-lockfiles-reproducible-agent-sessions"
 tags: ["codex-cli", "configuration", "reproducibility", "lockfiles", "debugging", "CI/CD", "enterprise"]
 date: 2026-05-04T09:00:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 ---
 # Codex CLI Config Lockfiles: Reproducible Agent Sessions with Export, Replay, and Drift Detection
 

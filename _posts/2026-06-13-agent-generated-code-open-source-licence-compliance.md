@@ -5,7 +5,7 @@ timestamp: 2026-06-13T00:00:00+00:00
 resource: "https://danielvaughan.github.io/codex-resources/articles/2026-06-13-agent-generated-code-open-source-licence-compliance"
 tags: ["codex-cli", "open-source", "licence-compliance", "legal", "AGENTS.md", "MCP", "ScanCode", "FOSSA", "Snyk"]
 date: 2026-06-13T09:00:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 ---
 # Agent-Generated Code and Open Source Licence Compliance
 

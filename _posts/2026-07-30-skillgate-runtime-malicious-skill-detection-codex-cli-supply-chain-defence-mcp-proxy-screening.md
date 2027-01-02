@@ -1,7 +1,7 @@
 ---
 title: "SkillGate and the Skill Supply-Chain Gap: Why Runtime Screening Matters More Than Marketplace Curation — and How to Harden Your Codex CLI Skill Stack"
 date: 2026-07-30T09:00:00+00:00
-last_modified_at: 2027-01-02T01:06:23Z
+last_modified_at: 2027-01-02T03:16:01Z
 tags: ["codex-cli", "security", "skills", "supply-chain", "SkillGate", "MCP", "plugin-security", "runtime-screening", "SKILL.md"]
 ---
 
