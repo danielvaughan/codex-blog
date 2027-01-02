@@ -1,7 +1,7 @@
 ---
 title: "Installing Codex CLI in 2027: A Source Reading of the Install Routes, the Standalone Installer and the PATH Conflict Prompt"
 date: 2027-01-01T09:00:00+00:00
-last_modified_at: 2027-01-02T10:06:05Z
+last_modified_at: 2027-01-02T10:27:33Z
 tags:
   - codex-cli
   - installation
